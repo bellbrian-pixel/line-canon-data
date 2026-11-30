@@ -1,9 +1,9 @@
-# Incentive Watcher — review needed — 2026-11-23
+# Incentive Watcher — review needed — 2026-11-30
 
 **Coverage: 43 of 47 targets live, 4 blind.** A blind target reports nothing, which looks exactly like good news.
 
 ```
-INCENTIVE CANON WATCHER — 2026-11-23
+INCENTIVE CANON WATCHER — 2026-11-30
 Targets: 47 | staged to pending[]: 0
 
 LIVE VALUES (semantics=value):
@@ -18,46 +18,46 @@ FETCH ERRORS:
   PR pr_ddec — Exception: Address unavailable: https://puertoricofilm.ddec.pr.gov/incentives/
 
 STALENESS (verified_on age — silence is not confirmation):
-  [WARN] AL Alabama — 96 days since verified
-  [WARN] AZ Arizona — 96 days since verified
-  [WARN] AR Arkansas — 96 days since verified
-  [WARN] CA California — 96 days since verified
-  [WARN] CO Colorado — 96 days since verified
-  [WARN] CT Connecticut — 96 days since verified
-  [WARN] DE Delaware — 96 days since verified
-  [WARN] DC Dist. of Columbia — 96 days since verified
-  [WARN] GA Georgia — 96 days since verified
-  [WARN] HI Hawaii — 96 days since verified
-  [WARN] IL Illinois — 96 days since verified
-  [WARN] IN Indiana — 96 days since verified
-  [WARN] IA Iowa — 96 days since verified
-  [WARN] KY Kentucky — 96 days since verified
-  [WARN] LA Louisiana — 96 days since verified
-  [WARN] ME Maine — 96 days since verified
-  [WARN] MD Maryland — 96 days since verified
-  [WARN] MA Massachusetts — 96 days since verified
-  [WARN] MN Minnesota — 96 days since verified
-  [WARN] MS Mississippi — 96 days since verified
-  [WARN] MO Missouri — 96 days since verified
-  [WARN] MT Montana — 96 days since verified
-  [WARN] NE Nebraska — 96 days since verified
-  [WARN] NV Nevada — 96 days since verified
-  [WARN] NJ New Jersey — 96 days since verified
-  [WARN] NM New Mexico — 96 days since verified
-  [WARN] NY New York — 96 days since verified
-  [WARN] NC North Carolina — 96 days since verified
-  [WARN] OH Ohio — 96 days since verified
-  [WARN] OK Oklahoma — 96 days since verified
-  [WARN] OR Oregon — 96 days since verified
-  [WARN] PA Pennsylvania — 96 days since verified
-  [WARN] PR Puerto Rico — 96 days since verified
-  [WARN] RI Rhode Island — 96 days since verified
-  [WARN] SC South Carolina — 96 days since verified
-  [WARN] TX Texas — 96 days since verified
-  [WARN] UT Utah — 96 days since verified
-  [WARN] WA Washington — 96 days since verified
-  [WARN] WV West Virginia — 96 days since verified
-  [WARN] WI Wisconsin — 96 days since verified
+  [WARN] AL Alabama — 103 days since verified
+  [WARN] AZ Arizona — 103 days since verified
+  [WARN] AR Arkansas — 103 days since verified
+  [WARN] CA California — 103 days since verified
+  [WARN] CO Colorado — 103 days since verified
+  [WARN] CT Connecticut — 103 days since verified
+  [WARN] DE Delaware — 103 days since verified
+  [WARN] DC Dist. of Columbia — 103 days since verified
+  [WARN] GA Georgia — 103 days since verified
+  [WARN] HI Hawaii — 103 days since verified
+  [WARN] IL Illinois — 103 days since verified
+  [WARN] IN Indiana — 103 days since verified
+  [WARN] IA Iowa — 103 days since verified
+  [WARN] KY Kentucky — 103 days since verified
+  [WARN] LA Louisiana — 103 days since verified
+  [WARN] ME Maine — 103 days since verified
+  [WARN] MD Maryland — 103 days since verified
+  [WARN] MA Massachusetts — 103 days since verified
+  [WARN] MN Minnesota — 103 days since verified
+  [WARN] MS Mississippi — 103 days since verified
+  [WARN] MO Missouri — 103 days since verified
+  [WARN] MT Montana — 103 days since verified
+  [WARN] NE Nebraska — 103 days since verified
+  [WARN] NV Nevada — 103 days since verified
+  [WARN] NJ New Jersey — 103 days since verified
+  [WARN] NM New Mexico — 103 days since verified
+  [WARN] NY New York — 103 days since verified
+  [WARN] NC North Carolina — 103 days since verified
+  [WARN] OH Ohio — 103 days since verified
+  [WARN] OK Oklahoma — 103 days since verified
+  [WARN] OR Oregon — 103 days since verified
+  [WARN] PA Pennsylvania — 103 days since verified
+  [WARN] PR Puerto Rico — 103 days since verified
+  [WARN] RI Rhode Island — 103 days since verified
+  [WARN] SC South Carolina — 103 days since verified
+  [WARN] TX Texas — 103 days since verified
+  [WARN] UT Utah — 103 days since verified
+  [WARN] WA Washington — 103 days since verified
+  [WARN] WV West Virginia — 103 days since verified
+  [WARN] WI Wisconsin — 103 days since verified
 
 Source-ranking exceptions in play: statute/reg > revenue > film office > industry.
   RI: statute governs; the administrative regulations are stale despite being binding.
