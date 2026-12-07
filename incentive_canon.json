@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "_meta": {
     "canon": "US State Film Production Incentives",
     "verified_on": "2026-08-19",
@@ -633,7 +633,22 @@
           "verified_on": "2026-09-20"
         }
       ],
-      "programs_note": "Program tiers added 2026-09-20 from NJEDA (primary) and Wrapbook. App: findIncentive(region, setup, answers) picks the first program whose eligibility matches, else the flat row. prefill = base_pct + min(sum of chosen uplifts, uplift_cap_pct). The user chooses uplifts and the ATL spend tier; the app never assumes them."
+      "programs_note": "Program tiers added 2026-09-20 from NJEDA (primary) and Wrapbook. App: findIncentive(region, setup, answers) picks the first program whose eligibility matches, else the flat row. prefill = base_pct + min(sum of chosen uplifts, uplift_cap_pct). The user chooses uplifts and the ATL spend tier; the app never assumes them.",
+      "pending": [
+        {
+          "field": "review",
+          "current": null,
+          "detected": null,
+          "detected_at": "2026-12-07",
+          "source_url": "https://www.nj.gov/treasury/taxation/gardenstatefilm.shtml",
+          "locator": "The credit is 35% of the qualified film production expenses",
+          "locator_hash": "559976327b07a1cca43c75097456a512",
+          "kind": "CHANGED",
+          "window": " Certificate . Film Production Tax Credit Digital Media Content Production Tax Credit Diversity Plan Credit Director's Purchase of Unused Tax Credits Additional Information Film Production Tax Credit The credit is 35% of the qualified film production expenses paid by the taxpayer during a tax year. However, the credit is equal to 30% of the qualified film production expenses that are incurred for ",
+          "status": "unconfirmed"
+        }
+      ],
+      "rejected": []
     },
     {
       "code": "NM",
