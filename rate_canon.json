@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07",
-  "last_changed_at": "2026-11-09",
+  "generated_at": "2026-12-08",
+  "last_changed_at": "2026-12-08",
   "sources_modified_at": {
     "DGA": "2026-11-06T14:40:12Z",
-    "SAG": "2026-10-04T13:22:52Z",
+    "SAG": "2026-12-08T13:33:13Z",
     "WGA": "2026-10-04T13:22:52Z",
     "ASA": "2026-10-04T20:57:47Z",
     "NY": "2026-10-04T18:22:43Z",
@@ -336,8 +336,8 @@
       "value": 155.75,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 160.375,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -349,8 +349,8 @@
       "value": 1370.6,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 1411.3,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -362,8 +362,8 @@
       "value": 1884.575,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 1940.5375,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -375,8 +375,8 @@
       "value": 2227.225,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 2293.3625,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -388,8 +388,8 @@
       "value": 2569.875,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 2646.1875,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -401,8 +401,8 @@
       "value": 2912.525,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 2999.0125,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -421,14 +421,14 @@
     {
       "global": "SAGWHR",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly performer hourly rate: weekly scale divided by 40 (40-hour studio week = scale).",
+      "description": "SAG weekly performer hourly: weekly scale divided by 40. The studio week is 44 hours; scale/40 equals scale/44 x 1.1, i.e. the 44-hour hourly with the 10% already in it. Every Sch. B row below is scale plus 10% through this hourly.",
       "group": "LEAD",
       "class": "Sch. B",
       "value": 108.15,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 111.4,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -440,21 +440,21 @@
       "value": 4758.6,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 4901.6,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGW8D",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly performer, distant, standard week + 4-hour location allowance. Scale plus 10% on base.",
+      "description": "SAG weekly performer, distant location, week of 8-hour days: 48 pay hours (44 + the 4 hours of overtime at straight time an overnight location week carries automatically). = SAGW8 + 4 x SAGWHR. Scale plus 10%.",
       "group": "LEAD",
       "class": "Sch. B",
       "value": 5191.2,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 5347.2,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -466,8 +466,8 @@
       "value": 5731.95,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 5904.2,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -479,8 +479,8 @@
       "value": 6164.55,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 6349.8,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -492,8 +492,8 @@
       "value": 6813.45,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 7018.2,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -505,8 +505,8 @@
       "value": 7246.05,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 7463.8,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -518,21 +518,21 @@
       "value": 7894.95,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 8132.2,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGW12D",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly performer, distant, week of 12-hr days + 4-hour location allowance. Scale plus 10% on base.",
+      "description": "SAG weekly performer, distant location, week of 12-hour days: 71 pay hours = 44 + 4 at straight (overnight location week) + 2 at 1.5x (hours 49-50; weekly OT starts after 48 on overnight location) + 10 at 2x (daily over 10, excluded from the weekly count). Sch. B Sec. 13; LBA rate sheet 6.15.26 overnight note. Brian rule 15, 2026-12-08. Scale plus 10%.",
       "group": "LEAD",
       "class": "Sch. B",
-      "value": 8327.55,
+      "value": 7678.65,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 7909.4,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -544,8 +544,8 @@
       "value": 8976.45,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 9246.2,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -557,8 +557,8 @@
       "value": 9409.05,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 9691.8,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -596,8 +596,8 @@
       "value": 147.875,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 152.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -622,8 +622,8 @@
       "value": 155.75,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 160.375,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -635,8 +635,8 @@
       "value": 1713.25,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 1764.125,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -648,8 +648,8 @@
       "value": 2024.75,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 2084.875,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -661,8 +661,8 @@
       "value": 2336.25,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 2405.625,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -674,8 +674,8 @@
       "value": 2647.75,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 2726.375,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -694,40 +694,40 @@
     {
       "global": "SAGWSTUHR",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt performer hourly rate: weekly scale divided by 40. No 10% agency uplift on stunts.",
+      "description": "SAG weekly stunt performer hourly: weekly scale divided by 44 (44-hour week, Brian rule 15, 2026-12-08). No 10% on stunts. Location hours below are 4 x this hourly.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
-      "value": 116.15,
+      "value": 105.5909,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 108.75,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGWSTU8D",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt, distant, standard week + 4-hour location allowance. No 10%.",
+      "description": "SAG weekly stunt, distant location, week of 8-hour days: 48 pay hours = scale + 4 x SAGWSTUHR (overnight location week). No 10%. Brian rule 15, 2026-12-08.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
-      "value": 5110.6,
+      "value": 5068.3636,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 5220.0,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGWSTU10",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt performer, week of 10-hour days. [FLAGGED: as-built /44 basis; weekly-stunt OT rule unconfirmed - verify.]",
+      "description": "SAG weekly stunt performer, week of 10-hour days, on the 44-hour basis (Brian rule 15, 2026-12-08). Sch. H Pt. II overtime text not yet harvested into the terms canon.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
       "value": 5596.3182,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 5763.75,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -736,24 +736,24 @@
       "description": "SAG weekly stunt, distant, week of 10-hr days + 4-hour location allowance.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
-      "value": 6060.9182,
+      "value": 6018.6818,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 6198.75,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGWSTU11",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt performer, week of 11-hour days. [FLAGGED: as-built /44 basis; weekly-stunt OT rule unconfirmed - verify.]",
+      "description": "SAG weekly stunt performer, week of 11-hour days, on the 44-hour basis (Brian rule 15, 2026-12-08). Sch. H Pt. II overtime text not yet harvested into the terms canon.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
       "value": 6652.2273,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 6851.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -762,50 +762,50 @@
       "description": "SAG weekly stunt, distant, week of 11-hr days + 4-hour location allowance.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
-      "value": 7116.8273,
+      "value": 7074.5909,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 7286.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGWSTU12",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt performer, week of 12-hour days. [FLAGGED: as-built /44 basis; weekly-stunt OT rule unconfirmed - verify.]",
+      "description": "SAG weekly stunt performer, week of 12-hour days, on the 44-hour basis (Brian rule 15, 2026-12-08). Sch. H Pt. II overtime text not yet harvested into the terms canon.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
       "value": 7708.1364,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 7938.75,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGWSTU12D",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt, distant, week of 12-hr days + 4-hour location allowance.",
+      "description": "SAG weekly stunt, distant location, week of 12-hour days: 71 pay hours = 44 + 4 at straight + 2 at 1.5x + 10 at 2x, at SAGWSTU/44. No 10%. Brian rule 15, 2026-12-08.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
-      "value": 8172.7364,
+      "value": 7496.9545,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 7721.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGWSTU13",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly stunt performer, week of 13-hour days. ESTIMATED. [FLAGGED: as-built /44 basis; verify.]",
+      "description": "SAG weekly stunt performer, week of 13-hour days, on the 44-hour basis (Brian rule 15, 2026-12-08). ESTIMATED beyond the 12-hour budget. Sch. H Pt. II overtime text not yet harvested into the terms canon.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
       "value": 8764.0455,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 9026.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -814,17 +814,17 @@
       "description": "SAG weekly stunt, distant, week of 13-hr days + 4-hour location allowance. ESTIMATED.",
       "group": "STUNT",
       "class": "Sch. H, Pt. II",
-      "value": 9228.6455,
+      "value": 9186.4091,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 9461.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
       "global": "SAGDDC9",
       "guild": "SAG-AFTRA",
-      "description": "SAG day dancer, group of 9 or more. Base scale for an 8-hour day.",
+      "description": "RETIRED 7/1/26: not on the 2026 Theatrical Wage Table (dancers are now Solo/Duo and 3+). Kept for the 7/1/25 history. SAG day dancer, group of 9 or more. Base scale for an 8-hour day.",
       "group": "DANCE",
       "class": "Sch. J",
       "value": 953.0,
@@ -837,7 +837,7 @@
     {
       "global": "SAGDDC9HR",
       "guild": "SAG-AFTRA",
-      "description": "SAG day dancer (group of 9+) hourly rate: daily scale divided by 8.",
+      "description": "RETIRED 7/1/26: not on the 2026 Theatrical Wage Table (dancers are now Solo/Duo and 3+). Kept for the 7/1/25 history. SAG day dancer (group of 9+) hourly rate: daily scale divided by 8.",
       "group": "DANCE",
       "class": "Sch. J",
       "value": 119.125,
@@ -850,7 +850,7 @@
     {
       "global": "SAGWDC9",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly dancer, group of 9 or more. Base scale for a standard week.",
+      "description": "RETIRED 7/1/26: not on the 2026 Theatrical Wage Table (dancers are now Solo/Duo and 3+). Kept for the 7/1/25 history. SAG weekly dancer, group of 9 or more. Base scale for a standard week.",
       "group": "DANCE",
       "class": "Sch. J",
       "value": 3342.0,
@@ -863,7 +863,7 @@
     {
       "global": "SAGWDC9HR",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly dancer (group of 9+) hourly rate: weekly scale divided by 40.",
+      "description": "RETIRED 7/1/26: not on the 2026 Theatrical Wage Table (dancers are now Solo/Duo and 3+). Kept for the 7/1/25 history. SAG weekly dancer (group of 9+) hourly rate: weekly scale divided by 40 (the 40-hour studio week = scale).",
       "group": "DANCE",
       "class": "Sch. J",
       "value": 83.55,
@@ -876,7 +876,7 @@
     {
       "global": "SAGWDC38",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly dancer, group of 3 to 8. Base scale for a standard week.",
+      "description": "SAG weekly dancer, group of 3 or more (2026 Theatrical Wage Table \"3+\"; name kept from the old 3-8 class). Base scale for a standard week.",
       "group": "DANCE",
       "class": "Sch. J",
       "value": 3676.0,
@@ -889,14 +889,92 @@
     {
       "global": "SAGWDC38HR",
       "guild": "SAG-AFTRA",
-      "description": "SAG weekly dancer (group of 3-8) hourly rate: weekly scale divided by 40.",
+      "description": "SAG weekly dancer (3+) hourly rate: weekly scale divided by 40 (same convention as the other weekly hourly rows on this tab).",
       "group": "DANCE",
       "class": "Sch. J",
       "value": 91.9,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 94.65,
+      "next_effective": "07/01/26",
+      "terms_agreement_id": "SAG_CBA_2014"
+    },
+    {
+      "global": "SAGDDCSD",
+      "guild": "SAG-AFTRA",
+      "description": "SAG day dancer, solo or duo. Base scale for an 8-hour day. 2026 Theatrical Wage Table, Dancers, Daily Rates, Solo/Duo.",
+      "group": "DANCE",
+      "class": "Sch. J",
+      "value": 1246.0,
+      "value_effective": "",
+      "type": "INPUT",
+      "next": 1283.0,
+      "next_effective": "07/01/26",
+      "terms_agreement_id": "SAG_CBA_2014"
+    },
+    {
+      "global": "SAGDDCSDHR",
+      "guild": "SAG-AFTRA",
+      "description": "SAG day dancer (solo/duo) hourly rate: daily scale divided by 8.",
+      "group": "DANCE",
+      "class": "Sch. J",
+      "value": 155.75,
+      "value_effective": "",
+      "type": "LOCKED",
+      "next": 160.375,
+      "next_effective": "07/01/26",
+      "terms_agreement_id": "SAG_CBA_2014"
+    },
+    {
+      "global": "SAGDDC3",
+      "guild": "SAG-AFTRA",
+      "description": "SAG day dancer, group of 3 or more. Base scale for an 8-hour day. 2026 Theatrical Wage Table, Dancers, Daily Rates, 3+.",
+      "group": "DANCE",
+      "class": "Sch. J",
+      "value": 1092.0,
+      "value_effective": "",
+      "type": "INPUT",
+      "next": 1125.0,
+      "next_effective": "07/01/26",
+      "terms_agreement_id": "SAG_CBA_2014"
+    },
+    {
+      "global": "SAGDDC3HR",
+      "guild": "SAG-AFTRA",
+      "description": "SAG day dancer (3+) hourly rate: daily scale divided by 8.",
+      "group": "DANCE",
+      "class": "Sch. J",
+      "value": 136.5,
+      "value_effective": "",
+      "type": "LOCKED",
+      "next": 140.625,
+      "next_effective": "07/01/26",
+      "terms_agreement_id": "SAG_CBA_2014"
+    },
+    {
+      "global": "SAGWDCSD",
+      "guild": "SAG-AFTRA",
+      "description": "SAG weekly dancer, solo or duo. Base scale for a standard week. 2026 Theatrical Wage Table, Dancers, Weekly Rates, Solo/Duo.",
+      "group": "DANCE",
+      "class": "Sch. J",
+      "value": 4010.0,
+      "value_effective": "",
+      "type": "INPUT",
+      "next": 4130.0,
+      "next_effective": "07/01/26",
+      "terms_agreement_id": "SAG_CBA_2014"
+    },
+    {
+      "global": "SAGWDCSDHR",
+      "guild": "SAG-AFTRA",
+      "description": "SAG weekly dancer (solo/duo) hourly rate: weekly scale divided by 40 (same convention as the other weekly hourly rows on this tab).",
+      "group": "DANCE",
+      "class": "Sch. J",
+      "value": 100.25,
+      "value_effective": "",
+      "type": "LOCKED",
+      "next": 103.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -921,8 +999,8 @@
       "value": 29.25,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 30.125,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -934,8 +1012,8 @@
       "value": 438.75,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 451.875,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -960,8 +1038,8 @@
       "value": 28.0,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 28.875,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -973,8 +1051,8 @@
       "value": 420.0,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 433.125,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1012,8 +1090,8 @@
       "value": 32.75,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 33.75,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1025,8 +1103,8 @@
       "value": 491.25,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 506.25,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1077,8 +1155,8 @@
       "value": 72.5,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 74.625,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1090,8 +1168,8 @@
       "value": 1087.5,
       "value_effective": "",
       "type": "LOCKED",
-      "next": null,
-      "next_effective": "",
+      "next": 1119.375,
+      "next_effective": "07/01/26",
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
