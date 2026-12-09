@@ -16626,6 +16626,235 @@
      },
      "notes": "PAYMASTER bridge row (Brian 2026-10-12): base agreement not available; retire when the local agreement text is harvested. Plus 8 pension hrs.",
      "pension_hours": 8
+    },
+    {
+     "term_id": "LOCAL871_2024.ot_ladder.script_supervisor.studio",
+     "topic": "ot_ladder",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "local",
+       "nearby"
+      ],
+      "day_class": [
+       "standard",
+       "6th",
+       "7th",
+       "holiday"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "Script Supervisor"
+      ],
+      "pay_basis": "weekly"
+     },
+     "effective": [
+      {
+       "from": "2026-08-02",
+       "to": "2027-07-31"
+      }
+     ],
+     "value": {
+      "kind": "weekly_ot",
+      "increment_hours": 0.1,
+      "daily": [
+       {
+        "after_hours": 12,
+        "basis": "elapsed",
+        "factor": 2.0
+       },
+       {
+        "after_hours": 15,
+        "basis": "elapsed",
+        "factor": 3.0
+       }
+      ],
+      "weekly": {
+       "studio": {
+        "after_hours": 40,
+        "factor": 1.5,
+        "days": 5,
+        "guarantee_hours_worked": 54,
+        "guarantee_pay_hours": 61
+       }
+      },
+      "daily_ot_hours_excluded_from_weekly": true,
+      "premium_days": {
+       "6th": {
+        "factor": 1.5,
+        "gold": [
+         {
+          "after_hours": 12,
+          "basis": "elapsed",
+          "factor": 3.0
+         },
+         {
+          "after_hours": 15,
+          "basis": "elapsed",
+          "factor": 4.5
+         }
+        ]
+       },
+       "7th": {
+        "factor": 2.0,
+        "gold": [
+         {
+          "after_hours": 12,
+          "basis": "elapsed",
+          "factor": 4.0
+         },
+         {
+          "after_hours": 15,
+          "basis": "elapsed",
+          "factor": 6.0
+         }
+        ]
+       },
+       "holiday": {
+        "factor": 2.0,
+        "gold": [
+         {
+          "after_hours": 12,
+          "basis": "elapsed",
+          "factor": 4.0
+         },
+         {
+          "after_hours": 15,
+          "basis": "elapsed",
+          "factor": 6.0
+         }
+        ]
+       }
+      },
+      "daily_employee": {
+       "schedule": "A (EP Sched 01)",
+       "ot": [
+        {
+         "after_hours": 6,
+         "basis": "worked",
+         "factor": 1.5,
+         "condition": "and/or after 40 in the week"
+        }
+       ],
+       "min_call_hours": 10.5,
+       "note": "Page prints \"1.5x after 6\" in the schedule and straight/OT table but column headings \"Straight (8) / Overtime (8+)\"; carried as printed."
+      }
+     },
+     "citation": "EP Paymaster 2026-27 (Aug 2026), pp.249-251 (Local 871 Occ. 77, Studio)",
+     "status": "PAYMASTER",
+     "watch": {
+      "anchor": "STUDIO/REPORT TO (ON PRODUCTION*)",
+      "clause_hash": "sha256:001403e0c4b516b2832a8ade14c16b5e17a85e2135b131a68c4db4efc119a69d",
+      "last_checked": "2026-12-09",
+      "source": "EP Paymaster 2026-2027 - Aug 26.pdf",
+      "page": 250,
+      "hash_method": "paymaster_page"
+     },
+     "notes": "PAYMASTER bridge row (Brian rule 15, 2026-12-09): base agreement not available; retire when the 871 Script Supervisors Agreement is harvested. Guarantee 54 cumulative worked hours = 61 pay hours. Check: 5 x 13-hr days = 80 pay hours."
+    },
+    {
+     "term_id": "LOCAL871_2024.ot_ladder.script_supervisor.distant",
+     "topic": "ot_ladder",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "distant"
+      ],
+      "day_class": [
+       "standard",
+       "6th",
+       "7th",
+       "holiday"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "Script Supervisor"
+      ],
+      "pay_basis": "weekly"
+     },
+     "effective": [
+      {
+       "from": "2026-08-02",
+       "to": "2027-07-31"
+      }
+     ],
+     "value": {
+      "kind": "weekly_ot",
+      "increment_hours": 0.1,
+      "daily": [
+       {
+        "after_hours": 14,
+        "basis": "elapsed",
+        "factor": 2.0
+       }
+      ],
+      "weekly": {
+       "overnight_location": {
+        "after_hours": 40,
+        "factor": 1.5,
+        "days": 6,
+        "guarantee_hours_worked": 60,
+        "guarantee_pay_hours": 70
+       }
+      },
+      "daily_ot_hours_excluded_from_weekly": true,
+      "premium_days": {
+       "7th": {
+        "factor": 2.0,
+        "gold": [
+         {
+          "after_hours": 14,
+          "basis": "elapsed",
+          "factor": 4.0
+         }
+        ]
+       },
+       "holiday": {
+        "factor": 2.0,
+        "gold": [
+         {
+          "after_hours": 14,
+          "basis": "elapsed",
+          "factor": 4.0
+         }
+        ]
+       }
+      },
+      "daily_employee": {
+       "schedule": "A (EP Sched 01)",
+       "ot": [
+        {
+         "after_hours": 6,
+         "basis": "worked",
+         "factor": 1.5,
+         "condition": "and/or after 40 in the week"
+        }
+       ],
+       "min_call_hours": 10.5,
+       "note": "Page prints \"1.5x after 6\" in the schedule and straight/OT table but column headings \"Straight (8) / Overtime (8+)\"; carried as printed."
+      }
+     },
+     "citation": "EP Paymaster 2026-27 (Aug 2026), pp.252-253 (Local 871 Occ. 77, Distant)",
+     "status": "PAYMASTER",
+     "watch": {
+      "anchor": "1st 6 days worked – Straight",
+      "clause_hash": "sha256:e7c98cde6ce48e4ef9f80a3ef20276c5975a988ea6e396908f5de8468c86628d",
+      "last_checked": "2026-12-09",
+      "source": "EP Paymaster 2026-2027 - Aug 26.pdf",
+      "page": 253,
+      "hash_method": "paymaster_page"
+     },
+     "notes": "PAYMASTER bridge row (Brian rule 15, 2026-12-09): base agreement not available. Guarantee 60 cumulative worked hours, 6 days = 70 pay hours. Page also prints weekly OT \"After 8 hours and/or 40 hours; 60 cum.\". Gold matches LOCAL871_2024.golden.distant.paymaster."
     }
    ],
    "missing_base": "2018 Script Supervisors Agreement; 2018 Coordinators Amendment",
