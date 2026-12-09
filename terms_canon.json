@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -1218,9 +1218,11 @@
      "watch": {
       "anchor": "Employees shall be entitled to reimbursement for actual room and board expenses on location with a minimum of $10.00 for breakfast, $15.00 for lunch and $20.00 for dinner ($12.50",
       "clause_hash": "sha256:67a12aa3dcc301cfd3cf335ebe81e2c4c9d80b09a5b90b588a029964a022da92",
-      "source": "NY_LOCAL817_LOC_RATES_2024.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024-28 Local 817 Locations Rates.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL817_LOC_RATES_2024.txt",
+      "source_sha256": "878a346e1731d95db04ac97eb41a5d9d454065cf9bbde02ca901e309690c7eff",
+      "page": 20
      },
      "notes": "Minimums under actual room-and-board reimbursement. Step date is the first Sunday after AMPTP notice of ratification (not named in any document held); no window, as on TEAMSTERS817_LOC_2024.housing_meals.distant."
     },
@@ -1275,9 +1277,11 @@
      "watch": {
       "anchor": "“i. Employees shall be entitled to reimbursement for actual room and board expenses on location",
       "clause_hash": "sha256:0ac050ccccad1933acd3ca75bd250489057006b5461565ef2445123462d7a6bc",
-      "source": "NY_LOCAL817_LOC_RATES_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024-28 Local 817 Locations Rates.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL817_LOC_RATES_2024.txt",
+      "source_sha256": "878a346e1731d95db04ac97eb41a5d9d454065cf9bbde02ca901e309690c7eff",
+      "page": 20
      },
      "notes": "2024 MOA item 15: actual room and board, meal minimums 12.50/17.50/25 from the ratification Sunday (assumed 2024-10-06). OPEN: confirm the date; receipted reimbursement, so the minimums are a floor not a per diem."
     }
@@ -1799,7 +1803,7 @@
      "watch": {
       "anchor": "The Employer hereby recognizes Local 52 as the exclusive collective bargaining agent for all of its employees in such classifications",
       "clause_hash": "sha256:0448b4c10ad96a39e5335c3dea0fffa86a1b69cb737b810b73edebb06edeb895",
-      "last_checked": "2026-10-13"
+      "last_checked": "2026-12-09"
      }
     }
    },
@@ -1807,7 +1811,15 @@
     "file": "2024 Local 52 Majors Agreement.pdf",
     "drive_path": "Canons/Union Contracts/AMPTP Contracts/IATSE - New York - Local 52",
     "pages": 138,
-    "sha256": "1be7c414053f2bf7a151cba8ba4beda3a182eef2089b3323b6b14d7f0007f72b"
+    "sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738",
+    "superseded": [
+     {
+      "file": "2024 Local 52 Majors Agreement (superseded, May 2026 edition).pdf",
+      "sha256": "1be7c414053f2bf7a151cba8ba4beda3a182eef2089b3323b6b14d7f0007f72b",
+      "until": "2026-12-09",
+      "note": "May 2026 edition. The 2026-10-29 edition differs only in Sec. 22(f) (meal-delay top step now \"at the prevailing rate\"); no canon row cites 22(f). Brian 2026-12-09."
+     }
+    ]
    },
    "terms": [
     {
@@ -1864,7 +1876,7 @@
      "watch": {
       "anchor": "Theatrical Motion Pictures Shooting within a Fifty (50) Mile Radius of Columbus Circle",
       "clause_hash": "sha256:b0e28d9097ac70c328a454ca9b34f1526a338e67e6924ad8741d981a256b1d83",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "3x step only for pictures commencing PP on or after 10/20/24; earlier pictures stop at 2.5x. Not compounded (21(d))."
     },
@@ -1917,7 +1929,7 @@
      "watch": {
       "anchor": "Theatrical Motion Pictures Shooting outside a Fifty (50) Mile Radius of Columbus Circle, but within New York or New Jersey",
       "clause_hash": "sha256:c7040ffde0123721e5dbf2c9db851034a3f8607810813538f553a203b5b1d858",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "No 2.5x step outside 50 miles. 3x gated on PP on or after 10/20/24."
     },
@@ -1975,7 +1987,7 @@
      "watch": {
       "anchor": "Sixth Day Worked: Time and one-half shall be paid for the employee",
       "clause_hash": "sha256:e9d946ca83dc06485b907e7fb029dbe9ccde39073887b181189e4b9b83c84787",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "A daily hire not on a regular workweek gets 1.5x on the 6th day worked in 7 consecutive days. 3x gated on PP on or after 10/20/24."
     },
@@ -2028,7 +2040,7 @@
      "watch": {
       "anchor": "Double time shall be paid for the employee's seventh day of work within a workweek",
       "clause_hash": "sha256:d0d5829bc5e0ad0018058a3bac0bfa82d587b717da0cdfe6ea7d3f14c2bcd6cb",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "Holiday worked is paid as a 7th day (Sec. 11(a)). 3x gated on PP on or after 10/20/24."
     },
@@ -2064,7 +2076,7 @@
      "watch": {
       "anchor": "The standard day's work (inclusive of work on the sixth and seventh days",
       "clause_hash": "sha256:7f3a0d98f1ec97fdcea20e2764e992cdc9ec6477711993d35a84f1569988f061",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "Standard day is any 8 hours, including 6th, 7th and holidays."
     },
@@ -2101,7 +2113,7 @@
      "watch": {
       "anchor": "Meal periods shall be not less than one-half (½) hour nor more than one (1) hour",
       "clause_hash": "sha256:92effb055407e406b5c2483033bec6413af3a51150119e0b5a05acccbe4e61c8",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "Meal is off the clock. Its length moves only elapsed-keyed steps (3x at 15 elapsed)."
     },
@@ -2136,7 +2148,7 @@
      "watch": {
       "anchor": "Employees who work on production locations and who are required by the Employer to be lodged overnight away from home shall receive four (4) hours",
       "clause_hash": "sha256:4ea8c382e289d7cdc398f60a930f7bec34ea1cddcd4d6911a713444b7c1bdbc9",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": "Unworked 6th and/or 7th when lodged overnight. 4 hrs is not work time.",
      "pension_hours": 8
@@ -2185,7 +2197,7 @@
      "watch": {
       "anchor": "For any day of the week (including holidays) on which an employee travels only",
       "clause_hash": "sha256:dfc581707fb0eb44bf3f3f37af801babf5a3ac8284ab55f2fcc192c1858c5887",
-      "last_checked": "2026-10-11"
+      "last_checked": "2026-12-09"
      },
      "notes": ""
     },
@@ -2297,7 +2309,7 @@
      "watch": {
       "anchor": "The following holidays shall be recognized for employees employed under the provisions of Part A of this Agreement",
       "clause_hash": "sha256:d7cb3e9342fe9faecfdb4e578541b355dd410099dcd1a8a81f6bff64ae56c2a1",
-      "last_checked": "2026-10-13"
+      "last_checked": "2026-12-09"
      },
      "notes": "Part A only. Good Friday is not a Local 52 holiday. Unworked holiday pay behaves like a percentage fringe on straight time, not a per-day amount."
     },
@@ -2341,10 +2353,10 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Employees on location out of town shall be allowed the sum set forth in the chart below for breakfast, lunch and dinner, plus first class hotel accommodations, if available.",
-      "clause_hash": "sha256:14dbc43d806cfb2f05226968fdd2b6903648642204152d9c170475c5d9999236",
+      "clause_hash": "sha256:40843c809ed53da75c9aeb93a2634fc6a6712c38bc4332b876ae941d14cbeb9b",
       "source": "2024 Local 52 Majors Agreement.pdf Sec. 6(a)",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "last_checked": "2026-12-09",
+      "page": 48
      },
      "notes": "Distant Hires = required to remain away from home overnight. Meals provided may be deducted at these rates (Sec. 6(b)). The Buffalo zone table (Sec. 5(b)(3)(ii)) carries the same figures."
     },
@@ -2388,10 +2400,10 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Employees on location out of town shall be allowed the sum set forth in the chart below for breakfast, lunch and dinner, plus first class hotel accommodations, if available.",
-      "clause_hash": "sha256:14dbc43d806cfb2f05226968fdd2b6903648642204152d9c170475c5d9999236",
+      "clause_hash": "sha256:40843c809ed53da75c9aeb93a2634fc6a6712c38bc4332b876ae941d14cbeb9b",
       "source": "2024 Local 52 Majors Agreement.pdf Sec. 6(a)",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "last_checked": "2026-12-09",
+      "page": 48
      },
      "notes": "Distant Hires = required to remain away from home overnight. Meals provided may be deducted at these rates (Sec. 6(b)). The Buffalo zone table (Sec. 5(b)(3)(ii)) carries the same figures."
     },
@@ -2435,10 +2447,10 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Employees on location out of town shall be allowed the sum set forth in the chart below for breakfast, lunch and dinner, plus first class hotel accommodations, if available.",
-      "clause_hash": "sha256:14dbc43d806cfb2f05226968fdd2b6903648642204152d9c170475c5d9999236",
+      "clause_hash": "sha256:40843c809ed53da75c9aeb93a2634fc6a6712c38bc4332b876ae941d14cbeb9b",
       "source": "2024 Local 52 Majors Agreement.pdf Sec. 6(a)",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "last_checked": "2026-12-09",
+      "page": 48
      },
      "notes": "Distant Hires = required to remain away from home overnight. Meals provided may be deducted at these rates (Sec. 6(b)). The Buffalo zone table (Sec. 5(b)(3)(ii)) carries the same figures."
     }
@@ -2885,9 +2897,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause. Outside the Southeastern States only; Part IV rows govern there (ruling R2)."
     },
@@ -2933,9 +2947,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause. Outside the Southeastern States only; Part IV rows govern there (ruling R2)."
     },
@@ -2981,9 +2997,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause. Outside the Southeastern States only; Part IV rows govern there (ruling R2)."
     },
@@ -3150,9 +3168,11 @@
      "watch": {
       "anchor": "(iii) A Distant Hire is defined as any employee who is not a Local Hire and whose principal",
       "clause_hash": "sha256:ec2f7828d8d73ccf10144f6d738ceda1cc4cb3f3e9e9b64fdb9e19cf9d41f9a3",
-      "source": "NY_LOCAL161_2025.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2025 Local 161 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL161_2025.txt",
+      "source_sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6",
+      "page": 55
      },
      "notes": "Part IV (Southeast) prices distant hires 59.50 / 70 / 75 (3/9/25, 3/8/26, 3/7/27) and nearby living 70 / 80 / 90; Part III distant hires get a hotel and no figure. OPEN: which Part governs a NY hire working distant."
     },
@@ -3205,12 +3225,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(e) The Employer shall pay per diem to Distant Hires, as defined in Article 39(c) above, at the",
-      "clause_hash": "sha256:4941699eabbf792193f7d780412911b609fbdeb42881a353c05c635c4517fda1",
-      "source": "NY_LOCAL161_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export",
+      "clause_hash": "sha256:bb4340ce2381f58ff4e8db8b620e4da56e0fcf96536b7b819841dd1427865861",
+      "source": "2025 Local 161 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
       "scope_anchor": "Effective March 9, 2025, the working conditions for employees working on theatrical or television motion pictures in Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia and West Virginia",
-      "scope_hash": "sha256:78f811170da1fa053bfda2628ad8bdd6b6052ddc263b052be30f428344073671"
+      "scope_hash": "sha256:78f811170da1fa053bfda2628ad8bdd6b6052ddc263b052be30f428344073671",
+      "previous_source": "NY_LOCAL161_2025.txt",
+      "source_sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6",
+      "page": 76
      },
      "notes": "Part IV governs a hire working in the Southeastern States FL/GA/MD/NC/SC/VA/WV. Distant Hires also get a single-occupancy hotel."
     },
@@ -3263,12 +3285,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(e) The Employer shall pay per diem to Distant Hires, as defined in Article 39(c) above, at the",
-      "clause_hash": "sha256:4941699eabbf792193f7d780412911b609fbdeb42881a353c05c635c4517fda1",
-      "source": "NY_LOCAL161_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export",
+      "clause_hash": "sha256:bb4340ce2381f58ff4e8db8b620e4da56e0fcf96536b7b819841dd1427865861",
+      "source": "2025 Local 161 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
       "scope_anchor": "Effective March 9, 2025, the working conditions for employees working on theatrical or television motion pictures in Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia and West Virginia",
-      "scope_hash": "sha256:78f811170da1fa053bfda2628ad8bdd6b6052ddc263b052be30f428344073671"
+      "scope_hash": "sha256:78f811170da1fa053bfda2628ad8bdd6b6052ddc263b052be30f428344073671",
+      "previous_source": "NY_LOCAL161_2025.txt",
+      "source_sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6",
+      "page": 76
      },
      "notes": "Part IV governs a hire working in the Southeastern States FL/GA/MD/NC/SC/VA/WV. Distant Hires also get a single-occupancy hotel."
     },
@@ -3321,12 +3345,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(e) The Employer shall pay per diem to Distant Hires, as defined in Article 39(c) above, at the",
-      "clause_hash": "sha256:4941699eabbf792193f7d780412911b609fbdeb42881a353c05c635c4517fda1",
-      "source": "NY_LOCAL161_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export",
+      "clause_hash": "sha256:bb4340ce2381f58ff4e8db8b620e4da56e0fcf96536b7b819841dd1427865861",
+      "source": "2025 Local 161 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
       "scope_anchor": "Effective March 9, 2025, the working conditions for employees working on theatrical or television motion pictures in Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia and West Virginia",
-      "scope_hash": "sha256:78f811170da1fa053bfda2628ad8bdd6b6052ddc263b052be30f428344073671"
+      "scope_hash": "sha256:78f811170da1fa053bfda2628ad8bdd6b6052ddc263b052be30f428344073671",
+      "previous_source": "NY_LOCAL161_2025.txt",
+      "source_sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6",
+      "page": 76
      },
      "notes": "Part IV governs a hire working in the Southeastern States FL/GA/MD/NC/SC/VA/WV. Distant Hires also get a single-occupancy hotel."
     }
@@ -3722,9 +3748,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -3770,9 +3798,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -3818,9 +3848,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -3858,9 +3890,11 @@
      "watch": {
       "anchor": "(b) Distant Locations A Distant Location is any workplace where the employee is lodged overnight.",
       "clause_hash": "sha256:85729a25cb0d3e61890a74ea95dab63e76e9736cf4b411bed32cbe69c2556761",
-      "source": "NY_LOCAL764_2025.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2025 Local 764 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL764_2025.txt",
+      "source_sha256": "f72e15d3b777842f0aca1b2a1806dab4f7f63614b79a31964adad7a4d0ab1e1c",
+      "page": 22
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Art. 8(b)(1)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     }
@@ -4303,9 +4337,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause. Outside the Southeastern States only; Part IV rows govern there (ruling R2)."
     },
@@ -4351,9 +4387,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause. Outside the Southeastern States only; Part IV rows govern there (ruling R2)."
     },
@@ -4399,9 +4437,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause. Outside the Southeastern States only; Part IV rows govern there (ruling R2)."
     },
@@ -4538,9 +4578,11 @@
      "watch": {
       "anchor": "(c) On distant locations, the Company shall furnish first class lodging accommodations and three",
       "clause_hash": "sha256:14da4af683b8cd1cf564f332e30c750a11473507c10f3bf8cb0cb5556676588f",
-      "source": "NY_LOCAL798_2025.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2025 Local 798 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL798_2025.txt",
+      "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79",
+      "page": 43
      },
      "notes": "Part III furnishes first-class lodging and three meals (no figure). Part IV (Southeast) prices 57 / 70 / 75 (7/31/22, 3/9/25, 3/7/27). OPEN: which Part governs."
     },
@@ -4593,12 +4635,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(e) The Employer shall pay per diem to Distant Hires, as defined in Article 39(c) above, at the",
-      "clause_hash": "sha256:9cf336ac69a0ce80b0c69920f01fc2a717238189ca38326b1d6496d24bde8f6b",
-      "source": "NY_LOCAL798_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export",
+      "clause_hash": "sha256:e5537c3723d18e15dba46fb156050f2e5d8e548f793415f116ff74d1eab2ba82",
+      "source": "2025 Local 798 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
       "scope_anchor": "The working conditions set forth in this Part IV shall apply to: (a) Employees working on motion pictures in Georgia, Louisiana, Maryland, North Carolina, South Carolina, Virginia and West Virginia",
-      "scope_hash": "sha256:08a9cf5c3a61d1c6cf093c9f8902a3a346c29f395b8a2992563606e5b00eb642"
+      "scope_hash": "sha256:08a9cf5c3a61d1c6cf093c9f8902a3a346c29f395b8a2992563606e5b00eb642",
+      "previous_source": "NY_LOCAL798_2025.txt",
+      "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79",
+      "page": 66
      },
      "notes": "Part IV governs a hire working in the Southeastern States GA/LA/MD/NC/SC/VA/WV. Distant Hires also get a single-occupancy hotel."
     },
@@ -4651,12 +4695,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(e) The Employer shall pay per diem to Distant Hires, as defined in Article 39(c) above, at the",
-      "clause_hash": "sha256:9cf336ac69a0ce80b0c69920f01fc2a717238189ca38326b1d6496d24bde8f6b",
-      "source": "NY_LOCAL798_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export",
+      "clause_hash": "sha256:e5537c3723d18e15dba46fb156050f2e5d8e548f793415f116ff74d1eab2ba82",
+      "source": "2025 Local 798 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
       "scope_anchor": "The working conditions set forth in this Part IV shall apply to: (a) Employees working on motion pictures in Georgia, Louisiana, Maryland, North Carolina, South Carolina, Virginia and West Virginia",
-      "scope_hash": "sha256:08a9cf5c3a61d1c6cf093c9f8902a3a346c29f395b8a2992563606e5b00eb642"
+      "scope_hash": "sha256:08a9cf5c3a61d1c6cf093c9f8902a3a346c29f395b8a2992563606e5b00eb642",
+      "previous_source": "NY_LOCAL798_2025.txt",
+      "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79",
+      "page": 66
      },
      "notes": "Part IV governs a hire working in the Southeastern States GA/LA/MD/NC/SC/VA/WV. Distant Hires also get a single-occupancy hotel."
     },
@@ -4709,12 +4755,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(e) The Employer shall pay per diem to Distant Hires, as defined in Article 39(c) above, at the",
-      "clause_hash": "sha256:9cf336ac69a0ce80b0c69920f01fc2a717238189ca38326b1d6496d24bde8f6b",
-      "source": "NY_LOCAL798_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export",
+      "clause_hash": "sha256:e5537c3723d18e15dba46fb156050f2e5d8e548f793415f116ff74d1eab2ba82",
+      "source": "2025 Local 798 Majors Agreement.pdf",
+      "last_checked": "2026-12-09",
       "scope_anchor": "The working conditions set forth in this Part IV shall apply to: (a) Employees working on motion pictures in Georgia, Louisiana, Maryland, North Carolina, South Carolina, Virginia and West Virginia",
-      "scope_hash": "sha256:08a9cf5c3a61d1c6cf093c9f8902a3a346c29f395b8a2992563606e5b00eb642"
+      "scope_hash": "sha256:08a9cf5c3a61d1c6cf093c9f8902a3a346c29f395b8a2992563606e5b00eb642",
+      "previous_source": "NY_LOCAL798_2025.txt",
+      "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79",
+      "page": 66
      },
      "notes": "Part IV governs a hire working in the Southeastern States GA/LA/MD/NC/SC/VA/WV. Distant Hires also get a single-occupancy hotel."
     }
@@ -5838,10 +5886,12 @@
      "status": "BRIAN_RULING",
      "watch": {
       "anchor": "the incidental allowance shall be increased to $25",
-      "clause_hash": "sha256:353f5c3b8076f99aadaea16bb019b5f31f59e5d2d37200b89d2ac0dcda102b15",
-      "source": "DGA_BA_2023_moa2026.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:b19bf2c8fe932a49aa17866251589f99e27184a42913bcf984af005058e07e5f",
+      "source": "2026 BA and FLTTA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "DGA_BA_2023_moa2026.txt",
+      "source_sha256": "3080339b89cda04e4de08498ee16073627faef839e2e43483ffe6a65420daa8d",
+      "page": 3
      },
      "notes": "The DGA rate canon carries no meal figure for UPMs/ADs on distant location, only the 13-114 incidental, so ruling R1 prices the meals. Directors are outside Article 13: no incidental."
     },
@@ -5888,10 +5938,12 @@
      "status": "BRIAN_RULING",
      "watch": {
       "anchor": "the incidental allowance shall be increased to $25",
-      "clause_hash": "sha256:353f5c3b8076f99aadaea16bb019b5f31f59e5d2d37200b89d2ac0dcda102b15",
-      "source": "DGA_BA_2023_moa2026.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:b19bf2c8fe932a49aa17866251589f99e27184a42913bcf984af005058e07e5f",
+      "source": "2026 BA and FLTTA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "DGA_BA_2023_moa2026.txt",
+      "source_sha256": "3080339b89cda04e4de08498ee16073627faef839e2e43483ffe6a65420daa8d",
+      "page": 3
      },
      "notes": "The DGA rate canon carries no meal figure for UPMs/ADs on distant location, only the 13-114 incidental, so ruling R1 prices the meals. Directors are outside Article 13: no incidental."
     },
@@ -5938,10 +5990,12 @@
      "status": "BRIAN_RULING",
      "watch": {
       "anchor": "the incidental allowance shall be increased to $25",
-      "clause_hash": "sha256:353f5c3b8076f99aadaea16bb019b5f31f59e5d2d37200b89d2ac0dcda102b15",
-      "source": "DGA_BA_2023_moa2026.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:b19bf2c8fe932a49aa17866251589f99e27184a42913bcf984af005058e07e5f",
+      "source": "2026 BA and FLTTA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "DGA_BA_2023_moa2026.txt",
+      "source_sha256": "3080339b89cda04e4de08498ee16073627faef839e2e43483ffe6a65420daa8d",
+      "page": 3
      },
      "notes": "The DGA rate canon carries no meal figure for UPMs/ADs on distant location, only the 13-114 incidental, so ruling R1 prices the meals. Directors are outside Article 13: no incidental."
     },
@@ -5988,10 +6042,12 @@
      "status": "BRIAN_RULING",
      "watch": {
       "anchor": "the incidental allowance shall be increased to $25",
-      "clause_hash": "sha256:353f5c3b8076f99aadaea16bb019b5f31f59e5d2d37200b89d2ac0dcda102b15",
-      "source": "DGA_BA_2023_moa2026.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:b19bf2c8fe932a49aa17866251589f99e27184a42913bcf984af005058e07e5f",
+      "source": "2026 BA and FLTTA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "DGA_BA_2023_moa2026.txt",
+      "source_sha256": "3080339b89cda04e4de08498ee16073627faef839e2e43483ffe6a65420daa8d",
+      "page": 3
      },
      "notes": "The DGA rate canon carries no meal figure for UPMs/ADs on distant location, only the 13-114 incidental, so ruling R1 prices the meals. Directors are outside Article 13: no incidental."
     }
@@ -6505,10 +6561,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "All performers shall be entitled to a basic per diem allowance for meals on overnight locations,",
-      "clause_hash": "sha256:8f08c5522b119999108757f4b80c34821155169e558440e94ee637a1e1750a47",
-      "source": "SAG_CBA_2014.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:f66fd485b9c06a92b5bc0b5b727c4be0135e4bb3bef0e9f320374e068a5d45ed",
+      "source": "2014 Codified Basic Agreement (CBA).pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "SAG_CBA_2014.txt",
+      "source_sha256": "f5ebacb3821fea36c4469b665d12692a0f0949e03e54d5e8486061728218ed3e",
+      "page": 121
      },
      "notes": "Background actors: 2026 MOA item 29.b, $75 from 2026-07-01 and $80 from 2028-07-01 (not yet a row; needs a position key)."
     },
@@ -6552,11 +6610,14 @@
      "citation": "CBA Sec. 35.B.(2); 2023 MOA item 21",
      "status": "READ_FROM_BYTES",
      "watch": {
-      "anchor": "21\\. Per Diem (Union Proposal No. 30) Increase the per diem amounts in Section 35.B.(2) ofthe",
-      "clause_hash": "sha256:5aa675cc1cafdb807cfe2f4b1a845ace90f35303c1ed0fc8e21ebe91098a45cd",
-      "source": "SAG_CBA_2014_moa2023.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "anchor": "21. Per Diem (Union Proposal No. 30) Increase the per diem amounts in Section 35.B.(2) of the",
+      "clause_hash": "sha256:43037464a0379bea3c3abe8f29638fc1a53ae58a1e50ae831ba1fb17142b2cf8",
+      "source": "2023 CBA and TVA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_anchor": "21\\. Per Diem (Union Proposal No. 30) Increase the per diem amounts in Section 35.B.(2) ofthe",
+      "previous_source": "SAG_CBA_2014_moa2023.txt",
+      "source_sha256": "3c755c871dc8c2f66ba05d11466292d6875ece687a9b128d379c5b870bdd546b",
+      "page": 52
      },
      "notes": "Step date computed: first Sunday after ratification (2023-12-05). Background actors: 2026 MOA item 29.b, $75 from 2026-07-01 and $80 from 2028-07-01 (not yet a row; needs a position key)."
     },
@@ -6600,11 +6661,14 @@
      "citation": "CBA Sec. 35.B.(2); 2023 MOA item 21",
      "status": "READ_FROM_BYTES",
      "watch": {
-      "anchor": "21\\. Per Diem (Union Proposal No. 30) Increase the per diem amounts in Section 35.B.(2) ofthe",
-      "clause_hash": "sha256:5aa675cc1cafdb807cfe2f4b1a845ace90f35303c1ed0fc8e21ebe91098a45cd",
-      "source": "SAG_CBA_2014_moa2023.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "anchor": "21. Per Diem (Union Proposal No. 30) Increase the per diem amounts in Section 35.B.(2) of the",
+      "clause_hash": "sha256:43037464a0379bea3c3abe8f29638fc1a53ae58a1e50ae831ba1fb17142b2cf8",
+      "source": "2023 CBA and TVA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_anchor": "21\\. Per Diem (Union Proposal No. 30) Increase the per diem amounts in Section 35.B.(2) ofthe",
+      "previous_source": "SAG_CBA_2014_moa2023.txt",
+      "source_sha256": "3c755c871dc8c2f66ba05d11466292d6875ece687a9b128d379c5b870bdd546b",
+      "page": 52
      },
      "notes": "Step date computed: two years after the first step. Background actors: 2026 MOA item 29.b, $75 from 2026-07-01 and $80 from 2028-07-01 (not yet a row; needs a position key)."
     },
@@ -6650,9 +6714,11 @@
      "watch": {
       "anchor": "29. Per Diem a. Increase Per Diem (Union Proposal No. 29.a.) Increase the per diem amounts in",
       "clause_hash": "sha256:0a3d028820dd0544d20126bcb0e649d2d129cc2e43c0ff49d3029fcccbd68c9e",
-      "source": "SAG_CBA_2014_moa2026.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2026 CBA and TVA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "SAG_CBA_2014_moa2026.txt",
+      "source_sha256": "ddd692cd9d75bb568120c244e2b34cd885e2eb934f2a1e3064858e220d8c2716",
+      "page": 35
      },
      "notes": "MOA adds $1/$2/$2; the $80 total is arithmetic. Background actors: 2026 MOA item 29.b, $75 from 2026-07-01 and $80 from 2028-07-01 (not yet a row; needs a position key)."
     },
@@ -6674,7 +6740,9 @@
       "report_mode": null,
       "production_mode": null,
       "position": [
-       "background"
+       "background actor",
+       "stand-in",
+       "special ability"
       ]
      },
      "effective": [
@@ -6700,12 +6768,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "All background actors shall be entitled to a basic per diem allowance for meals on overnight locations",
-      "clause_hash": "sha256:fd8ad3a60b0493d795d411230e4c657ee8add7ecb56f2acd96ffb195fb7f09fb",
-      "source": "SAG_CBA_2014_moa2026.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:923d9cb3cd3922c54ec7767fe89ebc2494b7713753be212af878d1c4a99a610e",
+      "source": "2026 CBA and TVA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "SAG_CBA_2014_moa2026.txt",
+      "source_sha256": "ddd692cd9d75bb568120c244e2b34cd885e2eb934f2a1e3064858e220d8c2716",
+      "page": 35
      },
-     "notes": "New in the 2026 MOA; background actors had no per diem clause before 7/1/26. 7/1/26 is \"July 1, 2026 or the first Sunday after ratification\", whichever is later."
+     "notes": "New in the 2026 MOA; background actors had no per diem clause before 7/1/26. 7/1/26 is \"July 1, 2026 or the first Sunday after ratification\", whichever is later. Position key aligned with ot_ladder.background_ny (Brian rule 15, 2026-12-09)."
     },
     {
      "term_id": "SAG_CBA_2014.per_diem.distant.background.2028-07-01",
@@ -6725,7 +6795,9 @@
       "report_mode": null,
       "production_mode": null,
       "position": [
-       "background"
+       "background actor",
+       "stand-in",
+       "special ability"
       ]
      },
      "effective": [
@@ -6751,12 +6823,14 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "All background actors shall be entitled to a basic per diem allowance for meals on overnight locations",
-      "clause_hash": "sha256:fd8ad3a60b0493d795d411230e4c657ee8add7ecb56f2acd96ffb195fb7f09fb",
-      "source": "SAG_CBA_2014_moa2026.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:923d9cb3cd3922c54ec7767fe89ebc2494b7713753be212af878d1c4a99a610e",
+      "source": "2026 CBA and TVA MOA.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "SAG_CBA_2014_moa2026.txt",
+      "source_sha256": "ddd692cd9d75bb568120c244e2b34cd885e2eb934f2a1e3064858e220d8c2716",
+      "page": 35
      },
-     "notes": "New in the 2026 MOA; background actors had no per diem clause before 7/1/26. 7/1/26 is \"July 1, 2026 or the first Sunday after ratification\", whichever is later."
+     "notes": "New in the 2026 MOA; background actors had no per diem clause before 7/1/26. 7/1/26 is \"July 1, 2026 or the first Sunday after ratification\", whichever is later. Position key aligned with ot_ladder.background_ny (Brian rule 15, 2026-12-09)."
     },
     {
      "term_id": "SAG_CBA_2014.ot_ladder.weekly_stunt",
@@ -7342,9 +7416,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -7390,9 +7466,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -7438,9 +7516,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -7478,9 +7558,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:f486cb662dedb9793608544b3c5e1cf64fa186a2468ed4b979b5040d7cff9b67",
-      "source": "LOCAL600_ICG_2021.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2021 Local 600 (Camera) Agreement - Fully Executed.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL600_ICG_2021.txt",
+      "source_sha256": "59c875a73a9077090c7095106af4938774dafdbfd737df1522a53eb1b4ad7d24",
+      "page": 79
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     }
@@ -7946,9 +8028,11 @@
      "watch": {
       "anchor": "Meals on Distant Location. Effective November 2, 2025, employees on Distant Location outside a radius more than fifty (50) miles from Columbus Circle shall be paid a per diem of $50.00",
       "clause_hash": "sha256:2817fab4d49362d083fd9e17865fd9304baa52d9b27388e579b7cf3c0139746c",
-      "source": "NY_LOCAL817_DRV_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2025 Local 817 (Drivers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL817_DRV_2025.txt",
+      "source_sha256": "75809218a3d799b1503889f7d7b2efe1500a1c1958ef432f84916791a1256db1",
+      "page": 20
      },
      "notes": "Features always carry IATSE crew, so the meal figures price. Without IATSE crew: $50/day, which does not step on 10/31/27. 30 to 50 miles: Art. 8(c) actual room and board with minimum meals ($9.50/$14/$16.50 from 11/2/25), not priced."
     },
@@ -8000,9 +8084,11 @@
      "watch": {
       "anchor": "Meals on Distant Location. Effective November 2, 2025, employees on Distant Location outside a radius more than fifty (50) miles from Columbus Circle shall be paid a per diem of $50.00",
       "clause_hash": "sha256:2817fab4d49362d083fd9e17865fd9304baa52d9b27388e579b7cf3c0139746c",
-      "source": "NY_LOCAL817_DRV_2025.txt",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2025 Local 817 (Drivers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL817_DRV_2025.txt",
+      "source_sha256": "75809218a3d799b1503889f7d7b2efe1500a1c1958ef432f84916791a1256db1",
+      "page": 20
      },
      "notes": "Features always carry IATSE crew, so the meal figures price. Without IATSE crew: $50/day, which does not step on 10/31/27. 30 to 50 miles: Art. 8(c) actual room and board with minimum meals ($9.50/$14/$16.50 from 11/2/25), not priced."
     },
@@ -8082,10 +8168,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(c) Location Outside the Metropolitan Area. On all location work outside a thirty mile (30) mile",
-      "clause_hash": "sha256:b85d4f426840db4c5deeb723deb1482ec735fc44cb22176699f8238341e69f54",
-      "source": "NY_LOCAL817_DRV_2025.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:90894943dedb4c8e404f93cc8c8294e2f8369d255d7b1e6dfed6634e8cf23e11",
+      "source": "2025 Local 817 (Drivers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "NY_LOCAL817_DRV_2025.txt",
+      "source_sha256": "75809218a3d799b1503889f7d7b2efe1500a1c1958ef432f84916791a1256db1",
+      "page": 20
      },
      "notes": "Art. 8(e): $50/day beyond 50 miles from 11/2/25, or 14/21/35 (16/22/37 from 10/31/27) when IATSE crew are on the same production, time and place. OPEN: which applies on our features, and whether the $50 steps on 10/31/27. Art. 8(c) table needs a check against the PDF."
     }
@@ -8541,9 +8629,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Room: Art. 3(H)(3), reasonable single occupancy hotel. Meals provided may be deducted at these rates (Art. 3(I)(2)). 8/4/24 and 8/2/26 are the MOA dates \"or the first Sunday after ratification\"."
     },
@@ -8588,9 +8678,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Room: Art. 3(H)(3), reasonable single occupancy hotel. Meals provided may be deducted at these rates (Art. 3(I)(2)). 8/4/24 and 8/2/26 are the MOA dates \"or the first Sunday after ratification\"."
     },
@@ -8635,9 +8727,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Room: Art. 3(H)(3), reasonable single occupancy hotel. Meals provided may be deducted at these rates (Art. 3(I)(2)). 8/4/24 and 8/2/26 are the MOA dates \"or the first Sunday after ratification\"."
     },
@@ -8681,9 +8775,11 @@
      "watch": {
       "anchor": "\"Nearby Hires\" shall be paid a weekly living allowance of no less than $637.00 per week",
       "clause_hash": "sha256:a20c764c9c09d1dce07af91b1e8505ea9b2c0ef2256a6111a48851d63160b245",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 21
      },
      "notes": "Nearby Hire = resides outside 60 miles of the location and inside the Local's jurisdiction. Living allowance in place of room and meals; on the employee's request the Employer may provide a single occupancy room instead. Not priced by the app yet (it queries work_relation distant only)."
     },
@@ -8727,9 +8823,11 @@
      "watch": {
       "anchor": "\"Nearby Hires\" shall be paid a weekly living allowance of no less than $637.00 per week",
       "clause_hash": "sha256:a20c764c9c09d1dce07af91b1e8505ea9b2c0ef2256a6111a48851d63160b245",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 21
      },
      "notes": "Nearby Hire = resides outside 60 miles of the location and inside the Local's jurisdiction. Living allowance in place of room and meals; on the employee's request the Employer may provide a single occupancy room instead. Not priced by the app yet (it queries work_relation distant only)."
     },
@@ -8773,9 +8871,11 @@
      "watch": {
       "anchor": "\"Nearby Hires\" shall be paid a weekly living allowance of no less than $637.00 per week",
       "clause_hash": "sha256:a20c764c9c09d1dce07af91b1e8505ea9b2c0ef2256a6111a48851d63160b245",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 21
      },
      "notes": "Nearby Hire = resides outside 60 miles of the location and inside the Local's jurisdiction. Living allowance in place of room and meals; on the employee's request the Employer may provide a single occupancy room instead. Not priced by the app yet (it queries work_relation distant only)."
     },
@@ -8819,9 +8919,11 @@
      "watch": {
       "anchor": "\"Nearby Hires\" shall be paid a weekly living allowance of no less than $637.00 per week",
       "clause_hash": "sha256:a20c764c9c09d1dce07af91b1e8505ea9b2c0ef2256a6111a48851d63160b245",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(H)(2); 2024-2027 MOA item 11",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 21
      },
      "notes": "Nearby Hire = resides outside 60 miles of the location and inside the Local's jurisdiction. Living allowance in place of room and meals; on the employee's request the Employer may provide a single occupancy room instead. Not priced by the app yet (it queries work_relation distant only)."
     }
@@ -10715,9 +10817,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -10763,9 +10867,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -10811,9 +10917,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -10851,9 +10959,11 @@
      "watch": {
       "anchor": "On distant location productions, reasonable notice of termination, whenever possible, must be given",
       "clause_hash": "sha256:ef83ec649547877b87ab4905d305e31e7429fcb7eda660bafbec85b0404f31ed",
-      "source": "IATSE_WCSL_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 IATSE Basic Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "IATSE_WCSL_2024.txt",
+      "source_sha256": "d5627c55901533f9cb7738d2c8abe57227c5b2ad79bddfe9831ca13983ce57f1",
+      "page": 154
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Payroll Company provisions (Art. on Payroll Companies, para E)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     }
@@ -11290,9 +11400,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -11338,9 +11450,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -11386,9 +11500,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -11459,9 +11575,11 @@
      "watch": {
       "anchor": "35. Traveling Expenses and Accommodations The employee's necessary traveling expenses, meals and",
       "clause_hash": "sha256:37d7d07b6ef2048b16924b039e0bf1be928ce61f43434877004416a110b3d591",
-      "source": "TEAMSTERS399_DRV_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 399 (Drivers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "TEAMSTERS399_DRV_2024.txt",
+      "source_sha256": "e468fe2e6e15ebe6102eebc798054fde4d9bf3a94ac203111d351ff9e8dfc009",
+      "page": 171
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 35). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent. Also in the contract: Para 40(h)(1): per_diem [{\"from\": \"2024-10-06\", \"to\": \"2027-07-31\", \"daily\": 50, \"breakfast\": null, \"lunch\": null, \"dinner\": null, \"incidentals\": null, \"lodging_allowance\": null}]; Para 18(k)(1): per_diem [{\"from\": \"2024-10-06\", \"to\": \"2027-07-31\", \"daily\": 50, \"breakfast\": null, \"lunch\": null, \"dinner\": null, \"incidentals\": null, \"lodging_allowance\": null}]"
     },
@@ -11496,10 +11614,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "\"On Call\" employees shall receive, in addition to their current studio rate, a distant location",
-      "clause_hash": "sha256:07410f55a2cd7153d6b3964e7c493adec057562afa1762964090055ef64cc915",
-      "source": "TEAMSTERS399_DRV_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:acd4a5fc4cad850139e5b1894e2f177d52911e618b83d13e1106aa2708bacd6b",
+      "source": "2024 Local 399 (Drivers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "TEAMSTERS399_DRV_2024.txt",
+      "source_sha256": "e468fe2e6e15ebe6102eebc798054fde4d9bf3a94ac203111d351ff9e8dfc009",
+      "page": 168
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -12228,9 +12348,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -12276,9 +12398,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -12324,9 +12448,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -12364,9 +12490,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:2fbf57baa5b91dc9372226a728c07577747666083533e7dbd25a774cf8ffa128",
-      "source": "LOCAL44_2021.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2021 Local 44 Agreement - Fully Executed.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL44_2021.txt",
+      "source_sha256": "8ae41607f0b173d5b37ded965bd332a51a9c72d5cb1fcae2268b2dae026421f0",
+      "page": 82
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     },
@@ -12401,10 +12529,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Employees hired under the \"On Call\" schedule shall receive, in addition to their current studio",
-      "clause_hash": "sha256:e811623b97b5f67580d96de5484fb3d7d4c781fc466bc633a503e76a0d6ccb55",
-      "source": "LOCAL44_2021.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:a2d8b2d0c7431277d5719a41dc82cb139b5312f11b93823a3d370e05a0746b82",
+      "source": "2021 Local 44 Agreement - Fully Executed.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL44_2021.txt",
+      "source_sha256": "8ae41607f0b173d5b37ded965bd332a51a9c72d5cb1fcae2268b2dae026421f0",
+      "page": 79
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -18009,9 +18139,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -18057,9 +18189,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -18105,9 +18239,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -18162,9 +18298,11 @@
      "watch": {
       "anchor": "14. TRAVELING EXPENSES AND ACCOMMODATIONS (a) Traveling Expenses The employee's necessary traveling",
       "clause_hash": "sha256:84457263e6c8f8cb992512ea2dbefb61897f1a5419be133aa32fdaaf1858d579",
-      "source": "TEAMSTERS399_LM_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 399 (Location Managers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "TEAMSTERS399_LM_2024.txt",
+      "source_sha256": "67c55e907698f38cebe0f8b59996094dcdae3cc11b6817801c78370b96a7023c",
+      "page": 54
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 14(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent. Also in the contract: Para 37(b) (as amended by 2024 MOA item 6): per_diem [{\"from\": \"2024-08-01\", \"to\": \"2027-07-31\", \"daily\": 27.5, \"breakfast\": null, \"lunch\": null, \"dinner\": null, \"incidentals\": null, \"lodging_allowance\": null}]"
     },
@@ -18199,10 +18337,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "12. DISTANT LOCATION MINIMUM WAGE SCALE (a) All employees shall receive, in addition to their",
-      "clause_hash": "sha256:87331078b53e697703ee374d18a45a5624035128d6044f5b8f0fea919737e777",
-      "source": "TEAMSTERS399_LM_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:e079f1437633b99df726ab4b128d8a969337aa7a08899353ea37ccb2c3ba5005",
+      "source": "2024 Local 399 (Location Managers) Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "TEAMSTERS399_LM_2024.txt",
+      "source_sha256": "67c55e907698f38cebe0f8b59996094dcdae3cc11b6817801c78370b96a7023c",
+      "page": 51
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -18485,9 +18625,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -18533,9 +18675,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -18581,9 +18725,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -18621,9 +18767,11 @@
      "watch": {
       "anchor": "The regular pay day will be on Friday for employees working on distant location. The parties",
       "clause_hash": "sha256:fc847183b6843248ccfbb7597ab0d6ad5fa7badb0c5a15ab902bbb389ccf952b",
-      "source": "TEAMSTERS399_817_CASTING_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 399-817 Casting Directors Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "TEAMSTERS399_817_CASTING_2024.txt",
+      "source_sha256": "7a5fb204c035c6af4e37db836ef9ed9ee4e2058c08001acb3014ab83a007dddf",
+      "page": 18
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Art. 8 (pay day only)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     }
@@ -19283,9 +19431,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -19331,9 +19481,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -19379,9 +19531,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -19419,9 +19573,11 @@
      "watch": {
       "anchor": "The employee’s necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:b91acd10fc12d120994c1689f6d0ebc810a138b84fab27f3020e3f370033364e",
-      "source": "BASICCRAFTS_LOCAL40_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 40 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL40_2024.txt",
+      "source_sha256": "e3547243017c2687e16de5a7d2b376fe819ab2ddd2150717c62215f44c4cfd3d",
+      "page": 159
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     },
@@ -19456,10 +19612,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Employees hired under the “on call” schedule shall receive, in addition to their current studio",
-      "clause_hash": "sha256:de29a67cc366b077c2871e7f7bb0f9e1fa617137aa6295fc7679a74253b3e895",
-      "source": "BASICCRAFTS_LOCAL40_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:8a512fab41a95f6d4a259467516d0bd13d0ac20704ddfa655703c72cd8746902",
+      "source": "2024 Local 40 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL40_2024.txt",
+      "source_sha256": "e3547243017c2687e16de5a7d2b376fe819ab2ddd2150717c62215f44c4cfd3d",
+      "page": 155
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -20119,9 +20277,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -20167,9 +20327,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -20215,9 +20377,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -20255,9 +20419,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:98ade95e3205732b60725b339114772e164ef419f656167ce48e5662c5a6d367",
-      "source": "BASICCRAFTS_LOCAL78_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 78 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL78_2024.txt",
+      "source_sha256": "f43cec41d223687e7284d464f95a6d841598d8a2e2086deba27355b66455170b",
+      "page": 132
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     },
@@ -20292,10 +20458,12 @@
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Employees hired under the \"On Call\" schedule shall receive, in addition to their current studio",
-      "clause_hash": "sha256:3317f0cfe825e014582f0e09cea34b2079a6d64c08cd0d5ea7548366bf6be8f4",
-      "source": "BASICCRAFTS_LOCAL78_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "clause_hash": "sha256:5864dfeaf6128673b7290c7df9ac7ff5e2282beee9028f179bffe8490c160c5c",
+      "source": "2024 Local 78 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL78_2024.txt",
+      "source_sha256": "f43cec41d223687e7284d464f95a6d841598d8a2e2086deba27355b66455170b",
+      "page": 128
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -20956,9 +21124,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -21004,9 +21174,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -21052,9 +21224,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -21092,9 +21266,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:98ade95e3205732b60725b339114772e164ef419f656167ce48e5662c5a6d367",
-      "source": "BASICCRAFTS_LOCAL724_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 724 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL724_2024.txt",
+      "source_sha256": "e95cbe201c2958d85bdaa0262e7a91f4728417b8189f9ac6f9d35fd86bf0b238",
+      "page": 136
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     },
@@ -21130,9 +21306,11 @@
      "watch": {
       "anchor": "Employees hired under the \"on call\" schedule shall receive, in addition to their current studio",
       "clause_hash": "sha256:ce2a63e82ad60fc4d97c985a21f26f3b9fabd1b87bf7fc7da1d6d3c8d1a0fc33",
-      "source": "BASICCRAFTS_LOCAL724_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 724 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL724_2024.txt",
+      "source_sha256": "e95cbe201c2958d85bdaa0262e7a91f4728417b8189f9ac6f9d35fd86bf0b238",
+      "page": 132
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -21792,9 +21970,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -21840,9 +22020,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -21888,9 +22070,11 @@
      "watch": {
       "anchor": "The Employer shall pay per diem to Distant Hires, as defined in Article 3(H)(1)(c) above, at the following rates per day:",
       "clause_hash": "sha256:83d7f7dee6b0e67966a0a82035dba7a3d127f70bf02d27667d2f13085c2c7d2c",
-      "source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
-      "last_checked": "2026-11-14",
-      "hash_text": "Drive text export"
+      "source": "2024 Area Standards Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2024 Area Standards Agreement.pdf Art. 3(I)(1); 2024-2027 MOA item 12",
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530",
+      "page": 22
      },
      "notes": "Where the contract furnishes meals with no figure, budget the IATSE Area Standards per diem. Watched on the ASA clause."
     },
@@ -21928,9 +22112,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:1a3b03bbcbfafdc149b0686c766063a9654561ceea4ebfa80bcd43f0d734cc78",
-      "source": "BASICCRAFTS_LOCAL755_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 755 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL755_2024.txt",
+      "source_sha256": "9104967bb2f2da6235a61fb7f0ca37dcfd1da07eaa87b39ea8e19cab510fb690",
+      "page": 135
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     },
@@ -21966,9 +22152,11 @@
      "watch": {
       "anchor": "Employees hired under the \"On Call\" schedule shall receive, in addition to their current studio",
       "clause_hash": "sha256:abe9356e901b548fec893513c186a8f5ee8a320ef706e487c629a85d22ec529c",
-      "source": "BASICCRAFTS_LOCAL755_2024.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2024 Local 755 Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "BASICCRAFTS_LOCAL755_2024.txt",
+      "source_sha256": "9104967bb2f2da6235a61fb7f0ca37dcfd1da07eaa87b39ea8e19cab510fb690",
+      "page": 132
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -23137,9 +23325,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:f486cb662dedb9793608544b3c5e1cf64fa186a2468ed4b979b5040d7cff9b67",
-      "source": "LOCAL800_IMA_2018.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2018_Local_800_Illustrators_Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL800_IMA_2018.txt",
+      "source_sha256": "af75c5cfc914e5262832a5660367643651615b7331a81c1be5d93468353c2662",
+      "page": 64
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     },
@@ -23175,9 +23365,11 @@
      "watch": {
       "anchor": "Employees hired under the \"On Call\" schedule shall receive, in addition to their current studio",
       "clause_hash": "sha256:e5557008289a7081c29559a1a6f53d1eb2559ae8bfc90269850a9dc41a61fded",
-      "source": "LOCAL800_IMA_2018.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2018_Local_800_Illustrators_Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL800_IMA_2018.txt",
+      "source_sha256": "af75c5cfc914e5262832a5660367643651615b7331a81c1be5d93468353c2662",
+      "page": 60
      },
      "notes": "Paid in addition to the studio rate on distant location days."
     }
@@ -23756,9 +23948,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:f486cb662dedb9793608544b3c5e1cf64fa186a2468ed4b979b5040d7cff9b67",
-      "source": "LOCAL800_SDMM_2018.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2018_Local_800_Set_Designers_Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL800_SDMM_2018.txt",
+      "source_sha256": "4ddde9d6168bfebafa38c7c047aa5f81ac11055207efe3658403293a84af700e",
+      "page": 56
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     }
@@ -24250,9 +24444,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the",
       "clause_hash": "sha256:fef196664af19cf5995439ddde5184a2708d26669bda3587865d4e7a4015f92c",
-      "source": "LOCAL800_STG_2018.txt",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2018_Local_800_Scenic_Artists_Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "LOCAL800_STG_2018.txt",
+      "source_sha256": "e6ee7ac691861abca4663b7dc2ac284e75f1559e57a7d5501827c2376a3d8a90",
+      "page": 56
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
     }
@@ -24558,9 +24754,11 @@
      "watch": {
       "anchor": "The employee's necessary traveling expenses, meals and lodging shall be made available at the Producer's expense.",
       "clause_hash": "sha256:f486cb662dedb9793608544b3c5e1cf64fa186a2468ed4b979b5040d7cff9b67",
-      "source": "2018_Local_800_Art_Directors_Agreement.pdf Para 37",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2018_Local_800_Art_Directors_Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2018_Local_800_Art_Directors_Agreement.pdf Para 37",
+      "source_sha256": "494499fe8c83f77e06a75e667f841b5ad49b160300de91e1cc01f75c2f5c8055",
+      "page": 44
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no meal figure; single room where reasonably available (37(b)). Unchanged by the 2024 Local 800 AD MOA (items 1-3 only). WATCH row: carries no price, so the IATSE_WCSL_2024 inheritance applies if the Basic Agreement carries a figure. OPEN for Brian: which per diem to budget (prior NY budgets borrowed Local 52 $70/$75)."
     },
@@ -24595,9 +24793,11 @@
      "watch": {
       "anchor": "a distant location allowance of six dollars ($6.00) per diem.",
       "clause_hash": "sha256:16af680719468cb11b8d5563d20e34582fcc92ed1ae9430f35d667ac9506d01d",
-      "source": "2018_Local_800_Art_Directors_Agreement.pdf Para 31(c)",
-      "last_checked": "2026-10-19",
-      "hash_text": "Drive text export"
+      "source": "2018_Local_800_Art_Directors_Agreement.pdf",
+      "last_checked": "2026-12-09",
+      "previous_source": "2018_Local_800_Art_Directors_Agreement.pdf Para 31(c)",
+      "source_sha256": "494499fe8c83f77e06a75e667f841b5ad49b160300de91e1cc01f75c2f5c8055",
+      "page": 42
      },
      "notes": "Paid in addition to the studio rate on distant location days; departure and return days count (31(d))."
     }
@@ -25182,7 +25382,7 @@
      "watch": {
       "anchor": "Notwithstanding the provisions of Section 26(a) above, any individual who is hired in New York or New Jersey to work in Connecticut, Delaware",
       "clause_hash": "sha256:1df594a3b3a0c50c663ffc41500abc12f2530da780ba691dbe6d60727b945190",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      }
     }
    },
@@ -25190,7 +25390,15 @@
     "file": "2024 Local 52 Majors Agreement.pdf",
     "drive_path": "Canons/Union Contracts/AMPTP Contracts/IATSE - New York - Local 52",
     "pages": 138,
-    "sha256": "1be7c414053f2bf7a151cba8ba4beda3a182eef2089b3323b6b14d7f0007f72b"
+    "sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738",
+    "superseded": [
+     {
+      "file": "2024 Local 52 Majors Agreement (superseded, May 2026 edition).pdf",
+      "sha256": "1be7c414053f2bf7a151cba8ba4beda3a182eef2089b3323b6b14d7f0007f72b",
+      "until": "2026-12-09",
+      "note": "May 2026 edition. The 2026-10-29 edition differs only in Sec. 22(f) (meal-delay top step now \"at the prevailing rate\"); no canon row cites 22(f). Brian 2026-12-09."
+     }
+    ]
    },
    "terms": [
     {
@@ -25225,7 +25433,7 @@
      "watch": {
       "anchor": "A work day consists of a minimum of eight (8) hours, excluding meal periods.",
       "clause_hash": "sha256:2173bbf61a980ee9a49d12409a76cdd90035d14e438e270122b247ed6410a44b",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Hourly scale. Workweek is 5 or 6 consecutive days out of 7 (Sec. 29). 1.5x also after 40 straight-time hours in the week (Sec. 30(a))."
     },
@@ -25277,7 +25485,7 @@
      "watch": {
       "anchor": "For all hours worked in excess of eight (8) hours of work on the first through the fifth work days in a workweek",
       "clause_hash": "sha256:34eea83459580ad0e4748a8344407331591d4795837b74085a90ccd78e066816",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Theatrical. No 2.5x step anywhere in Part B. 3x after 15 elapsed only for pictures commencing PP on or after 10/20/24. Not compounded."
     },
@@ -25329,7 +25537,7 @@
      "watch": {
       "anchor": "and for the first twelve (12) hours worked (or for the first fourteen (14) elapsed hours if applicable",
       "clause_hash": "sha256:ec0ce9738a1245cd65dc3492c5e02fbb9b0806964df143c9718b519e2fecedd1",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "1.5x for the first 12 hours worked on a 6th day; 2x after 12 (Sec. 30(b)(1), any work day); 3x after 15 elapsed (PP on or after 10/20/24)."
     },
@@ -25377,7 +25585,7 @@
      "watch": {
       "anchor": "For all hours worked on a seventh workday in the employee's workweek or on a holiday",
       "clause_hash": "sha256:c031f8209c822d481dcb9ae5dc0b8230d84c171d6c0371bea131b875717d7bc1",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "3x after 15 elapsed only for pictures commencing PP on or after 10/20/24."
     },
@@ -25438,7 +25646,7 @@
      "watch": {
       "anchor": "The meal period provisions set forth in Section 22 above shall apply to employees working on productions in Connecticut, Delaware",
       "clause_hash": "sha256:8ce4de4b8cbf70f2c6f2d9c9da2af7b5c19eeb835b7b8b5af4e7c630f788b54c",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Meal periods per Part A Sec. 22; Part B penalty amounts differ (non-studio schedule shown)."
     },
@@ -25476,7 +25684,7 @@
      "watch": {
       "anchor": "The Employer shall pay each employee housed on distant location four (4) hours at the employee's scale hourly rate for each idle sixth or seventh day",
       "clause_hash": "sha256:b6903350df78f70ebce952855a742d6eb265bdbab423771fbab5710571116a0c",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Per idle 6th or 7th day in a workweek while housed on distant location. The contribution is a per-day amount, not hours."
     },
@@ -25528,7 +25736,7 @@
      "watch": {
       "anchor": "\"Travel Only\" Day: For any day of the week (including holidays) on which an employee travels only",
       "clause_hash": "sha256:66301fbf8662f3d15b12cb8bf604721678703826c2b3253090afcc99246ebfdf",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Sec. 27 also carries Part A Sec. 7(c) travel time over to Part B."
     },
@@ -25626,7 +25834,7 @@
      "watch": {
       "anchor": "The following days shall be recognized as holidays for employees employed under the provisions of Part B of this Agreement",
       "clause_hash": "sha256:fa60874f316afc4373d9817cb95b2cbd5ff90844073a835f532ad6e4e26eb4c5",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Non-accrual (J5), unlike Part A (4.583% lump sum). Good Friday is a Part B holiday; Veterans' Day is not."
     },
@@ -25688,7 +25896,7 @@
      "watch": {
       "anchor": "The Employer shall make pension, welfare and annuity contributions on behalf of employees covered under Part B of this Agreement",
       "clause_hash": "sha256:83db97c0ea81077db73e85935026d36f08ff7450a11b146c37ce473a3e8eb9e9",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Per day worked, not per hour. No fringe global yet: fringe canon item."
     },
@@ -25776,7 +25984,7 @@
      "watch": {
       "anchor": "A Local Hire is defined as any employee whose principal residence is within sixty (60) miles of the respective production location.",
       "clause_hash": "sha256:46a89accb8abd42b8e83a0fa56fafbc3a79c87f01671c6bd8e76dd890dd6c7ed",
-      "last_checked": "2026-10-14"
+      "last_checked": "2026-12-09"
      },
      "notes": "Provided meals may be deducted from per diem at the stated rates (33(e)(2))."
     }
