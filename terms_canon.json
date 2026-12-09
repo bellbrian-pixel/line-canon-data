@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-11-14",
+ "generated": "2026-12-08",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -6757,6 +6757,65 @@
       "hash_text": "Drive text export"
      },
      "notes": "New in the 2026 MOA; background actors had no per diem clause before 7/1/26. 7/1/26 is \"July 1, 2026 or the first Sunday after ratification\", whichever is later."
+    },
+    {
+     "term_id": "SAG_CBA_2014.ot_ladder.weekly_stunt",
+     "topic": "ot_ladder",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "standard"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "pay_basis": "weekly",
+      "position": [
+       "weekly stunt performer"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "weekly_ot",
+      "increment_hours": 0.1,
+      "daily": [
+       {
+        "after_hours": 10,
+        "basis": "worked",
+        "factor": 2.0
+       }
+      ],
+      "weekly": {
+       "studio": {
+        "after_hours": 44,
+        "factor": 1.5,
+        "days": 5
+       },
+       "overnight_location": {
+        "after_hours": 48,
+        "factor": 1.5,
+        "days": 6,
+        "included_ot_hours_at_straight": 4
+       }
+      },
+      "daily_ot_hours_excluded_from_weekly": true,
+      "hourly_basis": "weekly base / 44 (Sch. B Sec. 9.A(3))",
+      "ot_base": "aggregate or adjusted compensation; a travel-only day on base without adjustments"
+     },
+     "citation": "Sch. H Pt. II Sec. 8-9, incorporating Sch. B Sec. 9 and 13",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Overtime shall be computed and paid pursuant to the provisions of Section 13 of Schedule B which is incorporated herein",
+      "clause_hash": "sha256:9492e3e12a3f775269f30caba49fcd9b165587c0abff099ab0d045acc751b3dd",
+      "last_checked": "2026-12-08"
+     },
+     "notes": "Same ladder as SAG_CBA_2014.ot_ladder.weekly_performer (Sch. H Pt. II Sec. 8 incorporates Sch. B Sec. 13; Sec. 9 incorporates Sch. B Sec. 9). Distant weeks at weekly/44: 8-hr 48, 10-hr 51, 11-hr 61, 12-hr 71, 13-hr 81 pay hours (SAGWSTU8D to SAGWSTU13D). Pt. II covers theatrical weekly stunts whose gross weekly compensation including base pay and adjustments (not overtime) is at or under 6,200; 6,350 for contracts on or after 12/8/24; 6,500 on or after 7/1/27 (2026 MOA p. 31). Above that, Sch. H Pt. III. Brian rule 15, 2026-12-08."
     }
    ]
   },
