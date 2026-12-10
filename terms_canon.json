@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -77,7 +77,8 @@
       ],
       "commencing_on_or_after": null,
       "report_mode": null,
-      "production_mode": null
+      "production_mode": null,
+      "pay_basis": "weekly"
      },
      "effective": [],
      "value": {
@@ -116,7 +117,8 @@
       ],
       "commencing_on_or_after": null,
       "report_mode": null,
-      "production_mode": null
+      "production_mode": null,
+      "pay_basis": "daily"
      },
      "effective": [],
      "value": {
