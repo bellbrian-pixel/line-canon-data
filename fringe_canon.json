@@ -1,0 +1,2726 @@
+{
+ "schema": "fringe_canon/1",
+ "generated_at": "2026-12-10",
+ "rule": "A fringe step runs until a new contract replaces it. Missing figures are procurement, never a value.",
+ "rows": [
+  {
+   "global": "DGAPHPEN",
+   "canon": "DGA",
+   "section": "PENSION & HEALTH CONTRIBUTIONS - THEATRICAL FEATURES (Basic Agreement)",
+   "item": "Pension contribution",
+   "scope": "All DGA-covered employees, employer share",
+   "type": "INPUT",
+   "value": 0.0875,
+   "next": 0.0875,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2027-06-30",
+     "value": 0.0875,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current (PP on/after 7/1/26)"
+    },
+    {
+     "from": "2027-07-01",
+     "to": null,
+     "value": 0.0875,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (PP on/after 7/1/27)"
+    }
+   ]
+  },
+  {
+   "global": "DGAPHHEALTH",
+   "canon": "DGA",
+   "section": "PENSION & HEALTH CONTRIBUTIONS - THEATRICAL FEATURES (Basic Agreement)",
+   "item": "Health contribution",
+   "scope": "All DGA-covered employees, employer share",
+   "type": "INPUT",
+   "value": 0.135,
+   "next": 0.14,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2027-06-30",
+     "value": 0.135,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current (PP on/after 7/1/26)"
+    },
+    {
+     "from": "2027-07-01",
+     "to": null,
+     "value": 0.14,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (PP on/after 7/1/27)"
+    }
+   ]
+  },
+  {
+   "global": "DGAPPLF",
+   "canon": "DGA",
+   "section": "PENSION & HEALTH CONTRIBUTIONS - THEATRICAL FEATURES (Basic Agreement)",
+   "item": "Paid Parental Leave Fund contribution",
+   "scope": "All DGA-covered employees, employer share",
+   "type": "INPUT",
+   "value": 0.0025,
+   "next": 0.0025,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2027-06-30",
+     "value": 0.0025,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current (PP on/after 7/1/26)"
+    },
+    {
+     "from": "2027-07-01",
+     "to": null,
+     "value": 0.0025,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (PP on/after 7/1/27)"
+    }
+   ]
+  },
+  {
+   "global": "DGAUPMADHEALTH",
+   "canon": "DGA",
+   "section": "PENSION & HEALTH CONTRIBUTIONS - THEATRICAL FEATURES (Basic Agreement)",
+   "item": "Supplemental Health contribution on vacation / COA / Extended Workday pay",
+   "scope": "UPMs, Assistant Directors, Associate Directors only",
+   "type": "INPUT",
+   "value": 0.145,
+   "next": 0.145,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2027-06-30",
+     "value": 0.145,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current (PP on/after 7/1/26)"
+    },
+    {
+     "from": "2027-07-01",
+     "to": null,
+     "value": 0.145,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (PP on/after 7/1/27)"
+    }
+   ]
+  },
+  {
+   "global": "DGAVAC",
+   "canon": "DGA",
+   "section": "VACATION & HOLIDAY PAY - THEATRICAL FEATURES (full-budget features)",
+   "item": "Vacation pay",
+   "scope": "UPMs, Assistant Directors, Associate Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 0.04,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 0.04,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    }
+   ]
+  },
+  {
+   "global": "DGAHOL",
+   "canon": "DGA",
+   "section": "VACATION & HOLIDAY PAY - THEATRICAL FEATURES (full-budget features)",
+   "item": "Holiday pay",
+   "scope": "UPMs, Assistant Directors, Associate Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 0.04583,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 0.04583,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    }
+   ]
+  },
+  {
+   "global": "DGAVACHOL",
+   "canon": "DGA",
+   "section": "VACATION & HOLIDAY PAY - THEATRICAL FEATURES (full-budget features)",
+   "item": "Total vacation + holiday",
+   "scope": "UPMs, Assistant Directors, Associate Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 0.08583,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 0.08583,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    }
+   ]
+  },
+  {
+   "global": "DGADINNER",
+   "canon": "DGA",
+   "section": "FLAT-DOLLAR ALLOWANCES (Basic Agreement, national)",
+   "item": "Dinner Allowance",
+   "scope": "UPMs, Assistant Directors, Associate Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 33,
+   "next": 34,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-06-30",
+     "value": 33,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 34,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (7/1/28 unless noted)"
+    }
+   ]
+  },
+  {
+   "global": "DGADISTLOC",
+   "canon": "DGA",
+   "section": "FLAT-DOLLAR ALLOWANCES (Basic Agreement, national)",
+   "item": "Distant Location Incidental Allowance",
+   "scope": "UPMs, Assistant Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 24,
+   "next": 25,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-06-30",
+     "value": 24,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 25,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (7/1/28 unless noted)"
+    }
+   ]
+  },
+  {
+   "global": "DGAUW",
+   "canon": "DGA",
+   "section": "FLAT-DOLLAR ALLOWANCES (Basic Agreement, national)",
+   "item": "Underwater Work Allowance",
+   "scope": "First/Second Assistant Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 194,
+   "next": 199,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-06-30",
+     "value": 194,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 199,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (7/1/28 unless noted)"
+    }
+   ]
+  },
+  {
+   "global": "DGAAIR",
+   "canon": "DGA",
+   "section": "FLAT-DOLLAR ALLOWANCES (Basic Agreement, national)",
+   "item": "Aircraft Flight Allowance",
+   "scope": "First/Second Assistant Directors ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 194,
+   "next": 199,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-06-30",
+     "value": 194,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 199,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (7/1/28 unless noted)"
+    }
+   ]
+  },
+  {
+   "global": "DGAWRAP",
+   "canon": "DGA",
+   "section": "FLAT-DOLLAR ALLOWANCES (Basic Agreement, national)",
+   "item": "Wrap Supervision Allowance",
+   "scope": "Second Assistant Director ONLY - does NOT apply to Directors",
+   "type": "INPUT",
+   "value": 62,
+   "next": 64,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-06-30",
+     "value": 62,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 64,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (7/1/28 unless noted)"
+    }
+   ]
+  },
+  {
+   "global": "DGALEADIN",
+   "canon": "DGA",
+   "section": "FLAT-DOLLAR ALLOWANCES (Basic Agreement, national)",
+   "item": "Lead-In Fee",
+   "scope": "DIRECTORS ONLY - does NOT apply to UPMs/ADs (the one allowance on this tab that runs the other way)",
+   "type": "INPUT",
+   "value": 121,
+   "next": 124,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-06-30",
+     "value": 121,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Current"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 124,
+     "basis": "published",
+     "source": "DGA_ratecanon_v1.xlsx / Projected (7/1/28 unless noted)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPHPRIN",
+   "canon": "SAG",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PERCENTAGE OF COVERED WAGES, BY PERFORMER CATEGORY (CBA Sec. 34 / TVA Sec. 22, as amended by the 2026 MOA)",
+   "item": "Principal Performers (Sch. A, B, C, D, E, F, G-I, H, J)",
+   "scope": "% of covered compensation incl. travel/hold-day wages; excl. per diem, lodging, airfare. CBA Sec. 34 / TVA Sec. 22.",
+   "type": "INPUT",
+   "value": 0.21,
+   "next": 0.22,
+   "steps": [
+    {
+     "from": "2025-07-01",
+     "to": "2026-09-05",
+     "value": 0.21,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 07/01/25-09/05/26 (current)"
+    },
+    {
+     "from": "2026-09-06",
+     "to": null,
+     "value": 0.22,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 09/06/26- (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPHBG",
+   "canon": "SAG",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PERCENTAGE OF COVERED WAGES, BY PERFORMER CATEGORY (CBA Sec. 34 / TVA Sec. 22, as amended by the 2026 MOA)",
+   "item": "Background Actors (Sch. X, Parts I & II)",
+   "scope": "% of covered compensation, same exclusions as above. CBA Sec. 34 / TVA Sec. 22; Schedule X.",
+   "type": "INPUT",
+   "value": 0.205,
+   "next": 0.215,
+   "steps": [
+    {
+     "from": "2025-07-01",
+     "to": "2026-09-05",
+     "value": 0.205,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 07/01/25-09/05/26 (current)"
+    },
+    {
+     "from": "2026-09-06",
+     "to": null,
+     "value": 0.215,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 09/06/26- (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPHLOW",
+   "canon": "SAG",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PERCENTAGE OF COVERED WAGES, BY PERFORMER CATEGORY (CBA Sec. 34 / TVA Sec. 22, as amended by the 2026 MOA)",
+   "item": "Sideletter K reduced rate - Pilots, Presentations, first two production seasons of a one-hour series, and (NEW, 2026 MOA) first two seasons of a half-hour series",
+   "scope": "Reduced P&H rate under Sideletter K. Scope expanded by 2026 MOA to half-hour series for seasons commencing principal photography on/after 7/1/26.",
+   "type": "INPUT",
+   "value": 0.165,
+   "next": 0.165,
+   "steps": [
+    {
+     "from": "2025-07-01",
+     "to": "2026-09-05",
+     "value": 0.165,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 07/01/25-09/05/26 (current)"
+    },
+    {
+     "from": "2026-09-06",
+     "to": null,
+     "value": 0.165,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 09/06/26- (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPPLF",
+   "canon": "SAG",
+   "section": "PAID PARENTAL LEAVE FUND CONTRIBUTION - NEW, 2026 MOA (CBA Sec. 34.1 / TVA Sec. 22.2)",
+   "item": "Paid Parental Leave Fund contribution",
+   "scope": "% of gross compensation, same base/caps/exceptions as CBA Sec. 34 / TVA Sec. 22 (P&H). New fund recommended to the SAG-AFTRA Health Plan Trustees.",
+   "type": "INPUT",
+   "value": 0,
+   "next": 0.0025,
+   "steps": [
+    {
+     "from": "2025-07-01",
+     "to": "2028-06-30",
+     "value": 0,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 07/01/25-06/30/28 (current)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 0.0025,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Value 07/01/28- (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDB",
+   "canon": "SAG",
+   "section": "PER DIEM - PRINCIPAL PERFORMERS, OVERNIGHT/DISTANT LOCATION (CBA Sec. 35(B)(2) / TVA Sec. 65(b))",
+   "item": "Breakfast",
+   "scope": "Principal performers, overnight/distant locations",
+   "type": "INPUT",
+   "value": 16,
+   "next": 17,
+   "steps": [
+    {
+     "from": "2025-12-07",
+     "to": "2028-06-30",
+     "value": 16,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/25 (current, eff. 12/07/25)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 17,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDL",
+   "canon": "SAG",
+   "section": "PER DIEM - PRINCIPAL PERFORMERS, OVERNIGHT/DISTANT LOCATION (CBA Sec. 35(B)(2) / TVA Sec. 65(b))",
+   "item": "Lunch",
+   "scope": "Principal performers, overnight/distant locations",
+   "type": "INPUT",
+   "value": 22,
+   "next": 24,
+   "steps": [
+    {
+     "from": "2025-12-07",
+     "to": "2028-06-30",
+     "value": 22,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/25 (current, eff. 12/07/25)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 24,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDD",
+   "canon": "SAG",
+   "section": "PER DIEM - PRINCIPAL PERFORMERS, OVERNIGHT/DISTANT LOCATION (CBA Sec. 35(B)(2) / TVA Sec. 65(b))",
+   "item": "Dinner",
+   "scope": "Principal performers, overnight/distant locations",
+   "type": "INPUT",
+   "value": 37,
+   "next": 39,
+   "steps": [
+    {
+     "from": "2025-12-07",
+     "to": "2028-06-30",
+     "value": 37,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/25 (current, eff. 12/07/25)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 39,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPD",
+   "canon": "SAG",
+   "section": "PER DIEM - PRINCIPAL PERFORMERS, OVERNIGHT/DISTANT LOCATION (CBA Sec. 35(B)(2) / TVA Sec. 65(b))",
+   "item": "Total per diem",
+   "scope": "Principal performers, overnight/distant locations",
+   "type": "INPUT",
+   "value": 75,
+   "next": 80,
+   "steps": [
+    {
+     "from": "2025-12-07",
+     "to": "2028-06-30",
+     "value": 75,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/25 (current, eff. 12/07/25)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 80,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDBGB",
+   "canon": "SAG",
+   "section": "PER DIEM - BACKGROUND ACTORS, OVERNIGHT LOCATION - NEW, 2026 MOA (Schedule X-I Sec. 37(c) / Schedule X-II Sec. 38.C)",
+   "item": "Breakfast",
+   "scope": "Background actors, overnight locations",
+   "type": "INPUT",
+   "value": 16,
+   "next": 17,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2028-06-30",
+     "value": 16,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/26 (current)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 17,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDBGL",
+   "canon": "SAG",
+   "section": "PER DIEM - BACKGROUND ACTORS, OVERNIGHT LOCATION - NEW, 2026 MOA (Schedule X-I Sec. 37(c) / Schedule X-II Sec. 38.C)",
+   "item": "Lunch",
+   "scope": "Background actors, overnight locations",
+   "type": "INPUT",
+   "value": 22,
+   "next": 24,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2028-06-30",
+     "value": 22,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/26 (current)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 24,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDBGD",
+   "canon": "SAG",
+   "section": "PER DIEM - BACKGROUND ACTORS, OVERNIGHT LOCATION - NEW, 2026 MOA (Schedule X-I Sec. 37(c) / Schedule X-II Sec. 38.C)",
+   "item": "Dinner",
+   "scope": "Background actors, overnight locations",
+   "type": "INPUT",
+   "value": 37,
+   "next": 39,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2028-06-30",
+     "value": 37,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/26 (current)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 39,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "SAGPDBG",
+   "canon": "SAG",
+   "section": "PER DIEM - BACKGROUND ACTORS, OVERNIGHT LOCATION - NEW, 2026 MOA (Schedule X-I Sec. 37(c) / Schedule X-II Sec. 38.C)",
+   "item": "Total per diem",
+   "scope": "Background actors, overnight locations",
+   "type": "INPUT",
+   "value": 75,
+   "next": 80,
+   "steps": [
+    {
+     "from": "2026-07-01",
+     "to": "2028-06-30",
+     "value": 75,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/26 (current)"
+    },
+    {
+     "from": "2028-07-01",
+     "to": null,
+     "value": 80,
+     "basis": "published",
+     "source": "SAG_ratecanon_v23.xlsx / Per day 07/01/28 (projected)"
+    }
+   ]
+  },
+  {
+   "global": "WGAHFR",
+   "canon": "WGA",
+   "section": "CONTRIBUTION RATES - PERCENTAGE OF THE WRITER'S GROSS COMPENSATION",
+   "item": "Health Fund contribution rate",
+   "scope": "WRITERS' GUILD-INDUSTRY HEALTH FUND. Art. 17.C.1.",
+   "type": "INPUT",
+   "value": 0.1625,
+   "next": 0.1675,
+   "steps": [
+    {
+     "from": "2026-05-02",
+     "to": "2027-05-01",
+     "value": 0.1625,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/26"
+    },
+    {
+     "from": "2027-05-02",
+     "to": null,
+     "value": 0.1675,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/27"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2028-05-02",
+     "label": "Effective 05/02/28: not specified"
+    }
+   ]
+  },
+  {
+   "global": "WGAPPL",
+   "canon": "WGA",
+   "section": "CONTRIBUTION RATES - PERCENTAGE OF THE WRITER'S GROSS COMPENSATION",
+   "item": "Paid Parental Leave Fund contribution rate",
+   "scope": "PAID PARENTAL LEAVE FUND. Art. 71.",
+   "type": "INPUT",
+   "value": 0.0025,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-05-02",
+     "to": null,
+     "value": 0.0025,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/26"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-05-02",
+     "label": "Effective 05/02/27: not specified"
+    },
+    {
+     "from": "2028-05-02",
+     "label": "Effective 05/02/28: not specified"
+    }
+   ]
+  },
+  {
+   "global": "WGAPEN",
+   "canon": "WGA",
+   "section": "CONTRIBUTION RATES - PERCENTAGE OF THE WRITER'S GROSS COMPENSATION",
+   "item": "Pension Plan contribution rate",
+   "scope": "PRODUCER-WRITERS GUILD OF AMERICA PENSION PLAN. Art. 17.B.1.",
+   "type": "INPUT",
+   "value": 0.1125,
+   "next": 0.1125,
+   "steps": [
+    {
+     "from": "2026-05-02",
+     "to": "2027-05-01",
+     "value": 0.1125,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/26"
+    },
+    {
+     "from": "2027-05-02",
+     "to": "2028-05-01",
+     "value": 0.1125,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/27"
+    },
+    {
+     "from": "2028-05-02",
+     "to": null,
+     "value": 0.1125,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/28"
+    }
+   ]
+  },
+  {
+   "global": "WGAHCL",
+   "canon": "WGA",
+   "section": "CEILINGS - MAXIMUM GROSS COMPENSATION PER WRITER, PER PICTURE",
+   "item": "Health Fund ceiling",
+   "scope": "Per writer, per theatrical feature. Art. 17.C.1.(i).",
+   "type": "INPUT",
+   "value": 325000,
+   "next": 375000,
+   "steps": [
+    {
+     "from": "2026-05-02",
+     "to": "2027-05-01",
+     "value": 325000,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/26"
+    },
+    {
+     "from": "2027-05-02",
+     "to": "2028-05-01",
+     "value": 375000,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/27"
+    },
+    {
+     "from": "2028-05-02",
+     "to": null,
+     "value": 400000,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/28"
+    }
+   ]
+  },
+  {
+   "global": "WGAPCL",
+   "canon": "WGA",
+   "section": "CEILINGS - MAXIMUM GROSS COMPENSATION PER WRITER, PER PICTURE",
+   "item": "Pension Plan ceiling",
+   "scope": "Per writer, per theatrical feature. Art. 17.B.1.a.",
+   "type": "INPUT",
+   "value": 225000,
+   "next": 225000,
+   "steps": [
+    {
+     "from": "2026-05-02",
+     "to": "2027-05-01",
+     "value": 225000,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/26"
+    },
+    {
+     "from": "2027-05-02",
+     "to": "2028-05-01",
+     "value": 225000,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/27"
+    },
+    {
+     "from": "2028-05-02",
+     "to": null,
+     "value": 225000,
+     "basis": "published",
+     "source": "WGA_rate-canon_v1.xlsx / Effective 05/02/28"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHNM",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Non-Maryland fringe",
+   "scope": "AL, AK, AZ, AR, CO, GA, ID, IN, IA, KS, KY, LA, MI (outside SE MI), MN, MS, MO, MT, NE, NV (outside Las Vegas), NM, NC, ND, OK, Pittsburgh PA, PR, San Diego CA, SC, SD, TN, TX, USVI, UT, VA, WV, WI, WY. Art. 5(A)(1).",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 205,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHMD",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Maryland fringe",
+   "scope": "California (outside San Diego, outside Local 16, outside Basic / West Coast scope), Florida, Maryland and Ohio. Art. 5(A)(2).",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 205,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHSE",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Southeastern Michigan",
+   "scope": "Counties of Lapeer, Lenawee, Livingston, Macomb, Monroe, Oakland, Sanilac, St. Clair, Washtenaw and Wayne. Art. 5(A)(3).",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 205,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHDC",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Washington, D.C.",
+   "scope": "District of Columbia. Art. 5(A)(4).",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 205,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHNE",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "New England 5",
+   "scope": "Maine, Massachusetts, New Hampshire, Rhode Island, Vermont. Art. 5(A)(5).",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 205,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHOW",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Oregon & Washington",
+   "scope": "Oregon and Washington (state). Art. 5(A)(8).",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 205,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPHLV",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Las Vegas (NV)",
+   "scope": "Las Vegas, Nevada. Art. 5(A)(6).",
+   "type": "STN",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ],
+   "text": "formula"
+  },
+  {
+   "global": "ASAPHHI",
+   "canon": "ASA",
+   "section": "BENEFIT PLAN CONTRIBUTIONS (P&H) - PER DAY, BY FRINGE REGION (Article 5(A))",
+   "item": "Hawaii",
+   "scope": "State of Hawaii. Art. 5(A)(7).",
+   "type": "STN",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ],
+   "text": "formula"
+  },
+  {
+   "global": "ASAPDB",
+   "canon": "ASA",
+   "section": "PER DIEM - PER DAY, DISTANT HIRES ONLY, NATIONAL (Article 3(I))",
+   "item": "Breakfast",
+   "scope": "Distant Hires, all areas",
+   "type": "INPUT",
+   "value": 16,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 16,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPDL",
+   "canon": "ASA",
+   "section": "PER DIEM - PER DAY, DISTANT HIRES ONLY, NATIONAL (Article 3(I))",
+   "item": "Lunch",
+   "scope": "Distant Hires, all areas",
+   "type": "INPUT",
+   "value": 22,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 22,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPDD",
+   "canon": "ASA",
+   "section": "PER DIEM - PER DAY, DISTANT HIRES ONLY, NATIONAL (Article 3(I))",
+   "item": "Dinner",
+   "scope": "Distant Hires, all areas",
+   "type": "INPUT",
+   "value": 37,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 37,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASAPD",
+   "canon": "ASA",
+   "section": "PER DIEM - PER DAY, DISTANT HIRES ONLY, NATIONAL (Article 3(I))",
+   "item": "Total per diem",
+   "scope": "Distant Hires, all areas",
+   "type": "INPUT",
+   "value": 75,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 75,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASANHW",
+   "canon": "ASA",
+   "section": "Hire categories (Art. 3(H)(1)): a Local Hire resides within 60 miles of the production location (no allowance); a Nearby Hire resides outside 60 miles but within the Local Union's jurisdiction (gets the living allowance below); a Distant Hire resides beyond that (gets single-occupancy hotel plus the per diem above).",
+   "item": "Living allowance (weekly)",
+   "scope": "Nearby Hires, all areas",
+   "type": "INPUT",
+   "value": 847,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 847,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per week / day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "ASANHD",
+   "canon": "ASA",
+   "section": "Hire categories (Art. 3(H)(1)): a Local Hire resides within 60 miles of the production location (no allowance); a Nearby Hire resides outside 60 miles but within the Local Union's jurisdiction (gets the living allowance below); a Distant Hire resides beyond that (gets single-occupancy hotel plus the per diem above).",
+   "item": "Living allowance (daily prorated)",
+   "scope": "Nearby Hires, all areas",
+   "type": "INPUT",
+   "value": 121,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 121,
+     "basis": "published",
+     "source": "ASA_rate-canon_v6.xlsx / Per week / day 08/02/26-07/31/27 (current)"
+    }
+   ],
+   "procurement": [
+    {
+     "from": "2027-08-01",
+     "label": "08/01/27- (projected: not yet published): Not yet published"
+    }
+   ]
+  },
+  {
+   "global": "PHMPBR",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI Health Plan, Active Fund - Basic Rate ($15M Contributor)",
+   "scope": "NY, NJ (52); NY, NJ, CT or hired there (161); Eastern Region (600)",
+   "type": "INPUT",
+   "value": 7.553,
+   "next": 8.003,
+   "steps": [
+    {
+     "from": "2025-09-28",
+     "to": "2026-10-03",
+     "value": 7.553,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 8.003,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+    }
+   ],
+   "unions": "52, 161, 600",
+   "union_steps": {
+    "52": [
+     {
+      "from": "2025-09-28",
+      "to": "2026-10-03",
+      "value": 7.553,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+     },
+     {
+      "from": "2026-10-04",
+      "to": null,
+      "value": 8.003,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+     }
+    ],
+    "161": [
+     {
+      "from": "2026-03-08",
+      "to": "2027-03-06",
+      "value": 7.553,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+     },
+     {
+      "from": "2027-03-07",
+      "to": null,
+      "value": 8.003,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+     }
+    ],
+    "600": [
+     {
+      "from": "2025-08-03",
+      "to": "2026-08-01",
+      "value": 7.553,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+     },
+     {
+      "from": "2026-08-02",
+      "to": null,
+      "value": 8.003,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161); 08/03/25 -> 08/02/26 (600))"
+     }
+    ]
+   }
+  },
+  {
+   "global": "PHMPFLAT",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI flat hourly components - Pension $1.8065 + Dental $0.187 + Vision $0.05 + Retired Fund $0.371",
+   "scope": "NY, NJ (52); NY, NJ, CT or hired there (161)",
+   "type": "INPUT",
+   "value": 2.4145,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 2.4145,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (Flat across term)"
+    }
+   ],
+   "unions": "52, 161"
+  },
+  {
+   "global": "PHMPTOT",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPIPHP ALL-IN HOURLY - Basic Rate plus the flat components",
+   "scope": "NY, NJ (52); NY, NJ, CT or hired there (161)",
+   "type": "INPUT",
+   "value": 9.9675,
+   "next": 10.4175,
+   "steps": [
+    {
+     "from": "2025-09-28",
+     "to": "2026-10-03",
+     "value": 9.9675,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (See PHMPBR)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 10.4175,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (See PHMPBR)"
+    }
+   ],
+   "unions": "52, 161"
+  },
+  {
+   "global": "PHMPACT",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPIPHP Actual Cost Rate - employers NOT a $15M Contributor",
+   "scope": "All",
+   "type": "INPUT",
+   "value": 21.047,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-03-22",
+     "to": null,
+     "value": 21.047,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/22/26 -> set annually by MPI)"
+    }
+   ],
+   "unions": "52, 161, 817L",
+   "procurement": [
+    {
+     "from": null,
+     "label": "Set annually by MPI"
+    }
+   ]
+  },
+  {
+   "global": "PHIAP",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI Individual Account Plan",
+   "scope": "NY, NJ (52); NY, NJ, CT or hired there (161)",
+   "type": "INPUT",
+   "value": 0.06,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 0.06,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (Flat across term)"
+    }
+   ],
+   "unions": "52, 161"
+  },
+  {
+   "global": "PHIAP600",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI Individual Account Plan",
+   "scope": "Eastern Region",
+   "type": "INPUT",
+   "value": 0.06,
+   "next": null,
+   "steps": [
+    {
+     "from": "2024-08-01",
+     "to": "2027-07-31",
+     "value": 0.06,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (08/01/24 -> 07/31/27 (flat))"
+    }
+   ],
+   "unions": "600"
+  },
+  {
+   "global": "PHNBF",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "IATSE National Benefit Funds - aggregate daily contribution",
+   "scope": "CT, DE, PA within jurisdiction (52); jurisdiction outside NY/NJ/CT, and Florida (161)",
+   "type": "INPUT",
+   "value": 190,
+   "next": 205,
+   "steps": [
+    {
+     "from": "2025-09-28",
+     "to": "2026-10-03",
+     "value": 190,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161))"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 205,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161))"
+    }
+   ],
+   "unions": "52, 161",
+   "union_steps": {
+    "52": [
+     {
+      "from": "2025-09-28",
+      "to": "2026-10-03",
+      "value": 190,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161))"
+     },
+     {
+      "from": "2026-10-04",
+      "to": null,
+      "value": 205,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161))"
+     }
+    ],
+    "161": [
+     {
+      "from": "2026-03-08",
+      "to": "2027-03-06",
+      "value": 190,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161))"
+     },
+     {
+      "from": "2027-03-07",
+      "to": null,
+      "value": 205,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 (52); 03/08/26 -> 03/07/27 (161))"
+     }
+    ]
+   }
+  },
+  {
+   "global": "PHAGG",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Aggregate benefit contribution, daily",
+   "scope": "Within 50 mi Columbus Circle + Long Island (764); NY, NJ, CT (798)",
+   "type": "INPUT",
+   "value": 195,
+   "next": 205,
+   "steps": [
+    {
+     "from": "2026-03-01",
+     "to": "2027-02-27",
+     "value": 195,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/01/26 -> 02/28/27)"
+    },
+    {
+     "from": "2027-02-28",
+     "to": null,
+     "value": 205,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (03/01/26 -> 02/28/27)"
+    }
+   ],
+   "unions": "764, 798"
+  },
+  {
+   "global": "PH798AN",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "IATSE Annuity Fund - percentage component, owed with PHAGG",
+   "scope": "NY, NJ, CT",
+   "type": "INPUT",
+   "value": 0.05,
+   "next": 0.05,
+   "steps": [
+    {
+     "from": "2026-03-01",
+     "to": "2027-02-27",
+     "value": 0.05,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/01/26 -> 02/28/27)"
+    },
+    {
+     "from": "2027-02-28",
+     "to": null,
+     "value": 0.05,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (03/01/26 -> 02/28/27)"
+    }
+   ],
+   "unions": "798"
+  },
+  {
+   "global": "PH798OH",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Fringe - hourly component, owed with PH798OD",
+   "scope": "DC, DE, FL, MA, ME, NH, PA, RI, VT and GA, LA, MD, NC, SC, VA, WV",
+   "type": "INPUT",
+   "value": 10.03,
+   "next": 10.03,
+   "steps": [
+    {
+     "from": "2026-03-01",
+     "to": "2027-02-27",
+     "value": 10.03,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/01/26 -> 02/28/27)"
+    },
+    {
+     "from": "2027-02-28",
+     "to": null,
+     "value": 10.03,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (03/01/26 -> 02/28/27)"
+    }
+   ],
+   "unions": "798"
+  },
+  {
+   "global": "PH798OD",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Fringe - daily component, owed with PH798OH",
+   "scope": "DC, DE, FL, MA, ME, NH, PA, RI, VT and GA, LA, MD, NC, SC, VA, WV",
+   "type": "INPUT",
+   "value": 109.76,
+   "next": 124.76,
+   "steps": [
+    {
+     "from": "2026-03-01",
+     "to": "2027-02-27",
+     "value": 109.76,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/01/26 -> 02/28/27)"
+    },
+    {
+     "from": "2027-02-28",
+     "to": null,
+     "value": 124.76,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (03/01/26 -> 02/28/27)"
+    }
+   ],
+   "unions": "798"
+  },
+  {
+   "global": "EST52",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Local #52 Education and Safety Trust Fund",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": 50,
+   "next": null,
+   "steps": [
+    {
+     "from": "2018-10-29",
+     "to": null,
+     "value": 50,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/29/18, per shooting day)"
+    }
+   ],
+   "unions": "52"
+  },
+  {
+   "global": "TTF",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "IATSE Training Trust Fund",
+   "scope": "All jurisdiction (764); NY, NJ, CT (798)",
+   "type": "INPUT",
+   "value": 40,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-03-01",
+     "to": null,
+     "value": 40,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/2025, per shooting day)"
+    }
+   ],
+   "unions": "764, 798"
+  },
+  {
+   "global": "TTF798B",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "IATSE Training Trust Fund - hourly",
+   "scope": "DC, DE, FL, MA, ME, NH, PA, RI, VT",
+   "type": "INPUT",
+   "value": 0.15,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-03-01",
+     "to": null,
+     "value": 0.15,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/01/25, per hour)"
+    }
+   ],
+   "unions": "798"
+  },
+  {
+   "global": "VAC52",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Vacation pay",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": 0.03,
+   "next": null,
+   "steps": [
+    {
+     "from": "2018-05-16",
+     "to": null,
+     "value": 0.03,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (05/16/18)"
+    }
+   ],
+   "unions": "52"
+  },
+  {
+   "global": "HOL52",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Unworked holiday pay",
+   "scope": "NY, NJ (Part A)",
+   "type": "INPUT",
+   "value": 0.04583,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-01-01",
+     "to": "2027-12-31",
+     "value": 0.04583,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (01/01/25 -> 12/31/27 (flat))"
+    }
+   ],
+   "unions": "52"
+  },
+  {
+   "global": "VAC764",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Vacation - no separate cost",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "unions": "764",
+   "text": "In PHAGG"
+  },
+  {
+   "global": "TTF161",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "IATSE Training Trust Fund - per shooting day",
+   "scope": "NY, NJ, CT",
+   "type": "INPUT",
+   "value": 40,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-03-03",
+     "to": null,
+     "value": 40,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/03/25, per shooting day)"
+    }
+   ],
+   "unions": "161"
+  },
+  {
+   "global": "TTF161B",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "IATSE Training Trust Fund - hourly",
+   "scope": "DE, ME, MA, NH, PA, RI, VT, DC (Part III) and FL, GA, MD, NC, SC, VA, WV (Part IV)",
+   "type": "INPUT",
+   "value": 0.07,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-03-03",
+     "to": null,
+     "value": 0.07,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/03/25, per hour)"
+    }
+   ],
+   "unions": "161"
+  },
+  {
+   "global": "VAC161",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Vacation pay",
+   "scope": "NY, NJ, CT hires (incl. hired there to work elsewhere in jurisdiction)",
+   "type": "INPUT",
+   "value": 0.01,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 0.01,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/03/25, flat across term)"
+    }
+   ],
+   "unions": "161"
+  },
+  {
+   "global": "HOL161",
+   "canon": "NY",
+   "section": "IATSE - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Unworked holiday pay",
+   "scope": "NY, NJ, CT hires (incl. hired there to work elsewhere in jurisdiction)",
+   "type": "INPUT",
+   "value": 0.04538,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-03-09",
+     "to": "2028-03-04",
+     "value": 0.04538,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/09/25 -> 03/04/28 (flat))"
+    }
+   ],
+   "unions": "161"
+  },
+  {
+   "global": "PDIEM",
+   "canon": "NY",
+   "section": "IATSE - PAID TO THE EMPLOYEE",
+   "item": "Per diem, Distant Hires (B $14 / L $21 / D $35, rising to $16 / $22 / $37)",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": 70,
+   "next": 75,
+   "steps": [
+    {
+     "from": "2024-10-20",
+     "to": "2026-10-17",
+     "value": 70,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/20/24 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+    },
+    {
+     "from": "2026-10-18",
+     "to": null,
+     "value": 75,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (10/20/24 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+    }
+   ],
+   "unions": "52, 161",
+   "union_steps": {
+    "52": [
+     {
+      "from": "2024-10-20",
+      "to": "2026-10-17",
+      "value": 70,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/20/24 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     },
+     {
+      "from": "2026-10-18",
+      "to": null,
+      "value": 75,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (10/20/24 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     }
+    ],
+    "161": [
+     {
+      "from": "2026-03-08",
+      "to": "2027-03-06",
+      "value": 70,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/20/24 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     },
+     {
+      "from": "2027-03-07",
+      "to": null,
+      "value": 75,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (10/20/24 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     }
+    ]
+   }
+  },
+  {
+   "global": "NHIRE",
+   "canon": "NY",
+   "section": "IATSE - PAID TO THE EMPLOYEE",
+   "item": "Nearby Hire weekly living allowance",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": 560,
+   "next": 630,
+   "steps": [
+    {
+     "from": "2025-10-19",
+     "to": "2026-10-17",
+     "value": 560,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/19/25 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+    },
+    {
+     "from": "2026-10-18",
+     "to": null,
+     "value": 630,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (10/19/25 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+    }
+   ],
+   "unions": "52, 161",
+   "union_steps": {
+    "52": [
+     {
+      "from": "2025-10-19",
+      "to": "2026-10-17",
+      "value": 560,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/19/25 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     },
+     {
+      "from": "2026-10-18",
+      "to": null,
+      "value": 630,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (10/19/25 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     }
+    ],
+    "161": [
+     {
+      "from": "2026-03-08",
+      "to": "2027-03-06",
+      "value": 560,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/19/25 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     },
+     {
+      "from": "2027-03-07",
+      "to": null,
+      "value": 630,
+      "basis": "published",
+      "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (10/19/25 -> 10/18/26 (52); 03/08/26 -> 03/07/27 (161))"
+     }
+    ]
+   }
+  },
+  {
+   "global": "PDACT",
+   "canon": "NY",
+   "section": "IATSE - PAID TO THE EMPLOYEE",
+   "item": "Distant location - no per diem rate exists",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "unions": "764, 798",
+   "text": "Actual expense"
+  },
+  {
+   "global": "BX798",
+   "canon": "NY",
+   "section": "IATSE - PAID TO THE EMPLOYEE",
+   "item": "Box / kit rental, theatrical - minimum",
+   "scope": "All jurisdiction",
+   "type": "INPUT",
+   "value": 30,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-03-01",
+     "to": null,
+     "value": 30,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (03/01/25)"
+    }
+   ],
+   "unions": "798"
+  },
+  {
+   "global": "PD600",
+   "canon": "NY",
+   "section": "IATSE - PAID TO THE EMPLOYEE",
+   "item": "Distant location - no per diem rate exists",
+   "scope": "Eastern Region",
+   "type": "INPUT",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "unions": "600",
+   "text": "Actual expense"
+  },
+  {
+   "global": "PHMPBR8L",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI Health Plan, Active Fund - Basic Rate ($15M Contributor)",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 7.553,
+   "next": 8.003,
+   "steps": [
+    {
+     "from": "2025-09-28",
+     "to": "2026-10-03",
+     "value": 7.553,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 8.003,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "PHMPFLAT8L",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI flat hourly components - Pension $1.8065 + Dental $0.187 + Vision $0.05 + Retired Fund $0.371",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 2.4145,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": null,
+     "value": 2.4145,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (Flat across term)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "PHMPTOT8L",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPIPHP ALL-IN HOURLY - Basic Rate plus the flat components",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 9.9675,
+   "next": 10.4175,
+   "steps": [
+    {
+     "from": "2025-09-28",
+     "to": "2026-10-03",
+     "value": 9.9675,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 10.4175,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "PHIAP8L",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI Individual Account Plan",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 0.045,
+   "next": 0.05,
+   "steps": [
+    {
+     "from": "2025-09-28",
+     "to": "2026-10-03",
+     "value": 0.045,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (09/28/25 -> 10/04/26 -> 10/03/27)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": "2027-10-02",
+     "value": 0.05,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (09/28/25 -> 10/04/26 -> 10/03/27)"
+    },
+    {
+     "from": "2027-10-03",
+     "to": null,
+     "value": 0.06,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Later (09/28/25 -> 10/04/26 -> 10/03/27)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "PHPCT817",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Local 817 Welfare + Pension + Scholarship, combined",
+   "scope": "Within 50 mi Columbus Circle, plus NY, NJ, CT, RI beyond it",
+   "type": "INPUT",
+   "value": 0.347,
+   "next": 0.34,
+   "steps": [
+    {
+     "from": "2025-11-02",
+     "to": "2026-10-31",
+     "value": 0.347,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (11/02/25 -> 11/01/26)"
+    },
+    {
+     "from": "2026-11-01",
+     "to": null,
+     "value": 0.34,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (11/02/25 -> 11/01/26)"
+    }
+   ],
+   "unions": "817 Drivers"
+  },
+  {
+   "global": "PH401817D",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Entertainment Industry 401(k) Plan - employer contribution",
+   "scope": "Within 50 mi Columbus Circle, plus NY, NJ, CT, RI beyond it",
+   "type": "INPUT",
+   "value": 0.06,
+   "next": null,
+   "steps": [
+    {
+     "from": "2024-11-03",
+     "to": null,
+     "value": 0.06,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (11/03/24)"
+    }
+   ],
+   "unions": "817 Drivers"
+  },
+  {
+   "global": "VAC817D",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Vacation and unworked holidays - no separate cost",
+   "scope": "Within 50 mi Columbus Circle, plus NY, NJ, CT, RI beyond it",
+   "type": "INPUT",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "unions": "817 Drivers",
+   "text": "In PHPCT817"
+  },
+  {
+   "global": "PD817DI",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Per diem, Distant Location - production ALSO signed to an IATSE agreement",
+   "scope": "Within 50 mi Columbus Circle, plus NY, NJ, CT, RI beyond it",
+   "type": "INPUT",
+   "value": 70,
+   "next": 75,
+   "steps": [
+    {
+     "from": "2025-11-02",
+     "to": "2027-10-30",
+     "value": 70,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (11/02/25 -> 10/31/27)"
+    },
+    {
+     "from": "2027-10-31",
+     "to": null,
+     "value": 75,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (11/02/25 -> 10/31/27)"
+    }
+   ],
+   "unions": "817 Drivers"
+  },
+  {
+   "global": "PD817D",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Per diem, Distant Location beyond 50 miles from Columbus Circle - base",
+   "scope": "Within 50 mi Columbus Circle, plus NY, NJ, CT, RI beyond it",
+   "type": "INPUT",
+   "value": 50,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-11-02",
+     "to": "2028-10-31",
+     "value": 50,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (11/02/25 (flat through 10/31/28))"
+    }
+   ],
+   "unions": "817 Drivers"
+  },
+  {
+   "global": "MA817O",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Meal allowance, outside 30 miles of Columbus Circle",
+   "scope": "Beyond 30 mi Columbus Circle",
+   "type": "INPUT",
+   "value": 40,
+   "next": 45,
+   "steps": [
+    {
+     "from": "2025-11-02",
+     "to": "2027-10-30",
+     "value": 40,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (11/02/25 -> 10/31/27)"
+    },
+    {
+     "from": "2027-10-31",
+     "to": null,
+     "value": 45,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (11/02/25 -> 10/31/27)"
+    }
+   ],
+   "unions": "817 Drivers"
+  },
+  {
+   "global": "MA817I",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Meal allowance, inside 30 miles of Columbus Circle",
+   "scope": "Within 30 mi Columbus Circle",
+   "type": "INPUT",
+   "value": 55,
+   "next": 60,
+   "steps": [
+    {
+     "from": "2025-11-02",
+     "to": "2027-10-30",
+     "value": 55,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (11/02/25 -> 10/31/27)"
+    },
+    {
+     "from": "2027-10-31",
+     "to": null,
+     "value": 60,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (11/02/25 -> 10/31/27)"
+    }
+   ],
+   "unions": "817 Drivers"
+  },
+  {
+   "global": "PD817L",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Distant location room and board - minimum (B $12.50 / L $17.50 / D $25.00)",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 55,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-09-30",
+     "value": 55,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (On ratification (2024), flat through 09/30/28)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "VA817AS",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Vehicle allowance - Asst Location Manager / Location Scout, plus fuel",
+   "scope": "Within 30 mi Columbus Circle",
+   "type": "INPUT",
+   "value": 55,
+   "next": 60,
+   "steps": [
+    {
+     "from": null,
+     "to": "2026-10-03",
+     "value": 55,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (On ratification -> 10/04/26)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 60,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (On ratification -> 10/04/26)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "VA817ASX",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Vehicle allowance - Asst Location Manager / Location Scout, plus fuel",
+   "scope": "Beyond 30 mi Columbus Circle",
+   "type": "INPUT",
+   "value": 60,
+   "next": 65,
+   "steps": [
+    {
+     "from": null,
+     "to": "2026-10-03",
+     "value": 60,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (On ratification -> 10/04/26)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 65,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (On ratification -> 10/04/26)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "VA817CA",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Vehicle allowance - Location Dept Coordinator / Location Assistant, plus fuel",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 50,
+   "next": 55,
+   "steps": [
+    {
+     "from": null,
+     "to": "2026-10-03",
+     "value": 50,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (On ratification -> 10/04/26)"
+    },
+    {
+     "from": "2026-10-04",
+     "to": null,
+     "value": 55,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Next (On ratification -> 10/04/26)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "BX817AS",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Box / kit rental - Asst Location Manager and Location Scout",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 30,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-09-30",
+     "value": 30,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (On ratification (2024), flat through 09/30/28)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "BX817CA",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Box / kit rental - Location Assistant and Location Dept Coordinator",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 15,
+   "next": null,
+   "steps": [
+    {
+     "from": null,
+     "to": "2028-09-30",
+     "value": 15,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (On ratification (2024), flat through 09/30/28)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "MA817L",
+   "canon": "NY",
+   "section": "TEAMSTERS LOCAL 817 - PAID TO THE EMPLOYEE",
+   "item": "Meal reimbursement when no meal is provided (B $11.00 / L $12.00 / D $16.00)",
+   "scope": "New York, New Jersey, Connecticut",
+   "type": "INPUT",
+   "value": 39,
+   "next": null,
+   "steps": [
+    {
+     "from": "2023-10-01",
+     "to": "2028-09-30",
+     "value": 39,
+     "basis": "published",
+     "source": "NY_BTL_ratecanon_consolidated_v1_1.xlsx / Current (10/01/23, flat through 09/30/28)"
+    }
+   ],
+   "unions": "817 Locations"
+  },
+  {
+   "global": "U829PHW",
+   "canon": "USA829",
+   "section": "BENEFIT PLAN CONTRIBUTIONS - PER DAY (Article 9.A theatrical; Article 23.A and 30.E coordinators)",
+   "item": "Aggregate daily contribution - theatrical, weekly \"on-call\" employees (Art Director, Costume Designer)",
+   "scope": "Pension + Welfare (+ flat annuity share per Art. 9.C allocation). 5.5% annuity is SEPARATE - add U829ANW.",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-04",
+     "to": "2027-09-30",
+     "value": 205,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/04/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829ANW",
+   "canon": "USA829",
+   "section": "BENEFIT PLAN CONTRIBUTIONS - PER DAY (Article 9.A theatrical; Article 23.A and 30.E coordinators)",
+   "item": "IATSE Annuity Fund - weekly \"on-call\" employees",
+   "scope": "Annuity only. Percentage of the applicable weekly (5-day week) scale rate, prorated for a week of fewer than five days.",
+   "type": "INPUT",
+   "value": 0.055,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-04",
+     "to": "2027-09-30",
+     "value": 0.055,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/04/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829PHH",
+   "canon": "USA829",
+   "section": "BENEFIT PLAN CONTRIBUTIONS - PER DAY (Article 9.A theatrical; Article 23.A and 30.E coordinators)",
+   "item": "Aggregate daily contribution - theatrical, hourly employees (Asst Art Director, Asst Costume Designer, Charge and Journey Scenic Artists, Shopperson)",
+   "scope": "Pension + Welfare (+ flat annuity share per Art. 9.C allocation). 5.5% annuity is SEPARATE - add U829ANH.",
+   "type": "INPUT",
+   "value": 191.5,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-04",
+     "to": "2027-09-30",
+     "value": 191.5,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/04/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829ANH",
+   "canon": "USA829",
+   "section": "BENEFIT PLAN CONTRIBUTIONS - PER DAY (Article 9.A theatrical; Article 23.A and 30.E coordinators)",
+   "item": "IATSE Annuity Fund - hourly employees",
+   "scope": "Annuity only. Percentage of the applicable straight-time hourly scale rate for all hours worked or guaranteed.",
+   "type": "INPUT",
+   "value": 0.055,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-04",
+     "to": "2027-09-30",
+     "value": 0.055,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/04/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829PHC",
+   "canon": "USA829",
+   "section": "BENEFIT PLAN CONTRIBUTIONS - PER DAY (Article 9.A theatrical; Article 23.A and 30.E coordinators)",
+   "item": "Aggregate daily contribution - Art Department Coordinators, theatrical",
+   "scope": "Pension + Welfare + Annuity INCLUSIVE. Nothing is added on top.",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-04",
+     "to": "2027-09-30",
+     "value": 205,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/04/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829PHCD",
+   "canon": "USA829",
+   "section": "BENEFIT PLAN CONTRIBUTIONS - PER DAY (Article 9.A theatrical; Article 23.A and 30.E coordinators)",
+   "item": "Aggregate daily contribution - Costume Department Coordinators, theatrical (hourly or weekly on-call)",
+   "scope": "Pension + Welfare + Annuity INCLUSIVE. Nothing is added on top.",
+   "type": "INPUT",
+   "value": 205,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-04",
+     "to": "2027-09-30",
+     "value": 205,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/04/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829PD",
+   "canon": "USA829",
+   "section": "PAID TO THE EMPLOYEE - OUT OF TOWN LOCATIONS (Article 12.A)",
+   "item": "Per diem expense allowance - overnight out-of-town location",
+   "scope": "Local transportation and other expenses; EXCLUDES authorized car rental. Paid in addition to meals and lodging.",
+   "type": "INPUT",
+   "value": 30,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-01",
+     "to": "2027-09-30",
+     "value": 30,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/01/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829MB",
+   "canon": "USA829",
+   "section": "PAID TO THE EMPLOYEE - OUT OF TOWN LOCATIONS (Article 12.A)",
+   "item": "Meal allowance - breakfast, if no meal is provided",
+   "scope": "One meal.",
+   "type": "INPUT",
+   "value": 11,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-01",
+     "to": "2027-09-30",
+     "value": 11,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/01/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829ML",
+   "canon": "USA829",
+   "section": "PAID TO THE EMPLOYEE - OUT OF TOWN LOCATIONS (Article 12.A)",
+   "item": "Meal allowance - lunch, if no meal is provided",
+   "scope": "One meal.",
+   "type": "INPUT",
+   "value": 11,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-01",
+     "to": "2027-09-30",
+     "value": 11,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/01/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829MD",
+   "canon": "USA829",
+   "section": "PAID TO THE EMPLOYEE - OUT OF TOWN LOCATIONS (Article 12.A)",
+   "item": "Meal allowance - dinner, if no meal is provided",
+   "scope": "One meal.",
+   "type": "INPUT",
+   "value": 23,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-01",
+     "to": "2027-09-30",
+     "value": 23,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/01/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "U829MEAL",
+   "canon": "USA829",
+   "section": "PAID TO THE EMPLOYEE - OUT OF TOWN LOCATIONS (Article 12.A)",
+   "item": "Meal allowances - daily total if no meals are provided",
+   "scope": "Breakfast + lunch + dinner. Sum of the three rows above.",
+   "type": "LOCKED",
+   "value": 45,
+   "next": null,
+   "steps": [
+    {
+     "from": "2026-10-01",
+     "to": "2027-09-30",
+     "value": 45,
+     "basis": "published",
+     "source": "USA829_ratecanon_v1.xlsx / Per day 10/01/26-09/30/27 (current)"
+    }
+   ]
+  },
+  {
+   "global": "CWAMPIHR",
+   "canon": "CWA",
+   "section": "MPIPHP - $15 MILLION CONTRIBUTOR 'BASIC RATE' (Art. 6.a.i.(1))",
+   "item": "MPI Basic Rate, total per hour: Active Fund + dental + vision + Pension + Retired Employees Fund",
+   "scope": "Per hour worked or guaranteed",
+   "type": "INPUT",
+   "value": 9.9675,
+   "next": 10.4175,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 9.9675,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 10.4175,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "CWAMPI8",
+   "canon": "CWA",
+   "section": "MPIPHP - $15 MILLION CONTRIBUTOR 'BASIC RATE' (Art. 6.a.i.(1))",
+   "item": "MPIPHP Basic Rate, 8-hour minimum call",
+   "scope": "Per day (8 hrs)",
+   "type": "LOCKED",
+   "value": 79.74,
+   "next": 83.34,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 79.74,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 83.34,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "CWAMPI12",
+   "canon": "CWA",
+   "section": "MPIPHP - $15 MILLION CONTRIBUTOR 'BASIC RATE' (Art. 6.a.i.(1))",
+   "item": "MPIPHP Basic Rate, 12-hour day",
+   "scope": "Per day (12 hrs)",
+   "type": "LOCKED",
+   "value": 119.60999999999999,
+   "next": 125.01,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 119.60999999999999,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 125.01,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "CWAMPIACR",
+   "canon": "CWA",
+   "section": "MPIPHP - $15 MILLION CONTRIBUTOR 'BASIC RATE' (Art. 6.a.i.(1))",
+   "item": "MPIPHP Actual Cost Rate - employers that are NOT $15 Million Contributors",
+   "scope": "Per hour worked or guaranteed",
+   "type": "INPUT",
+   "value": 21.047,
+   "next": null,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 21.047,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    }
+   ]
+  },
+  {
+   "global": "CWAEQ",
+   "canon": "CWA",
+   "section": "ALLOWANCES PAID TO THE EMPLOYEE",
+   "item": "Equipment allowance, incl. personal vehicle (the car allowance)",
+   "scope": "Per day, when employer requires own equipment",
+   "type": "INPUT",
+   "value": 10,
+   "next": 25,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 10,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 25,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "CWAMEAL1",
+   "canon": "CWA",
+   "section": "ALLOWANCES PAID TO THE EMPLOYEE",
+   "item": "Meal allowance, first meal (no meal furnished)",
+   "scope": "Per 6 hours of work",
+   "type": "INPUT",
+   "value": 8,
+   "next": 9,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 8,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 9,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "CWAMEAL2",
+   "canon": "CWA",
+   "section": "ALLOWANCES PAID TO THE EMPLOYEE",
+   "item": "Meal allowance, second meal",
+   "scope": "Per 6 hours of work",
+   "type": "INPUT",
+   "value": 11,
+   "next": 11,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 11,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 11,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "CWAMEAL3",
+   "canon": "CWA",
+   "section": "ALLOWANCES PAID TO THE EMPLOYEE",
+   "item": "Meal allowance, third meal",
+   "scope": "Per 6 hours of work",
+   "type": "INPUT",
+   "value": 14.5,
+   "next": 14.5,
+   "steps": [
+    {
+     "from": "2025-11-30",
+     "to": "2026-11-28",
+     "value": 14.5,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/30/25-11/28/26 (current)"
+    },
+    {
+     "from": "2026-11-29",
+     "to": "2027-12-04",
+     "value": 14.5,
+     "basis": "published",
+     "source": "CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"
+    }
+   ]
+  },
+  {
+   "global": "PH600HOME",
+   "canon": "ICG600",
+   "section": "Pension, health and welfare. NOT on the rate cards — these come from the Basic Agreement and the Local 600 agreement's Pension and Health article. Empty is the honest state; do not substitute a figure from another canon.",
+   "item": "Pension, health & welfare — employee working in their home region.",
+   "scope": "Hourly",
+   "type": "GAP",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "procurement": [
+    {
+     "from": null,
+     "label": "Rate status: GAP"
+    }
+   ]
+  },
+  {
+   "global": "PH600AWAY",
+   "canon": "ICG600",
+   "section": "Pension, health and welfare. NOT on the rate cards — these come from the Basic Agreement and the Local 600 agreement's Pension and Health article. Empty is the honest state; do not substitute a figure from another canon.",
+   "item": "Pension, health & welfare — employee working away from their home region.",
+   "scope": "Hourly",
+   "type": "GAP",
+   "value": null,
+   "next": null,
+   "steps": [],
+   "procurement": [
+    {
+     "from": null,
+     "label": "Rate status: GAP"
+    }
+   ]
+  }
+ ]
+}
