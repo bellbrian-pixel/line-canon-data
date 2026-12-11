@@ -893,7 +893,7 @@
       "type": "INPUT",
       "next": null,
       "next_effective": "",
-      "steps": [{"from":"2025-07-01","to":null,"value":953,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":953,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25 (ends at retirement)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -907,7 +907,7 @@
       "type": "LOCKED",
       "next": null,
       "next_effective": "",
-      "steps": [{"from":"2025-07-01","to":null,"value":119.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":119.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25 (ends at retirement)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -921,7 +921,7 @@
       "type": "INPUT",
       "next": null,
       "next_effective": "",
-      "steps": [{"from":"2025-07-01","to":null,"value":3342,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":3342,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25 (ends at retirement)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -935,7 +935,7 @@
       "type": "LOCKED",
       "next": null,
       "next_effective": "",
-      "steps": [{"from":"2025-07-01","to":null,"value":83.55,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":83.55,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25 (ends at retirement)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
