@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -5433,6 +5433,43 @@
       "meals_clause_hash": "sha256:14c0fdcd142ad50f6229f53de36e1e23961ae514103009868db1c003d5362345"
      },
      "notes": "Re-expressed 2026-10-19 from USA829_MPPA_2024.out_of_town.per_diem ($30) and .out_of_town.meals. Meals apply if no meal is provided."
+    },
+    {
+     "term_id": "USA829_MPPA_2024.classification.key_acd",
+     "topic": "classification",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": "2024-10-01",
+      "report_mode": null,
+      "production_mode": null,
+      "pay_basis": "daily"
+     },
+     "effective": [],
+     "value": {
+      "kind": "multiplier",
+      "of_rate_global": "L829ACD",
+      "factor": 1.1,
+      "materialized_as": "L829KACD",
+      "text": "Key Assistant Costume Designer = 110% of the applicable minimum Assistant Costume Designer rate"
+     },
+     "citation": "Art. 4.G",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "elects to hire an Assistant Costume Designer as a",
+      "clause_hash": "sha256:43a2742f32bb7a15d0701ec50bff45417fbea6ebd57f9cf32abea424970e04f0",
+      "page": 13,
+      "last_checked": "2026-12-11"
+     },
+     "notes": "Producer's sole discretion; designated in the employee's deal memorandum. Pictures, new mini-series and seasons of series commencing principal photography on or after 10/1/24. 110% of ACD (L829ACD). Rate materialized as L829KACD / L829KACDHR by RateCanon KeyAcd.gs. Provenance only: no termsPricing.js consumer for topic classification."
     }
    ]
   },
