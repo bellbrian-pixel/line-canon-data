@@ -347,7 +347,7 @@
       "type": "INPUT",
       "next": 1283.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1246,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1283,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1321,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1361,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1402,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1246,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1283,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1321,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1361,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1402,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -361,7 +361,7 @@
       "type": "LOCKED",
       "next": 160.375,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":155.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":160.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":165.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":170.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":175.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":155.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":160.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":165.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":170.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":175.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -375,7 +375,7 @@
       "type": "LOCKED",
       "next": 1411.3,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1370.6,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1411.3,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1453.1,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1497.1,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1542.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1370.6,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1411.3,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1453.1,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1497.1,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1542.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -389,7 +389,7 @@
       "type": "LOCKED",
       "next": 1940.5375,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1884.575,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1940.5375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1998.0125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2058.5125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":2120.525,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1884.575,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1940.5375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1998.0125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2058.5125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":2120.525,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -403,7 +403,7 @@
       "type": "LOCKED",
       "next": 2293.3625,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2227.225,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2293.3625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2361.2875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2432.7875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":2506.075,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2227.225,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2293.3625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2361.2875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2432.7875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":2506.075,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -417,7 +417,7 @@
       "type": "LOCKED",
       "next": 2646.1875,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2569.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2646.1875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2724.5625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2807.0625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":2891.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2569.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2646.1875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2724.5625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2807.0625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":2891.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -431,7 +431,7 @@
       "type": "LOCKED",
       "next": 2999.0125,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2912.525,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2999.0125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":3087.8375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":3181.3375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":3277.175,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2912.525,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2999.0125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":3087.8375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":3181.3375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":3277.175,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -445,7 +445,7 @@
       "type": "INPUT",
       "next": 4456.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4326,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4456,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":4590,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":4728,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":4870,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4326,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4456,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":4590,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":4728,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":4870,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -459,7 +459,7 @@
       "type": "LOCKED",
       "next": 111.4,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":108.15,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":111.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":114.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":118.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":121.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":108.15,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":111.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":114.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":118.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":121.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -473,7 +473,7 @@
       "type": "LOCKED",
       "next": 4901.6,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4758.6,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4901.6,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5049,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5200.8,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":5357,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4758.6,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4901.6,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5049,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5200.8,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":5357,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -487,7 +487,7 @@
       "type": "LOCKED",
       "next": 5347.2,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5191.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5347.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5508,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5673.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":5844,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5191.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5347.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5508,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5673.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":5844,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -501,7 +501,7 @@
       "type": "LOCKED",
       "next": 5904.2,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5731.95,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5904.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":6081.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":6264.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":6452.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5731.95,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5904.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":6081.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":6264.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":6452.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -515,7 +515,7 @@
       "type": "LOCKED",
       "next": 5681.4,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5515.65,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5681.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5852.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":6028.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":6209.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5515.65,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5681.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5852.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":6028.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":6209.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -529,7 +529,7 @@
       "type": "LOCKED",
       "next": 7018.2,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6813.45,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7018.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":7229.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7446.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":7670.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6813.45,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7018.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":7229.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7446.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":7670.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -543,7 +543,7 @@
       "type": "LOCKED",
       "next": 6795.4,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6597.15,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":6795.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":6999.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7210.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":7426.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6597.15,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":6795.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":6999.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7210.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":7426.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -557,7 +557,7 @@
       "type": "LOCKED",
       "next": 8132.2,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7894.95,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":8132.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":8376.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8628.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":8887.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7894.95,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":8132.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":8376.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8628.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":8887.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -571,7 +571,7 @@
       "type": "LOCKED",
       "next": 7909.4,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7678.65,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7909.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":8147.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8392.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":8644.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7678.65,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7909.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":8147.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8392.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":8644.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -585,7 +585,7 @@
       "type": "LOCKED",
       "next": 9246.2,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8976.45,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":9246.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9524.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9810.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":10105.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8976.45,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":9246.2,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9524.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9810.6,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":10105.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -599,7 +599,7 @@
       "type": "LOCKED",
       "next": 9023.4,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8760.15,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":9023.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9294.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9574.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":9861.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8760.15,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":9023.4,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9294.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9574.2,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":9861.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -627,7 +627,7 @@
       "type": "INPUT",
       "next": 1218.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1183,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1218,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1255,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1293,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1332,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1183,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1218,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1255,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1293,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1332,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -641,7 +641,7 @@
       "type": "LOCKED",
       "next": 152.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":147.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":152.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":156.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":161.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":166.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":147.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":152.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":156.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":161.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":166.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -655,7 +655,7 @@
       "type": "INPUT",
       "next": 1283.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1246,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1283,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1321,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1361,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1402,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1246,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1283,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1321,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1361,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1402,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -669,7 +669,7 @@
       "type": "LOCKED",
       "next": 160.375,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":155.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":160.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":165.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":170.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":175.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":155.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":160.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":165.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":170.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":175.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -683,7 +683,7 @@
       "type": "LOCKED",
       "next": 1764.125,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1713.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1764.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1816.375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1871.375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1927.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1713.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1764.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1816.375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1871.375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1927.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -697,7 +697,7 @@
       "type": "LOCKED",
       "next": 2084.875,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2024.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2084.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2146.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2211.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":2278.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2024.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2084.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2146.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2211.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":2278.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -711,7 +711,7 @@
       "type": "LOCKED",
       "next": 2405.625,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2336.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2405.625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2476.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2551.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":2628.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2336.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2405.625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2476.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2551.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":2628.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -725,7 +725,7 @@
       "type": "LOCKED",
       "next": 2726.375,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2647.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2726.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2807.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2892.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":2979.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":2647.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":2726.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":2807.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":2892.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":2979.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -739,7 +739,7 @@
       "type": "INPUT",
       "next": 4785.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4646,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4785,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":4929,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5077,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":5229,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4646,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4785,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":4929,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5077,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":5229,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -753,7 +753,7 @@
       "type": "LOCKED",
       "next": 108.75,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":105.5909,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":108.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":112.0227,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":115.3864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":118.8409,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":105.5909,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":108.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":112.0227,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":115.3864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":118.8409,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -767,7 +767,7 @@
       "type": "LOCKED",
       "next": 5220.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5068.3636,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5220,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5377.0909,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5538.5455,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":5704.3636,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5068.3636,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5220,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5377.0909,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5538.5455,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":5704.3636,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -781,7 +781,7 @@
       "type": "LOCKED",
       "next": 5763.75,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5596.3182,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5763.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5937.2045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":6115.4773,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":6298.5682,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5596.3182,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5763.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5937.2045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":6115.4773,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":6298.5682,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -795,7 +795,7 @@
       "type": "LOCKED",
       "next": 5546.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5385.1364,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5546.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5713.1591,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5884.7045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":6060.8864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":5385.1364,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":5546.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":5713.1591,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":5884.7045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":6060.8864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -809,7 +809,7 @@
       "type": "LOCKED",
       "next": 6851.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6652.2273,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":6851.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":7057.4318,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7269.3409,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":7486.9773,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6652.2273,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":6851.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":7057.4318,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7269.3409,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":7486.9773,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -823,7 +823,7 @@
       "type": "LOCKED",
       "next": 6633.75,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6441.0455,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":6633.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":6833.3864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7038.5682,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":7249.2955,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":6441.0455,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":6633.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":6833.3864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":7038.5682,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":7249.2955,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -837,7 +837,7 @@
       "type": "LOCKED",
       "next": 7938.75,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7708.1364,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7938.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":8177.6591,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8423.2045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":8675.3864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7708.1364,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7938.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":8177.6591,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8423.2045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":8675.3864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -851,7 +851,7 @@
       "type": "LOCKED",
       "next": 7721.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7496.9545,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7721.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":7953.6136,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8192.4318,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":8437.7045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":7496.9545,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":7721.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":7953.6136,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":8192.4318,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":8437.7045,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -865,7 +865,7 @@
       "type": "LOCKED",
       "next": 9026.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8764.0455,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":9026.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9297.8864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9577.0682,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":9863.7955,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8764.0455,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":9026.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9297.8864,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9577.0682,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":9863.7955,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -879,7 +879,7 @@
       "type": "LOCKED",
       "next": 8808.75,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8552.8636,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":8808.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9073.8409,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9346.2955,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":9626.1136,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":8552.8636,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":8808.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":9073.8409,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":9346.2955,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":9626.1136,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -949,7 +949,7 @@
       "type": "INPUT",
       "next": 3786.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":3676,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":3786,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":3900,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":4017,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":4138,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":3676,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":3786,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":3900,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":4017,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":4138,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -963,7 +963,7 @@
       "type": "LOCKED",
       "next": 94.65,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":91.9,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":94.65,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":97.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":100.425,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":103.45,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":91.9,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":94.65,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":97.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":100.425,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":103.45,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -977,7 +977,7 @@
       "type": "INPUT",
       "next": 1283.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1246,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1283,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1321,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1361,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1402,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1246,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1283,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1321,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1361,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1402,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -991,7 +991,7 @@
       "type": "LOCKED",
       "next": 160.375,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":155.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":160.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":165.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":170.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":175.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":155.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":160.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":165.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":170.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":175.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1005,7 +1005,7 @@
       "type": "INPUT",
       "next": 1125.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1092,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1159,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1194,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1230,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1092,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1159,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1194,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1230,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1019,7 +1019,7 @@
       "type": "LOCKED",
       "next": 140.625,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":136.5,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":140.625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":144.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":149.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":153.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":136.5,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":140.625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":144.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":149.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":153.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1033,7 +1033,7 @@
       "type": "INPUT",
       "next": 4130.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4010,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4130,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":4254,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":4382,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":4513,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":4010,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":4130,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":4254,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":4382,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":4513,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1047,7 +1047,7 @@
       "type": "LOCKED",
       "next": 103.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":100.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":103.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":106.35,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":109.55,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":112.825,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":100.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":103.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":106.35,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":109.55,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":112.825,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1061,7 +1061,7 @@
       "type": "INPUT",
       "next": 241.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":234,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":241,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":248,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":255,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":262,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":234,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":241,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":248,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":255,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":262,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1075,7 +1075,7 @@
       "type": "LOCKED",
       "next": 30.125,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":29.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":30.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":31,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":31.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":32.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":29.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":30.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":31,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":31.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":32.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1089,7 +1089,7 @@
       "type": "LOCKED",
       "next": 451.875,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":438.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":451.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":465,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":478.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":491.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":438.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":451.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":465,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":478.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":491.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1103,7 +1103,7 @@
       "type": "INPUT",
       "next": 231.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":224,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":231,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":238,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":245,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":252,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":224,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":231,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":238,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":245,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":252,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1117,7 +1117,7 @@
       "type": "LOCKED",
       "next": 28.875,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":28,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":28.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":29.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":30.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":31.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":28,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":28.875,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":29.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":30.625,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":31.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1131,7 +1131,7 @@
       "type": "LOCKED",
       "next": 433.125,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":420,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":433.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":446.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":459.375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":472.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":420,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":433.125,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":446.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":459.375,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":472.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1145,7 +1145,7 @@
       "type": "INPUT",
       "next": 150.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1159,7 +1159,7 @@
       "type": "INPUT",
       "next": 270.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":262,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":270,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":278,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":286,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":295,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":262,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":270,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":278,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":286,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":295,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1173,7 +1173,7 @@
       "type": "LOCKED",
       "next": 33.75,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":32.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":33.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":34.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":35.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":36.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":32.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":33.75,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":34.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":35.75,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":36.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1187,7 +1187,7 @@
       "type": "LOCKED",
       "next": 506.25,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":491.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":506.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":521.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":536.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":553.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":491.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":506.25,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":521.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":536.25,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":553.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1201,7 +1201,7 @@
       "type": "INPUT",
       "next": 150.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":150,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":150,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1215,7 +1215,7 @@
       "type": "INPUT",
       "next": 27.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":0,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":27,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":27,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":27,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":27,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":0,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":27,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":27,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":27,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":27,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1229,7 +1229,7 @@
       "type": "INPUT",
       "next": 597.0,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":580,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":597,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":615,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":633,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":652,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":580,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":597,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":615,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":633,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":652,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1243,7 +1243,7 @@
       "type": "LOCKED",
       "next": 74.625,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":72.5,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":74.625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":76.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":79.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":81.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":72.5,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":74.625,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":76.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":79.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":81.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
@@ -1257,7 +1257,7 @@
       "type": "LOCKED",
       "next": 1119.375,
       "next_effective": "07/01/26",
-      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1087.5,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1119.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1153.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1186.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":null,"value":1222.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29"}],
+      "steps": [{"from":"2025-07-01","to":"2026-06-30","value":1087.5,"basis":"published","source":"SAG_ratecanon_v23.xlsx / Value 07/01/25"},{"from":"2026-07-01","to":"2027-06-30","value":1119.375,"basis":"published","source":"SAG_ratecanon_v23.xlsx / 07/01/26"},{"from":"2027-07-01","to":"2028-06-30","value":1153.125,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/27"},{"from":"2028-07-01","to":"2029-06-30","value":1186.875,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/28"},{"from":"2029-07-01","to":"2030-06-30","value":1222.5,"basis":"calculated from MOA","source":"SAG_ratecanon_v23.xlsx / 07/01/29 (end assumed: same length as prior step)"}],
       "terms_agreement_id": "SAG_CBA_2014"
     },
     {
