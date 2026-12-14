@@ -496,7 +496,7 @@
      "clause_hash": "sha256:ed1415265d7d9eb478957bd475eb9997c1019f6ca1adeb9c6c31bdebdbb34ea0",
      "last_checked": "2026-12-14"
     },
-    "notes": "Unchanged by the 2017, 2023 and 2026 MOAs (searched). 2020 MOA pending. Hash on the Film Stuff 2014 copy; recompute on the canon source copy."
+    "notes": "Unchanged by the 2017, 2023 and 2026 MOAs (searched). 2020 MOA (763b294f...) checked: no change. Hash on the Film Stuff 2014 copy; recompute on the canon source copy."
    },
    {
     "term_id": "SAG_CBA_2014.geography.studio_zones",
@@ -564,7 +564,7 @@
      "clause_hash": "sha256:422e146772928e6691c68caede6adeab0389f73343272606a21a8ae744110489",
      "last_checked": "2026-12-14"
     },
-    "notes": "2017 MOA (sha df363375..., the canon's copy) rewrote the zones: LA secondary zone and SF zone added. 2020 MOA not yet checked (wrong file copied); 2023 OCR and 2026 text show no change."
+    "notes": "2017 MOA (sha df363375..., the canon's copy) rewrote the zones: LA secondary zone and SF zone added. 2020 MOA checked: no change; 2023 OCR and 2026 text show no change."
    },
    {
     "term_id": "SAG_CBA_2014.minors.rules",
@@ -634,7 +634,7 @@
      "clause_hash": "sha256:2ec142448318fab15aa64ffd0c0561661aebd6b8ea9539ce2b78c54af758e9a0",
      "last_checked": "2026-12-14"
     },
-    "notes": "Unchanged for theatrical by the 2017, 2023 and 2026 MOAs; the 2026 MOA only extends Sec. 50 to non-high-budget new media. 2020 MOA pending."
+    "notes": "Unchanged for theatrical by the 2017, 2023 and 2026 MOAs; the 2026 MOA only extends Sec. 50 to non-high-budget new media. 2020 MOA (763b294f...) checked: no change."
    },
    {
     "term_id": "SAG_CBA_2014.background.zones",
