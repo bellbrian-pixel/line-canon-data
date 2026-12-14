@@ -271,6 +271,181 @@
      "last_checked": "2026-12-14"
     },
     "notes": ""
+   },
+   {
+    "term_id": "IATSE_ASA_2024.geography.local_jurisdictions",
+    "topic": "geography",
+    "mode": "HARVEST",
+    "applies": {
+     "work_relation": [
+      "*"
+     ],
+     "day_class": [
+      "*"
+     ],
+     "production_type": [
+      "theatrical"
+     ],
+     "commencing_on_or_after": null,
+     "report_mode": null,
+     "production_mode": null
+    },
+    "effective": [],
+    "value": {
+     "kind": "geography",
+     "locals": [
+      {
+       "local": "7",
+       "jurisdiction": "State of Colorado"
+      },
+      {
+       "local": "38",
+       "jurisdiction": "Southeastern Michigan"
+      },
+      {
+       "local": "122",
+       "jurisdiction": "San Diego, Palm Springs, Palm Desert, Hemet, Banning, Elsinore/29 Palms, California"
+      },
+      {
+       "local": "161",
+       "jurisdiction": "Script Supervisors, Production Office Coordinators and Assistant Production Office Coordinators hired locally in Alabama, Illinois (other than Cook County), Kentucky, Louisiana, Michigan, Ohio and Tennessee"
+      },
+      {
+       "local": "209",
+       "jurisdiction": "State of Ohio and the 50-mile radius around Cincinnati"
+      },
+      {
+       "local": "336",
+       "jurisdiction": "State of Arizona"
+      },
+      {
+       "local": "477",
+       "jurisdiction": "State of Florida"
+      },
+      {
+       "local": "478",
+       "jurisdiction": "State of Louisiana, Southern Mississippi and Mobile, Alabama and vicinity"
+      },
+      {
+       "local": "479",
+       "jurisdiction": "State of Georgia, except for Savannah, and Alabama, except for Mobile and vicinity"
+      },
+      {
+       "local": "480",
+       "jurisdiction": "State of New Mexico"
+      },
+      {
+       "local": "481",
+       "jurisdiction": "States of Maine, Massachusetts, New Hampshire, Rhode Island and Vermont"
+      },
+      {
+       "local": "484",
+       "jurisdiction": "States of Texas and Oklahoma"
+      },
+      {
+       "local": "487",
+       "jurisdiction": "States of Maryland, Virginia and Washington, D.C."
+      },
+      {
+       "local": "488",
+       "jurisdiction": "States of Oregon, Washington, Montana and northern Idaho (Portland Office)"
+      },
+      {
+       "local": "489",
+       "jurisdiction": "Greater Pittsburgh, Pennsylvania Area"
+      },
+      {
+       "local": "490",
+       "jurisdiction": "State of Minnesota"
+      },
+      {
+       "local": "491",
+       "jurisdiction": "States of North and South Carolina and Savannah, Georgia"
+      },
+      {
+       "local": "492",
+       "jurisdiction": "States of Kentucky (excluding the 50-mile radius around Cincinnati), northern Mississippi and Tennessee"
+      },
+      {
+       "local": "493",
+       "jurisdiction": "State of Missouri"
+      },
+      {
+       "local": "494",
+       "jurisdiction": "Puerto Rico and the U.S. Virgin Islands"
+      },
+      {
+       "local": "665",
+       "jurisdiction": "State of Hawaii"
+      },
+      {
+       "local": "720",
+       "jurisdiction": "Las Vegas, Nevada"
+      },
+      {
+       "local": "798",
+       "jurisdiction": "States of Alabama, Kentucky, Mississippi and Tennessee"
+      },
+      {
+       "local": "USA 829",
+       "jurisdiction": "Costume Designers, Assistant Costume Designers, Scenic Artists, Painters, Sculptors and Plasterers, Set Designers/Model Makers, Graphic Artists and Illustrators in Maine, Massachusetts, New Hampshire, Rhode Island and Vermont"
+      }
+     ],
+     "use": "decides Nearby (inside the administering local's jurisdiction) vs Distant under Art. 3(H)(1)"
+    },
+    "citation": "Appendix B (Local Union list)",
+    "status": "READ_FROM_BYTES",
+    "watch": {
+     "anchor": "Local 7 (State of Colorado)",
+     "clause_hash": "sha256:cdef9a49d191e29ef4c96cff16ab68e40b690566be307e83099d355253a8e433",
+     "last_checked": "2026-12-14"
+    },
+    "notes": "Addresses and phone numbers omitted."
+   },
+   {
+    "term_id": "IATSE_ASA_2024.work_relation.sideletter_3_savannah_st_louis",
+    "topic": "work_relation",
+    "mode": "HARVEST",
+    "applies": {
+     "work_relation": [
+      "nearby",
+      "distant"
+     ],
+     "day_class": [
+      "*"
+     ],
+     "production_type": [
+      "theatrical"
+     ],
+     "commencing_on_or_after": null,
+     "report_mode": null,
+     "production_mode": null
+    },
+    "effective": [],
+    "value": {
+     "kind": "geography",
+     "rules": [
+      {
+       "hired_from_local": "479",
+       "work_area": "Savannah, GA (Local 491 jurisdiction)",
+       "rule": "treated as Nearby Hires if they reside more than 60 miles from the production location"
+      },
+      {
+       "hired_within": "Local 493 jurisdiction",
+       "work_area": "St. Louis, MO",
+       "rule": "residing more than 60 miles from the production location but within Missouri: Nearby Hires"
+      }
+     ],
+     "overrides": "IATSE_ASA_2024.work_relation.definitions"
+    },
+    "citation": "Sideletter No. 3 (Meeting Re Covering Employees Within Local #479's and Local #493's Jurisdiction); 2021-24 ASA Sideletter No. 4, as of 8/1/2006, revised 8/1/2009",
+    "status": "READ_FROM_BYTES",
+    "watch": {
+     "anchor": "Employees hired from the geographical jurisdiction of Local 479 to perform services in Savannah, Georgia",
+     "clause_hash": "sha256:714f835081e68cb5df426468d6d1db1f74284b37c2cf46a712ba1f3860506ea4",
+     "last_checked": "2026-12-14"
+    },
+    "notes": "Found by Brian in the 2021-24 ASA (printed p. 52); same text in the 2024 ASA as Sideletter No. 3. Replaces the standalone PNG source."
    }
   ],
   "SAG_CBA_2014": [
@@ -664,61 +839,6 @@
   ]
  },
  "new_agreements": [
-  {
-   "agreement_id": "LOCAL491_SAVANNAH_SIDELETTER",
-   "name": "IATSE Local 491 / Local 479 Savannah sideletter (ASA)",
-   "family": "ASA",
-   "term": {
-    "from": null,
-    "to": null
-   },
-   "geography": {
-    "kind": "named_area",
-    "text": "Savannah, Georgia (Local 491 jurisdiction)"
-   },
-   "source": {
-    "file": "Savannah 491 Sideletter.png",
-    "drive_path": null,
-    "local_path": "Film Stuff/H) Union:Guild/IATSE:Teamsters/Majors/Savannah Local 491 Sideletter/",
-    "sha256": "55e1e56b4f7906784dd7fe18611f66d9ba612e7a239baa949c3ac4eb33b6975e",
-    "note": "image excerpt; no text layer, so no clause hash. Term dates not printed: PROCUREMENT for the full signed sideletter."
-   },
-   "terms": [
-    {
-     "term_id": "LOCAL491_SAVANNAH_SIDELETTER.work_relation.479_in_savannah",
-     "topic": "work_relation",
-     "mode": "HARVEST",
-     "applies": {
-      "work_relation": [
-       "*"
-      ],
-      "day_class": [
-       "*"
-      ],
-      "production_type": [
-       "theatrical"
-      ],
-      "commencing_on_or_after": null,
-      "report_mode": null,
-      "production_mode": null
-     },
-     "effective": [],
-     "value": {
-      "kind": "geography",
-      "rule": "Employees hired from Local 479's jurisdiction to work in Savannah, GA (Local 491 jurisdiction) are treated as Nearby Hires if they reside more than 60 miles from the production location",
-      "overrides": "IATSE_ASA_2024.work_relation.definitions (would otherwise make them Distant)",
-      "applies_to": {
-       "hired_from_local": "479",
-       "work_city": "Savannah, GA"
-      }
-     },
-     "citation": "Sideletter text (single paragraph)",
-     "status": "READ_FROM_IMAGE",
-     "watch": null,
-     "notes": "Quoted verbatim from the image. Explains CK's Atlanta hires housed in Savannah as Nearby with hotel in lieu."
-    }
-   ]
-  },
   {
    "agreement_id": "TEAMSTERS728_ATL_UNIVERSAL_2024",
    "name": "Teamsters Local 728 (Georgia) - Universal Entities Term Driver and Location Agreements 2024-2027",
