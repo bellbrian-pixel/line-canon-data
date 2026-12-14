@@ -987,9 +987,22 @@
     "state": "GA"
    },
    "source": {
-    "file": "Child Labor Regulations 300-7-1 Minors in Entertainment (dol.georgia.gov); Schedule of Hours of Performance (dol.georgia.gov)",
-    "sha256": null,
-    "note": "Read through web fetch summaries, not bytes. PROCUREMENT: save both PDFs from dol.georgia.gov into Film Stuff/H) Union:Guild so the canon can hash them."
+    "file": "mie-rule-300-7-1-with-toc.pdf",
+    "local_path": "Prodcution Standard Workspace/Georgia Minors/",
+    "url": "https://dol.georgia.gov/document/child-labor/child-labor-regulations-300-7-1-minors-entertainment/download",
+    "pages": 13,
+    "sha256": "3ee99661ed40f453b5babf2d848435cdc0dedf2c6e7d606cb1030f88ad98caa6",
+    "pdf_dated": "2020-01-22",
+    "also": [
+     {
+      "file": "mie-schedule-hours-of-performance.pdf",
+      "url": "https://dol.georgia.gov/document/child-labor/schedule-hours-performance/download",
+      "pages": 2,
+      "sha256": "ce5f1382d073fc0eff6079bec5a9ab124167a591f3f8b5c1679dd3e4666c5fb1",
+      "pdf_dated": "2020-01-30"
+     }
+    ],
+    "authority": "O.C.G.A. 39-2-18, 39-2-19"
    },
    "terms": [
     {
@@ -1076,9 +1089,20 @@
       "pay_note": "caps limit hours/overtime only; pay never below contract guarantee"
      },
      "citation": "Ga. Comp. R. & Regs. 300-7-1-.03, .04, .07, .09; Schedule of Hours of Performance (b)-(i)",
-     "status": "READ_FROM_WEB_PENDING_BYTES",
-     "watch": null,
-     "notes": ""
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "When a Minor works more than one (1) school day in a school week",
+      "clause_hash": "sha256:7af8a921f78a47f6f88550c7527ae7f4d8a0b8c9502f76a49f006979541f9402",
+      "last_checked": "2026-12-14",
+      "also": [
+       {
+        "file": "mie-schedule-hours-of-performance.pdf",
+        "anchor": "May be at the Location up to 10 hours per day and no later than 10:00 p.m.",
+        "clause_hash": "sha256:62f43013273425408352d6161fb9139c05fe288c0b191c6973859c109f1992b2"
+       }
+      ]
+     },
+     "notes": "Figures checked against the PDF text 12/14 (hours by age, curfews, teacher trigger)."
     }
    ]
   }
