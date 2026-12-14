@@ -490,13 +490,13 @@
      }
     },
     "citation": "Gen. Prov. Sec. 35.D; Sched. A 32.W(2)",
-    "status": "READ_FROM_BYTES_PENDING_MOA_CHECK",
+    "status": "READ_FROM_BYTES",
     "watch": {
      "anchor": "Business class transportation shall be provided on commercial airlines when the performer is required to fly at the request of the Producer",
      "clause_hash": "sha256:ed1415265d7d9eb478957bd475eb9997c1019f6ca1adeb9c6c31bdebdbb34ea0",
      "last_checked": "2026-12-14"
     },
-    "notes": "Hash computed on Film Stuff copy of the 2014 CBA (sha 636d97c5...), not the canon source copy (f5ebacb3...). Recompute on the canon copy. 2017/2020/2023/2026 MOAs to be checked for changes to 35.D before live."
+    "notes": "Unchanged by the 2017, 2023 and 2026 MOAs (searched). 2020 MOA pending. Hash on the Film Stuff 2014 copy; recompute on the canon source copy."
    },
    {
     "term_id": "SAG_CBA_2014.geography.studio_zones",
@@ -536,6 +536,10 @@
        ]
       },
       {
+       "area": "Los Angeles secondary zone",
+       "rule": "10 miles beyond the LA studio zone perimeter, incl. John Wayne Airport; waivers not unreasonably denied for e.g. Lake Hughes, Elizabeth Lake, the Nikken Building in Irvine"
+      },
+      {
        "area": "New York",
        "center": "Columbus Circle",
        "radius_miles": 30,
@@ -543,18 +547,24 @@
        "excluded": [
         "Sandy Hook, NJ"
        ]
+      },
+      {
+       "area": "San Francisco",
+       "center": "Market & Powell Streets",
+       "radius_miles": 30
       }
      ],
-     "other_cities": "agreed with the Union, else by arbitration"
+     "other_cities": "Union and Producers agree other zones on the same basis; else arbitration",
+     "overnight_location": "any location where the Producer requires the performer to stay away from home and be lodged overnight; courtesy housing does not make it one; LA and environs are never overnight locations"
     },
-    "citation": "Sched. A 32.F",
-    "status": "READ_FROM_BYTES_PENDING_MOA_CHECK",
+    "citation": "Sched. A 32.F as amended by the 2017 MOA (General Provisions studio-zone definitions (a)(1)-(2))",
+    "status": "READ_FROM_BYTES",
     "watch": {
      "anchor": "shall include all territory within the radius of thirty (30) miles from the intersection",
      "clause_hash": "sha256:422e146772928e6691c68caede6adeab0389f73343272606a21a8ae744110489",
      "last_checked": "2026-12-14"
     },
-    "notes": ""
+    "notes": "2017 MOA (sha df363375..., the canon's copy) rewrote the zones: LA secondary zone and SF zone added. 2020 MOA not yet checked (wrong file copied); 2023 OCR and 2026 text show no change."
    },
    {
     "term_id": "SAG_CBA_2014.minors.rules",
@@ -618,13 +628,13 @@
      "pay_note": "caps limit hours and overtime only; pay never below the contract guarantee (Brian 12/14)"
     },
     "citation": "Gen. Prov. Sec. 50.B-M; Sideletter 2",
-    "status": "READ_FROM_BYTES_PENDING_MOA_CHECK",
+    "status": "READ_FROM_BYTES",
     "watch": {
      "anchor": "If a minor is guaranteed three (3) or more consecutive days of employment, Producer agrees to employ a teacher",
      "clause_hash": "sha256:2ec142448318fab15aa64ffd0c0561661aebd6b8ea9539ce2b78c54af758e9a0",
      "last_checked": "2026-12-14"
     },
-    "notes": ""
+    "notes": "Unchanged for theatrical by the 2017, 2023 and 2026 MOAs; the 2026 MOA only extends Sec. 50 to non-high-budget new media. 2020 MOA pending."
    },
    {
     "term_id": "SAG_CBA_2014.background.zones",
@@ -701,7 +711,7 @@
      "clause_hash": "sha256:e204d2486337158499687d374688928c47244b86149cfdd385d85072b1bb5cbe",
      "last_checked": "2026-12-14"
     },
-    "notes": "Digest is a union summary (checker). Confirm against the CBA Schedule X text and 2026 MOA before live."
+    "notes": "Digest is a union summary (checker). Confirm against the CBA Schedule X text and 2026 MOA before live. 2023 MOA item 23 raised features 57 to 85 and TV 22 to 25 (OCR, confirmed)."
    },
    {
     "term_id": "SAG_CBA_2014.background.allowances",
@@ -727,11 +737,11 @@
      "unit": "per_day",
      "rows": [
       {
-       "item": "wet work",
+       "item": "wet, snow or smoke work (one $14 adjustment; snow added by 2026 MOA)",
        "amount": 14
       },
       {
-       "item": "smoke work",
+       "item": "smoke work (merged into the wet/snow/smoke row by the 2026 MOA)",
        "amount": 14
       },
       {
@@ -796,16 +806,33 @@
       }
      ],
      "fittings": "day before work: 1/4 daily rate up to 2 hrs, then hourly in 30-min units; fitted = guaranteed 1 work day; bringing requested wardrobe/pet/auto/prop: half the allowance",
-     "night_premium_part_ii": "10% 8pm-1am, 20% 1am-6am"
+     "night_premium_part_ii": "10% 8pm-1am, 20% 1am-6am",
+     "per_diem_overnight": [
+      {
+       "from": "2026-07-01",
+       "breakfast": 16,
+       "lunch": 22,
+       "dinner": 37,
+       "total": 75
+      },
+      {
+       "from": "2028-07-01",
+       "breakfast": 17,
+       "lunch": 24,
+       "dinner": 39,
+       "total": 80
+      }
+     ],
+     "swimmers_skaters_x_i": "$580/day from 7/1/2026 (was $518)"
     },
-    "citation": "Sched. X Part I sec. 7-8 (digest)",
+    "citation": "Sched. X Part I sec. 7-8 (digest); 2026 MOA item 6 and item 29.b",
     "status": "READ_FROM_DIGEST",
     "watch": {
      "anchor": "A background actor required to get wet (including rain work) shall receive an additional",
      "clause_hash": "sha256:503e1cf6886dae270b5d474f05a48afca874e504d3007a5fc052d08043aaf328",
      "last_checked": "2026-12-14"
     },
-    "notes": ""
+    "notes": "2023 MOA (OCR) confirms 85/25 minimums and $27 formal wardrobe. 2026 MOA: snow added to the wet/smoke adjustment; BG per diem on overnight locations; swimmers/skaters $580."
    },
    {
     "term_id": "SAG_CBA_2014.travel.regional_waiver_rescinded",
