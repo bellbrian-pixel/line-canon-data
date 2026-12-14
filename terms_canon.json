@@ -7346,6 +7346,49 @@
      "status": "READ_FROM_WEB",
      "watch": null,
      "notes": "Kept as a dated note so pre-2025 budgets read correctly."
+    },
+    {
+     "term_id": "SAG_CBA_2014.dancers.rehearsal",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "rehearsal"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_rule",
+      "rule": "Dancer rehearsal days are paid at the applicable Schedule J dancer rate (solo/duo or 3+, day or weekly). The separate rehearsal rate of Schedule J Sec. 3.C is eliminated.",
+      "rate_rows": [
+       "SAGDDCSD",
+       "SAGDDC3",
+       "SAGWDCSD",
+       "SAGWDC38"
+      ],
+      "supersedes": "Schedule J Sec. 3.C rehearsal rate ($550/day from 7/1/16 in the 2014 CBA)",
+      "effective_text": "the first Sunday following the AMPTP's receipt of notice of ratification (2023 MOA)"
+     },
+     "citation": "2023 Theatrical/Television MOA, Schedule J item b, Rehearsal Rates (Union Proposal No. 8.B.), OCR page 56",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Eliminate the rehearsal rate in Section 3.C. of Schedule J",
+      "clause_hash": "sha256:5eac97b445e5c0d9ad3c4fe2ac4f5d63bfef8d7295760b4a21830bf9899f8100",
+      "hash_method": "ocr",
+      "source_file": "Film Stuff/H) Union:Guild/SAG/2023_Theatrical_Television_MOA.pdf",
+      "source_sha256": "948c1eaa8cf680e705443abcb547b4afe5c58f3eb56d52c9ddb1875d865b91c8",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Corroborated by 'SAG-AFTRA Changes+Dancer+ Singer Info 12.1.25.docx' (same folder): rehearsal paid at the applicable dancer rate; rehearsal rates eliminated. The 2026 Theatrical Wage Table and the AMPTP 2026-30 rate sheet carry no rehearsal row, consistent with this."
     }
    ]
   },
@@ -27420,6 +27463,15 @@
    "added_terms": 16,
    "review_sheet": "claude/canon-review-sheet-2026-12-14.md",
    "branch": "canon-review-2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "approved_by": "Brian (Rule 15, 'Go ahead and add it', 1:58 PM ET)",
+   "added_terms": 1,
+   "term_ids": [
+    "SAG_CBA_2014.dancers.rehearsal"
+   ],
+   "branch": "canon-dancer-rehearsal-2026-12-14"
   }
  ]
 }
