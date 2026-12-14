@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-11",
+ "generated": "2026-12-14",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -8,7 +8,10 @@
   "workweek",
   "geography",
   "travel_rule",
-  "figure_table"
+  "figure_table",
+  "minors_rules",
+  "living_allowance (figure_table)",
+  "allowances (figure_table)"
  ],
  "agreements": [
   {
@@ -6929,6 +6932,420 @@
       "last_checked": "2026-12-08"
      },
      "notes": "Same ladder as SAG_CBA_2014.ot_ladder.weekly_performer (Sch. H Pt. II Sec. 8 incorporates Sch. B Sec. 13; Sec. 9 incorporates Sch. B Sec. 9). Distant weeks at weekly/44: 8-hr 48, 10-hr 51, 11-hr 61, 12-hr 71, 13-hr 81 pay hours (SAGWSTU8D to SAGWSTU13D). Pt. II covers theatrical weekly stunts whose gross weekly compensation including base pay and adjustments (not overtime) is at or under 6,200; 6,350 for contracts on or after 12/8/24; 6,500 on or after 7/1/27 (2026 MOA p. 31). Above that, Sch. H Pt. III. Brian rule 15, 2026-12-08."
+    },
+    {
+     "term_id": "SAG_CBA_2014.travel.air_class",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "air": "business class when the Producer requires the performer to fly",
+      "coach_allowed_when": [
+       "domestic non-stop under 1,000 airline miles",
+       "non-stop LA-Vancouver",
+       "non-stop US-Vancouver or US-Toronto under 1,000 miles",
+       "a substantial number of the company transported",
+       "six or more performers in the same class on the same flight",
+       "auditions and interviews"
+      ],
+      "coach_rule": "elevated coach (Economy Plus etc.); bag fees and in-flight meals reimbursed on receipts within 30 days",
+      "upgrade": "to the class of any other employee on the same flight entitled to higher class (not for exceptions 4-6)",
+      "no_business_available": "first class",
+      "non_air": "first class = reasonable transportation (32.W(2))",
+      "budget_band": {
+       "regional": "under 1,000 airline miles: elevated coach",
+       "cross_country": "1,000+ airline miles: business",
+       "international": "business, except Vancouver/Toronto coach exceptions"
+      }
+     },
+     "citation": "Gen. Prov. Sec. 35.D; Sched. A 32.W(2)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Business class transportation shall be provided on commercial airlines when the performer is required to fly at the request of the Producer",
+      "clause_hash": "sha256:ed1415265d7d9eb478957bd475eb9997c1019f6ca1adeb9c6c31bdebdbb34ea0",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Unchanged by the 2017, 2023 and 2026 MOAs (searched). 2020 MOA (763b294f...) checked: no change. Hash on the Film Stuff 2014 copy; recompute on the canon source copy."
+    },
+    {
+     "term_id": "SAG_CBA_2014.geography.studio_zones",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "zones": [
+       {
+        "area": "Los Angeles",
+        "center": "Beverly Blvd & La Cienega Blvd",
+        "radius_miles": 30,
+        "also": [
+         "Agua Dulce",
+         "Castaic (incl. Lake Castaic)",
+         "Leo Carillo State Beach",
+         "Moorpark",
+         "Ontario International Airport",
+         "Piru",
+         "Pomona (incl. LA County Fairgrounds)"
+        ]
+       },
+       {
+        "area": "Los Angeles secondary zone",
+        "rule": "10 miles beyond the LA studio zone perimeter, incl. John Wayne Airport; waivers not unreasonably denied for e.g. Lake Hughes, Elizabeth Lake, the Nikken Building in Irvine"
+       },
+       {
+        "area": "New York",
+        "center": "Columbus Circle",
+        "radius_miles": 30,
+        "reporting_zone_miles": 8,
+        "excluded": [
+         "Sandy Hook, NJ"
+        ]
+       },
+       {
+        "area": "San Francisco",
+        "center": "Market & Powell Streets",
+        "radius_miles": 30
+       }
+      ],
+      "other_cities": "Union and Producers agree other zones on the same basis; else arbitration",
+      "overnight_location": "any location where the Producer requires the performer to stay away from home and be lodged overnight; courtesy housing does not make it one; LA and environs are never overnight locations"
+     },
+     "citation": "Sched. A 32.F as amended by the 2017 MOA (General Provisions studio-zone definitions (a)(1)-(2))",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "shall include all territory within the radius of thirty (30) miles from the intersection",
+      "clause_hash": "sha256:422e146772928e6691c68caede6adeab0389f73343272606a21a8ae744110489",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "2017 MOA (sha df363375..., the canon's copy) rewrote the zones: LA secondary zone and SF zone added. 2020 MOA checked: no change; 2023 OCR and 2026 text show no change."
+    },
+    {
+     "term_id": "SAG_CBA_2014.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "state_law_prevails_if_stricter": true,
+      "california_law_governs_ca_hires": true,
+      "teacher_trigger": "minor guaranteed or scheduled 3+ consecutive days, on days the minor's school is in session",
+      "teacher_ratio": "10 minors per teacher; 20 if no more than two grade levels",
+      "instruction": "average 3 hrs/day; max K 4, grades 1-6 5, grades 7-12 6",
+      "supervision": "parent or guardian present at all times; under 14: designated welfare coordinator per set",
+      "hours_at_place_of_employment": [
+       {
+        "age_from": 0,
+        "age_to": 6,
+        "hours": 6
+       },
+       {
+        "age_from": 6,
+        "age_to": 9,
+        "hours": 8
+       },
+       {
+        "age_from": 9,
+        "age_to": 16,
+        "hours": 9
+       },
+       {
+        "age_from": 16,
+        "age_to": 18,
+        "hours": 10
+       }
+      ],
+      "hours_basis": "excluding meals, including school",
+      "earliest_start": "05:00",
+      "latest_end": {
+       "before_school_day": "22:00",
+       "before_non_school_day": "00:30"
+      },
+      "fittings": "outside school hours, no later than 21:00, two adults present",
+      "max_consecutive_days": 6,
+      "turnaround_first_last": 12,
+      "overnight_location_parent": "negotiate parent/guardian transport, lodging, meals in good faith, approved in advance; same flight and class where available; adjacent room; under 11 may share with parent, 11-16 with same-sex parent (Sec. 50.M, Sideletter 2)",
+      "pay_note": "caps limit hours and overtime only; pay never below the contract guarantee (Brian 12/14)"
+     },
+     "citation": "Gen. Prov. Sec. 50.B-M; Sideletter 2",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "If a minor is guaranteed three (3) or more consecutive days of employment, Producer agrees to employ a teacher",
+      "clause_hash": "sha256:2ec142448318fab15aa64ffd0c0561661aebd6b8ea9539ce2b78c54af758e9a0",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Unchanged for theatrical by the 2017, 2023 and 2026 MOAs; the 2026 MOA only extends Sec. 50 to non-high-budget new media. 2020 MOA (763b294f...) checked: no change."
+    },
+    {
+     "term_id": "SAG_CBA_2014.background.zones",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "air_miles",
+      "schedule_x_part_i": [
+       {
+        "area": "Los Angeles",
+        "rule": "30-mile studio zone"
+       },
+       {
+        "area": "Sacramento",
+        "radius_air_miles": 25,
+        "center": "agreed point"
+       },
+       {
+        "area": "San Diego",
+        "rule": "City of San Diego city limits"
+       },
+       {
+        "area": "San Francisco",
+        "radius_air_miles": 25,
+        "center": "Market & Powell Streets"
+       },
+       {
+        "area": "Hawaii",
+        "rule": "State of Hawaii"
+       },
+       {
+        "area": "Las Vegas",
+        "radius_air_miles": 15,
+        "center": "Clark County Courthouse"
+       }
+      ],
+      "schedule_x_part_ii": {
+       "area": "New York",
+       "radius_air_miles": 300,
+       "center": "Columbus Circle"
+      },
+      "minimum_covered": {
+       "features": 85,
+       "television": 25,
+       "excluding": [
+        "swimmers",
+        "skaters",
+        "dancers",
+        "stand-ins"
+       ]
+      },
+      "outside_zones": "no SAG background jurisdiction: non-union BG at the casting company's rate sheet"
+     },
+     "citation": "Sched. X Part I sec. 1, 18; Part II sec. 1 (SAG-AFTRA Background Actors digest, 2023 TV/TH, 8/2024)",
+     "status": "READ_FROM_DIGEST",
+     "watch": {
+      "anchor": "Minimum number of covered background actors (excluding swimmers, skaters, dancers and",
+      "clause_hash": "sha256:e204d2486337158499687d374688928c47244b86149cfdd385d85072b1bb5cbe",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Digest is a union summary (checker). Confirm against the CBA Schedule X text and 2026 MOA before live. 2023 MOA item 23 raised features 57 to 85 and TV 22 to 25 (OCR, confirmed)."
+    },
+    {
+     "term_id": "SAG_CBA_2014.background.allowances",
+     "topic": "allowances",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "figure_table",
+      "unit": "per_day",
+      "rows": [
+       {
+        "item": "wet, snow or smoke work (one $14 adjustment; snow added by 2026 MOA)",
+        "amount": 14
+       },
+       {
+        "item": "smoke work (merged into the wet/snow/smoke row by the 2026 MOA)",
+        "amount": 14
+       },
+       {
+        "item": "body makeup >50% / spirit-gum hair goods / own full beard required",
+        "amount": 19
+       },
+       {
+        "item": "wardrobe maintenance (formal, fur, national dress, uniform, period)",
+        "amount": 27
+       },
+       {
+        "item": "police uniform",
+        "amount": 36
+       },
+       {
+        "item": "pet",
+        "amount": 23
+       },
+       {
+        "item": "golf clubs",
+        "amount": 12
+       },
+       {
+        "item": "tennis racquet",
+        "amount": 5.5
+       },
+       {
+        "item": "luggage per piece",
+        "amount": 5.5
+       },
+       {
+        "item": "skis and poles",
+        "amount": 12
+       },
+       {
+        "item": "skates / skateboard",
+        "amount": 5.5
+       },
+       {
+        "item": "auto",
+        "amount": 37.5
+       },
+       {
+        "item": "trailer",
+        "amount": 19
+       },
+       {
+        "item": "bicycle",
+        "amount": 12
+       },
+       {
+        "item": "moped",
+        "amount": 15
+       },
+       {
+        "item": "motorcycle",
+        "amount": 37.5
+       },
+       {
+        "item": "police motorcycle",
+        "amount": 50
+       }
+      ],
+      "fittings": "day before work: 1/4 daily rate up to 2 hrs, then hourly in 30-min units; fitted = guaranteed 1 work day; bringing requested wardrobe/pet/auto/prop: half the allowance",
+      "night_premium_part_ii": "10% 8pm-1am, 20% 1am-6am",
+      "per_diem_overnight": [
+       {
+        "from": "2026-07-01",
+        "breakfast": 16,
+        "lunch": 22,
+        "dinner": 37,
+        "total": 75
+       },
+       {
+        "from": "2028-07-01",
+        "breakfast": 17,
+        "lunch": 24,
+        "dinner": 39,
+        "total": 80
+       }
+      ],
+      "swimmers_skaters_x_i": "$580/day from 7/1/2026 (was $518)"
+     },
+     "citation": "Sched. X Part I sec. 7-8 (digest); 2026 MOA item 6 and item 29.b",
+     "status": "READ_FROM_DIGEST",
+     "watch": {
+      "anchor": "A background actor required to get wet (including rain work) shall receive an additional",
+      "clause_hash": "sha256:503e1cf6886dae270b5d474f05a48afca874e504d3007a5fc052d08043aaf328",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "2023 MOA (OCR) confirms 85/25 minimums and $27 formal wardrobe. 2026 MOA: snow added to the wet/smoke adjustment; BG per diem on overnight locations; swimmers/skaters $580."
+    },
+    {
+     "term_id": "SAG_CBA_2014.travel.regional_waiver_rescinded",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "rule": "SAG 500-mile local travel waiver (day performers outside CA/NY, overnight location within 500 miles: unpaid travel time). RESCINDED for TV/Theatrical effective 2025-01-01; does not apply to CK (2026) or later.",
+      "effective_to": "2024-12-31"
+     },
+     "citation": "SAG Georgia Branch waiver (1994); SAG-AFTRA Contract Bulletin Nov 2024",
+     "status": "READ_FROM_WEB",
+     "watch": null,
+     "notes": "Kept as a dated note so pre-2025 budgets read correctly."
     }
    ]
   },
@@ -8965,6 +9382,448 @@
       "page": 21
      },
      "notes": "Nearby Hire = resides outside 60 miles of the location and inside the Local's jurisdiction. Living allowance in place of room and meals; on the employee's request the Employer may provide a single occupancy room instead. Not priced by the app yet (it queries work_relation distant only)."
+    },
+    {
+     "term_id": "IATSE_ASA_2024.geography.production_centers",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "City Hall",
+      "radius_miles": 30,
+      "centers": {
+       "Alaska": [
+        "Anchorage"
+       ],
+       "Arizona": [
+        "Phoenix",
+        "Tucson"
+       ],
+       "California": [
+        "Sacramento",
+        "San Diego"
+       ],
+       "Colorado": [
+        "Denver"
+       ],
+       "Florida": [
+        "Fort Lauderdale",
+        "Miami",
+        "Orlando"
+       ],
+       "Georgia": [
+        "Atlanta"
+       ],
+       "Hawaii": [
+        "Honolulu"
+       ],
+       "Louisiana": [
+        "New Orleans",
+        "Shreveport"
+       ],
+       "Maryland": [
+        "Baltimore"
+       ],
+       "Massachusetts": [
+        "Boston"
+       ],
+       "Michigan": [
+        "Detroit"
+       ],
+       "Minnesota": [
+        "Minneapolis - St. Paul"
+       ],
+       "Missouri": [
+        "St. Louis"
+       ],
+       "Nevada": [
+        "Las Vegas"
+       ],
+       "New Mexico": [
+        "Albuquerque",
+        "Santa Fe"
+       ],
+       "North Carolina": [
+        "Charlotte",
+        "Wilmington"
+       ],
+       "Ohio": [
+        "Cleveland"
+       ],
+       "Oregon": [
+        "Portland"
+       ],
+       "Pennsylvania": [
+        "Pittsburgh"
+       ],
+       "Puerto Rico": [
+        "San Juan"
+       ],
+       "Tennessee": [
+        "Nashville"
+       ],
+       "Texas": [
+        "Austin",
+        "Dallas-Ft. Worth",
+        "Houston",
+        "San Antonio"
+       ],
+       "Utah": [
+        "Salt Lake City"
+       ],
+       "Virginia": [
+        "Richmond",
+        "Washington, D.C."
+       ],
+       "Washington": [
+        "Seattle"
+       ]
+      },
+      "inside_rule": "hired within the administering local's jurisdiction to work inside a center = Local Hire, no living allowance",
+      "tv_series_base_rule": "a TV pilot/series base counts as a center, except seasons whose pilot/first episode starts PP on or after 2025-01-01 (features: list only)"
+     },
+     "citation": "Art. 3(G)(1)-(2)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Each of the cities listed below shall be established as a \"production center.\"",
+      "clause_hash": "sha256:f7e9df8a6521a12e9d41d3e475e3e84b10d286d7dd91dee5b8b1240155d555d8",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Distance measured as the crow flies (Brian 12/13). Washington, D.C. printed under Virginia."
+    },
+    {
+     "term_id": "IATSE_ASA_2024.work_relation.definitions",
+     "topic": "work_relation",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "applies_outside_centers": true,
+      "local": "resides within 60 miles of the production location",
+      "nearby": "resides outside 60 miles and within the administering local's geographical jurisdiction",
+      "distant": "resides outside the Nearby definition",
+      "road_access_exception": "inside 60 mi but limited road access forces >60 mi of driving: discuss special accommodation with the local Business Representative (3(H)(6))",
+      "housing": {
+       "nearby": "weekly living allowance, or reasonable single-occupancy hotel on the hire's request",
+       "distant": "reasonable single-occupancy hotel"
+      },
+      "replacement_notice": "2 weeks' notice, or pay the balance of allowance (nearby) / housing + per diem (distant)"
+     },
+     "citation": "Art. 3(H)(1)-(6)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "a \"Local Hire\" is any person who resides within sixty (60) miles of the production location",
+      "clause_hash": "sha256:cc1f9a277bccb47102e13fae7fd2510e186952a12ea65044645ba376ab2541e6",
+      "last_checked": "2026-12-14"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "IATSE_ASA_2024.living_allowance.nearby",
+     "topic": "living_allowance",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "nearby"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "figure_table",
+      "unit": "per_week_or_prorated_day",
+      "rows": [
+       {
+        "from": "2024-08-01",
+        "to": "2024-08-03",
+        "weekly": 637,
+        "daily": 91
+       },
+       {
+        "from": "2024-08-04",
+        "to": "2025-08-02",
+        "weekly": 707,
+        "daily": 101
+       },
+       {
+        "from": "2025-08-03",
+        "to": "2026-08-01",
+        "weekly": 777,
+        "daily": 111
+       },
+       {
+        "from": "2026-08-02",
+        "to": "2027-07-31",
+        "weekly": 847,
+        "daily": 121
+       }
+      ]
+     },
+     "citation": "Art. 3(H)(2)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "\"Nearby Hires\" shall be paid a weekly living allowance",
+      "clause_hash": "sha256:a20c764c9c09d1dce07af91b1e8505ea9b2c0ef2256a6111a48851d63160b245",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "CK locked budget used $777/wk (2025-26 rate): matches."
+    },
+    {
+     "term_id": "IATSE_ASA_2024.travel.production_zone",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "zone": {
+       "radius_miles": 30,
+       "measured_from": "the Employer's production office",
+       "measure": "great_circle"
+      },
+      "outside_zone": "travel time paid at rate from the edge of the zone to the location, plus mileage from the edge of the zone, unless the Employer provides transportation",
+      "mileage": {
+       "rate": "IRS rate for PP on or after 2022-07-31 (else $0.30/mi)"
+      },
+      "housed": "Employer transports everyone it houses",
+      "local_nearby": "paid set to set",
+      "distant": "paid portal to portal from housing"
+     },
+     "citation": "Art. 8(A)-(F)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The \"production zone\" is defined as the area within a circle which has a radius of thirty (30) miles measured from the Employer's production office",
+      "clause_hash": "sha256:6d9c5c36ae3d73069e61fb2ae85dd8bf3f35eea0190e88ae644c8343fc31e27d",
+      "last_checked": "2026-12-14"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "IATSE_ASA_2024.geography.local_jurisdictions",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "locals": [
+       {
+        "local": "7",
+        "jurisdiction": "State of Colorado"
+       },
+       {
+        "local": "38",
+        "jurisdiction": "Southeastern Michigan"
+       },
+       {
+        "local": "122",
+        "jurisdiction": "San Diego, Palm Springs, Palm Desert, Hemet, Banning, Elsinore/29 Palms, California"
+       },
+       {
+        "local": "161",
+        "jurisdiction": "Script Supervisors, Production Office Coordinators and Assistant Production Office Coordinators hired locally in Alabama, Illinois (other than Cook County), Kentucky, Louisiana, Michigan, Ohio and Tennessee"
+       },
+       {
+        "local": "209",
+        "jurisdiction": "State of Ohio and the 50-mile radius around Cincinnati"
+       },
+       {
+        "local": "336",
+        "jurisdiction": "State of Arizona"
+       },
+       {
+        "local": "477",
+        "jurisdiction": "State of Florida"
+       },
+       {
+        "local": "478",
+        "jurisdiction": "State of Louisiana, Southern Mississippi and Mobile, Alabama and vicinity"
+       },
+       {
+        "local": "479",
+        "jurisdiction": "State of Georgia, except for Savannah, and Alabama, except for Mobile and vicinity"
+       },
+       {
+        "local": "480",
+        "jurisdiction": "State of New Mexico"
+       },
+       {
+        "local": "481",
+        "jurisdiction": "States of Maine, Massachusetts, New Hampshire, Rhode Island and Vermont"
+       },
+       {
+        "local": "484",
+        "jurisdiction": "States of Texas and Oklahoma"
+       },
+       {
+        "local": "487",
+        "jurisdiction": "States of Maryland, Virginia and Washington, D.C."
+       },
+       {
+        "local": "488",
+        "jurisdiction": "States of Oregon, Washington, Montana and northern Idaho (Portland Office)"
+       },
+       {
+        "local": "489",
+        "jurisdiction": "Greater Pittsburgh, Pennsylvania Area"
+       },
+       {
+        "local": "490",
+        "jurisdiction": "State of Minnesota"
+       },
+       {
+        "local": "491",
+        "jurisdiction": "States of North and South Carolina and Savannah, Georgia"
+       },
+       {
+        "local": "492",
+        "jurisdiction": "States of Kentucky (excluding the 50-mile radius around Cincinnati), northern Mississippi and Tennessee"
+       },
+       {
+        "local": "493",
+        "jurisdiction": "State of Missouri"
+       },
+       {
+        "local": "494",
+        "jurisdiction": "Puerto Rico and the U.S. Virgin Islands"
+       },
+       {
+        "local": "665",
+        "jurisdiction": "State of Hawaii"
+       },
+       {
+        "local": "720",
+        "jurisdiction": "Las Vegas, Nevada"
+       },
+       {
+        "local": "798",
+        "jurisdiction": "States of Alabama, Kentucky, Mississippi and Tennessee"
+       },
+       {
+        "local": "USA 829",
+        "jurisdiction": "Costume Designers, Assistant Costume Designers, Scenic Artists, Painters, Sculptors and Plasterers, Set Designers/Model Makers, Graphic Artists and Illustrators in Maine, Massachusetts, New Hampshire, Rhode Island and Vermont"
+       }
+      ],
+      "use": "decides Nearby (inside the administering local's jurisdiction) vs Distant under Art. 3(H)(1)"
+     },
+     "citation": "Appendix B (Local Union list)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Local 7 (State of Colorado)",
+      "clause_hash": "sha256:cdef9a49d191e29ef4c96cff16ab68e40b690566be307e83099d355253a8e433",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Addresses and phone numbers omitted."
+    },
+    {
+     "term_id": "IATSE_ASA_2024.work_relation.sideletter_3_savannah_st_louis",
+     "topic": "work_relation",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "nearby",
+       "distant"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "rules": [
+       {
+        "hired_from_local": "479",
+        "work_area": "Savannah, GA (Local 491 jurisdiction)",
+        "rule": "treated as Nearby Hires if they reside more than 60 miles from the production location"
+       },
+       {
+        "hired_within": "Local 493 jurisdiction",
+        "work_area": "St. Louis, MO",
+        "rule": "residing more than 60 miles from the production location but within Missouri: Nearby Hires"
+       }
+      ],
+      "overrides": "IATSE_ASA_2024.work_relation.definitions"
+     },
+     "citation": "Sideletter No. 3 (Meeting Re Covering Employees Within Local #479's and Local #493's Jurisdiction); 2021-24 ASA Sideletter No. 4, as of 8/1/2006, revised 8/1/2009",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Employees hired from the geographical jurisdiction of Local 479 to perform services in Savannah, Georgia",
+      "clause_hash": "sha256:714f835081e68cb5df426468d6d1db1f74284b37c2cf46a712ba1f3860506ea4",
+      "last_checked": "2026-12-14"
+     },
+     "notes": "Found by Brian in the 2021-24 ASA (printed p. 52); same text in the 2024 ASA as Sideletter No. 3. Replaces the standalone PNG source."
     }
    ]
   },
@@ -26257,6 +27116,273 @@
      "notes": "Provided meals may be deducted from per diem at the stated rates (33(e)(2))."
     }
    ]
+  },
+  {
+   "agreement_id": "TEAMSTERS728_ATL_UNIVERSAL_2024",
+   "name": "Teamsters Local 728 (Georgia) - Universal Entities Term Driver and Location Agreements 2024-2027",
+   "family": "TEAMSTERS",
+   "term": {
+    "from": "2024-01-01",
+    "to": "2027-07-31"
+   },
+   "geography": {
+    "kind": "named_area",
+    "text": "Georgia; production zone 35-mile radius of the State Capital"
+   },
+   "source": {
+    "file": "FE 2025-2027 L728 Term Driver Agreement -Universal.pdf",
+    "local_path": "Film Stuff/H) Union:Guild/IATSE:Teamsters/Teamsters/Georgia - Local 728/",
+    "pages": 20,
+    "sha256": "4133272e081ffed99bc9648fbe4c91450940b4aa5cac405b4ff8be832493907c",
+    "also": [
+     {
+      "file": "FE 2025-2027 L728 Term Location Agreement - Universal (003).pdf",
+      "sha256": "6cc31c4b6a8ab797b9f56ef7f048c92d8d566e031753d42896be99d75e11d13e"
+     }
+    ],
+    "note": "Studio term agreement (Universal Entities). Applies to Universal productions; other studios have their own 728 agreements. Not the same union as LOCAL728_2021 (IATSE studio electric, LA)."
+   },
+   "terms": [
+    {
+     "term_id": "TEAMSTERS728_ATL_UNIVERSAL_2024.work_relation.zone",
+     "topic": "work_relation",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center": "Georgia State Capital, Atlanta",
+      "studio_zone_miles": 35,
+      "distant": "locations outside the production zone where the employee must remain away and be lodged overnight; any employee required to stay at a hotel is on distant location"
+     },
+     "citation": "Driver Art. 14(a); Location Art. 13(a)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Production Zone: The production zone will be the area within a thirtyfive",
+      "clause_hash": "sha256:aa320387ff8da068e19804edf8973970c9c789d7d5824f6b4f7b07ba8516cdf4",
+      "last_checked": "2026-12-14"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "TEAMSTERS728_ATL_UNIVERSAL_2024.per_diem.distant",
+     "topic": "per_diem",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "distant"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "per_diem",
+      "daily": 60,
+      "meals": null,
+      "incidentals": 0,
+      "lodging": "furnished",
+      "housing_text": "single room at a first-class hotel"
+     },
+     "citation": "Driver Art. 14(c)(1)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Production Zone: The production zone will be the area within a thirtyfive",
+      "clause_hash": "sha256:aa320387ff8da068e19804edf8973970c9c789d7d5824f6b4f7b07ba8516cdf4",
+      "last_checked": "2026-12-14"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "TEAMSTERS728_ATL_UNIVERSAL_2024.idle_day.distant",
+     "topic": "idle_pay",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "distant"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "hours",
+      "hours": 8,
+      "basis": "straight",
+      "rate_of": "minimum wage rate",
+      "plus": "P&H contributions for 8 hours",
+      "days": "6th or 7th day not worked on distant location"
+     },
+     "citation": "Driver Art. 14(d)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Production Zone: The production zone will be the area within a thirtyfive",
+      "clause_hash": "sha256:aa320387ff8da068e19804edf8973970c9c789d7d5824f6b4f7b07ba8516cdf4",
+      "last_checked": "2026-12-14"
+     },
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "agreement_id": "GA_DOL_MINORS_ENTERTAINMENT",
+   "name": "Georgia Department of Labor Rule 300-7-1, Minors in Entertainment, with the Schedule of Hours of Performance",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "GA"
+   },
+   "source": {
+    "file": "mie-rule-300-7-1-with-toc.pdf",
+    "local_path": "Prodcution Standard Workspace/Georgia Minors/",
+    "url": "https://dol.georgia.gov/document/child-labor/child-labor-regulations-300-7-1-minors-entertainment/download",
+    "pages": 13,
+    "sha256": "3ee99661ed40f453b5babf2d848435cdc0dedf2c6e7d606cb1030f88ad98caa6",
+    "pdf_dated": "2020-01-22",
+    "also": [
+     {
+      "file": "mie-schedule-hours-of-performance.pdf",
+      "url": "https://dol.georgia.gov/document/child-labor/schedule-hours-performance/download",
+      "pages": 2,
+      "sha256": "ce5f1382d073fc0eff6079bec5a9ab124167a591f3f8b5c1679dd3e4666c5fb1",
+      "pdf_dated": "2020-01-30"
+     }
+    ],
+    "authority": "O.C.G.A. 39-2-18, 39-2-19"
+   },
+   "terms": [
+    {
+     "term_id": "GA_DOL_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "teacher_trigger": "minor guaranteed or working more than one school day in a school week: Studio Teacher from day 1 on days regular school is in session",
+      "instruction": "at least 3 hrs per school day; teaching 07:00-18:00 only; blocks >= 20 min",
+      "banking": "ages 4-9 1 hr/school day (5/wk); 9-18 2 hrs/day (10/wk); max 10 banked; not on school nights or non-school days; valid only on the production where earned",
+      "teacher_ratio": "1 per 10 minors",
+      "child_labor_coordinator": "required; 1 per 10 minors; 21+; present whenever minors are on location; Studio Teacher may double when only 1 minor",
+      "representative": "custodial parent or court guardian present at all times on location",
+      "travel_counting": "first 45 min of travel from lodging excluded from Location Time; remainder counts",
+      "hours": [
+       {
+        "age": "birth-15 days",
+        "location": "not allowed",
+        "work": "not allowed"
+       },
+       {
+        "age": "15 days-6 months",
+        "location": "one 2-hr window (9:30-11:30, 14:30-16:30 or 18:00-20:00)",
+        "work_minutes": 20
+       },
+       {
+        "age": "6 months-2",
+        "location_hours": 4,
+        "work_hours": 2,
+        "latest": "22:00"
+       },
+       {
+        "age": "2-6",
+        "location_hours": 6,
+        "work_hours": 3,
+        "latest": "22:00"
+       },
+       {
+        "age": "6-9",
+        "location_hours": 8,
+        "work_hours": 4,
+        "latest": "22:00",
+        "extra_work_if_no_tutoring": 2
+       },
+       {
+        "age": "9-16",
+        "location_hours": 10,
+        "work_hours": 5,
+        "latest_school_night": "22:00",
+        "latest_non_school_night": "00:00",
+        "extra_work_if_no_tutoring": 2
+       },
+       {
+        "age": "16-18",
+        "location_hours": 12,
+        "work_hours": 8,
+        "latest_school_night": "00:00",
+        "latest_non_school_night": "02:00",
+        "extra_work_if_no_tutoring": 2
+       }
+      ],
+      "earliest_start": "05:00",
+      "max_consecutive_days": 6,
+      "turnaround": "12 hrs between dismissal and next call on school days, ages 4-18",
+      "past_21_00": "secure rest place for minor and representative",
+      "exposure": "no atmospheric smoke 15 days-2 yrs; light <=100 fc for >30 s up to 6 months",
+      "permit": "GDOL certificate of consent before any minor works (O.C.G.A. 39-2-18); employing unit registers",
+      "pay_note": "caps limit hours/overtime only; pay never below contract guarantee"
+     },
+     "citation": "Ga. Comp. R. & Regs. 300-7-1-.03, .04, .07, .09; Schedule of Hours of Performance (b)-(i)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "When a Minor works more than one (1) school day in a school week",
+      "clause_hash": "sha256:7af8a921f78a47f6f88550c7527ae7f4d8a0b8c9502f76a49f006979541f9402",
+      "last_checked": "2026-12-14",
+      "also": [
+       {
+        "file": "mie-schedule-hours-of-performance.pdf",
+        "anchor": "May be at the Location up to 10 hours per day and no later than 10:00 p.m.",
+        "clause_hash": "sha256:62f43013273425408352d6161fb9139c05fe288c0b191c6973859c109f1992b2"
+       }
+      ]
+     },
+     "notes": "Figures checked against the PDF text 12/14 (hours by age, curfews, teacher trigger)."
+    }
+   ]
   }
  ],
  "hash_method": "sha256 of UTF-8 text: poppler pdftotext -layout output, all whitespace runs collapsed to one space, starting at the first occurrence of the anchor (matched after the same collapse), 800 characters",
@@ -26286,5 +27412,14 @@
  "schema_notes": {
   "inherits": "An agreement may list `inherits: [agreement_id]` and `wcsl_local_key`. resolveTerms returns the agreement's own rows plus the inherited agreement's rows whose applies.locals includes wcsl_local_key (or has no locals key) and whose applies.locals_excluded does not. Own rows beat inherited rows of the same topic and day_class.",
   "footprint": "states    {USPS: coverage}. coverage: \"full\" (whole state), \"partial\" (part of the state,\n            named in `areas`; price the agreement and say where it stops), \"named_area\" (only a\n            small named area of the state; treat a base there as outside unless the location is\n            in the area).\n  areas     plain-language areas, verbatim from the clause.\n  except    carve-outs.\n  outside   what the agreement says happens outside the footprint:\n            kind \"agreement_applies\" | \"negotiated\" | \"pension_health_only\" | \"other_agreement\".\n  sub       footprints for named classifications that differ from the agreement's own.\n  rate_bands  sub-areas that pick a different wage table inside the footprint.\n  watch     anchor + clause_hash (hash_method of the file) for TermsWatch."
- }
+ },
+ "change_log": [
+  {
+   "date": "2026-12-14",
+   "approved_by": "Brian (Rule 15, 'approve all', 10:39 AM ET)",
+   "added_terms": 16,
+   "review_sheet": "claude/canon-review-sheet-2026-12-14.md",
+   "branch": "canon-review-2026-12-14"
+  }
+ ]
 }
