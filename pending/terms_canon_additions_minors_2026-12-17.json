@@ -19,7 +19,11 @@
    },
    "geography": {
     "kind": "state",
-    "state": "NJ"
+    "state": "NJ",
+    "follows_minor": {
+     "rule": "none found: NJ law applies to work in NJ",
+     "citation": "N.J.S.A. 34:2-21.57 et seq. (no extraterritorial clause read)"
+    }
    },
    "source": {
     "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
@@ -135,7 +139,13 @@
    "geography": {
     "kind": "state",
     "state": "CA",
-    "also": "applies to CA resident minors taken out of state under contracts made in CA (11756)"
+    "also": "applies to CA resident minors taken out of state under contracts made in CA (11756)",
+    "follows_minor": {
+     "rule": "CA child labor law and these regulations apply to a California resident minor taken to work on location in another state, when employed by a California entertainment employer under contractual arrangements made in California; includes the studio teacher requirement",
+     "citation": "8 CCR 11756",
+     "pricing": "apply CA and the work state's law (and SAG Sec. 50) together; per age band use the most protective figure",
+     "brian_note": "Brian 12/17 9:00 AM: CA is the only state whose law follows the minor wherever they are taken (other states not yet checked against this)"
+    }
    },
    "source": {
     "url": "https://www.dir.ca.gov/t8/11750.html",
