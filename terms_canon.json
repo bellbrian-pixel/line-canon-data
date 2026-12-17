@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -2458,6 +2458,96 @@
       "page": 48
      },
      "notes": "Distant Hires = required to remain away from home overnight. Meals provided may be deducted at these rates (Sec. 6(b)). The Buffalo zone table (Sec. 5(b)(3)(ii)) carries the same figures."
+    },
+    {
+     "term_id": "LOCAL52_MAJORS_2024.geography.report_to_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "inside_rule": "report-to location, no travel payment; call time starts and ends at the studio or location"
+     },
+     "citation": "Part A Sec. 5(a)(1)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2024 Local 52 Majors Agreement.pdf",
+      "drive_id": "1_LmMkdwzGkAnymlJwY0MdC5buYLoJqhN",
+      "sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738"
+     },
+     "pdf_page": 45,
+     "watch": {
+      "anchor": "Any location within a radius of thirty (30) miles of Columbus Circle",
+      "clause_hash": "sha256:61e8faf20d99b880371bb4bab9f8b7c4cd965855f4cb41440544fa4bad3c501b",
+      "last_checked": "2026-12-17"
+     },
+     "notes": "NY 30-mile zone. Center coordinates are a geocode of the named intersection, not contract text. Confirm."
+    },
+    {
+     "term_id": "LOCAL52_MAJORS_2024.geography.nearby_location",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "applies_to": "outside the 30-mile report-to zone, not an overnight location",
+      "mileage_per_mile": 0.3,
+      "mileage_from": "perimeter of the area bounded by 125th Street and the Battery, to the location and return",
+      "work_time": "travel time from an agreed point in, or the perimeter of, 125th Street to the Battery is added to call and dismissal",
+      "travel_time_set_by": "Employer and Union representatives"
+     },
+     "citation": "Part A Sec. 5(a)(2)-(3)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2024 Local 52 Majors Agreement.pdf",
+      "drive_id": "1_LmMkdwzGkAnymlJwY0MdC5buYLoJqhN",
+      "sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738"
+     },
+     "pdf_page": 44,
+     "watch": {
+      "anchor": "Any employee who is required to report to a nearby location",
+      "clause_hash": "sha256:1fb0882c10b2b29209d60fe2550ea359fcae8ea92d070174150cf923ec18fb8b",
+      "last_checked": "2026-12-17"
+     },
+     "notes": "Distant (overnight) locations follow the agreement's out-of-town terms already in canon."
     }
    ]
   },
@@ -5473,6 +5563,98 @@
       "last_checked": "2026-12-11"
      },
      "notes": "Producer's sole discretion; designated in the employee's deal memorandum. Pictures, new mini-series and seasons of series commencing principal photography on or after 10/1/24. 110% of ACD (L829ACD). Rate materialized as L829KACD / L829KACDHR by RateCanon KeyAcd.gs. Provenance only: no termsPricing.js consumer for topic classification."
+    },
+    {
+     "term_id": "USA829_MPPA_2024.geography.report_to_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "jurisdiction": [
+       "five boroughs of the City of New York",
+       "Nassau County",
+       "the Meadowlands (NJ)"
+      ],
+      "outside_jurisdiction": "terms by mutual agreement of Producer and Union, but out-of-town terms in the agreement apply and work within 30 miles of Columbus Circle is a report-to location"
+     },
+     "citation": "Art. 1.B",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2024 Local USA 829 Majors Agreement.pdf",
+      "drive_id": "1Uc63M1TZnhdU7sur92pymYTVxQcyuZ4N",
+      "sha256": "259fa32d0680db4dfa51a528a0b04b7e102a135a2dbfa6094dc8882f10afc188"
+     },
+     "pdf_page": 6,
+     "watch": {
+      "anchor": "The Producer has the option of engaging an employee or employees to work outside the geographic jurisdiction",
+      "clause_hash": "sha256:60d3e63d83dec90e11292110cdfde046a21c95df930d20fe8abeab6df04c71a8",
+      "last_checked": "2026-12-17"
+     },
+     "notes": "NY 30-mile zone. Center coordinates are a geocode of the named intersection, not contract text. Confirm."
+    },
+    {
+     "term_id": "USA829_MPPA_2024.geography.locations_in_town",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "applies_to": "locations inside the 829 jurisdiction",
+      "inside_rule": "report-to; work time from call to dismissal at the location, not including meals; no mileage"
+     },
+     "citation": "Art. 10.A",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2024 Local USA 829 Majors Agreement.pdf",
+      "drive_id": "1Uc63M1TZnhdU7sur92pymYTVxQcyuZ4N",
+      "sha256": "259fa32d0680db4dfa51a528a0b04b7e102a135a2dbfa6094dc8882f10afc188"
+     },
+     "pdf_page": 33,
+     "watch": {
+      "anchor": "All locations within the defined geographical jurisdiction of Local USA 829",
+      "clause_hash": "sha256:692ee648df7d37b14a6ef89836c7259172d1e8ee716209155a364c1288cd9803",
+      "last_checked": "2026-12-17"
+     },
+     "notes": ""
     }
    ]
   },
@@ -11907,6 +12089,115 @@
       "page": 154
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Payroll Company provisions (Art. on Payroll Companies, para E)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
+    },
+    {
+     "term_id": "IATSE_WCSL_2024.geography.studio_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Beverly Blvd. and La Cienega Blvd., Los Angeles, CA",
+      "center_latlon": [
+       34.0763,
+       -118.3765
+      ],
+      "radius_miles": 30,
+      "included_areas": [
+       "Agua Dulce",
+       "Castaic (including Lake Castaic)",
+       "Leo Carillo State Beach",
+       "Ontario International Airport",
+       "Piru",
+       "Pomona (including the Los Angeles County Fair Grounds)",
+       "MGM Conejo Ranch property"
+      ],
+      "inside_rule": "studio rates and working conditions; work time begins and ends at the zone location for newly called employees and those notified the previous day, otherwise at the studio including travel both ways"
+     },
+     "citation": "2024 IATSE Basic Agreement Art. XXIX(a); Exhibit Z",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2024 IATSE Basic Agreement.pdf",
+      "drive_id": "1a9MBX26K90mvfbCoBP99IXMqGz0WU6V0",
+      "sha256": "d5627c55901533f9cb7738d2c8abe57227c5b2ad79bddfe9831ca13983ce57f1"
+     },
+     "pdf_page": 103,
+     "watch": {
+      "anchor": "The studio zone shall be the area within a circle thirty (30) miles in radius",
+      "clause_hash": "sha256:ca55fc52a623cfeb4d5de68ae5c2c85a47a7f36570c70fe7b75096b69cb2c811",
+      "last_checked": "2026-12-17"
+     },
+     "notes": "LA studio zone for the WCSL locals. Center coordinates are a geocode of the named intersection, not contract text. Confirm."
+    },
+    {
+     "term_id": "IATSE_WCSL_2024.geography.secondary_studio_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "from": "perimeter of the studio zone",
+      "band_miles": 10,
+      "outer_radius_miles": 40,
+      "included_areas": [
+       "John Wayne Airport",
+       "City of Huntington Beach (entire)"
+      ],
+      "rules": {
+       "notice": "24 hours advance notice, not a work call",
+       "mileage": "from the studio or production office to and from the location",
+       "daily_allowance": 4.5,
+       "over_12_hours": "courtesy housing or round trip transportation at Producer's election (on or after 2024-08-04)",
+       "rest_period": "calculated from the perimeter of the 30-mile studio zone",
+       "otherwise": "studio zone provisions apply",
+       "courtesy_housing_not_distant": true
+      },
+      "waivers": "IATSE grants waivers as in the past for locations outside both zones (e.g. Lake Hughes, Elizabeth Lake, Nikken Building in Irvine)"
+     },
+     "citation": "2024 IATSE Basic Agreement Art. XXIX(b)(1)-(2), (c); Exhibit Z",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2024 IATSE Basic Agreement.pdf",
+      "drive_id": "1a9MBX26K90mvfbCoBP99IXMqGz0WU6V0",
+      "sha256": "d5627c55901533f9cb7738d2c8abe57227c5b2ad79bddfe9831ca13983ce57f1"
+     },
+     "pdf_page": 106,
+     "watch": {
+      "anchor": "The secondary studio zone shall be the area extending ten (10) miles",
+      "clause_hash": "sha256:c6fec1105f096b00490cdd690105713805aac466711b8bfb62038de09ce658e6",
+      "last_checked": "2026-12-17"
+     },
+     "notes": "Outside 40 miles of Beverly and La Cienega (and outside the named areas) is a location beyond both zones: nearby or distant per each local's terms. outer_radius_miles is derived (30 + 10)."
     }
    ]
   },
@@ -27472,6 +27763,20 @@
     "SAG_CBA_2014.dancers.rehearsal"
    ],
    "branch": "canon-dancer-rehearsal-2026-12-14"
+  },
+  {
+   "date": "2026-12-17",
+   "approved_by": "Brian (Rule 15, 12/17 6:34 AM ET: 'Not sure what you're waiting on from me if you have the contract language')",
+   "added_terms": 6,
+   "term_ids": [
+    "IATSE_WCSL_2024.geography.studio_zone",
+    "IATSE_WCSL_2024.geography.secondary_studio_zone",
+    "LOCAL52_MAJORS_2024.geography.report_to_zone",
+    "LOCAL52_MAJORS_2024.geography.nearby_location",
+    "USA829_MPPA_2024.geography.report_to_zone",
+    "USA829_MPPA_2024.geography.locations_in_town"
+   ],
+   "branch": "canon-review-2026-12-17"
   }
  ]
 }

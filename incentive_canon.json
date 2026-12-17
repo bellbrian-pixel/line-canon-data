@@ -70,8 +70,78 @@
       "min_spend": "$1M",
       "annual_cap": "$750M",
       "project_cap": "$54M",
-      "verified_on": "2026-08-19",
-      "notes": "Program 4.0; 75% in-state spend. SB122 caps credit usage at $5M/yr from 2027."
+      "verified_on": "2026-12-17",
+      "notes": "Program 4.0; 75% in-state spend. SB122 caps credit usage at $5M/yr from 2027.",
+      "programs": [
+        {
+          "id": "ca_non_indie_feature",
+          "name": "Program 4.0 feature film (non-independent)",
+          "eligibility": {
+            "setup": "studio"
+          },
+          "base_pct": 35,
+          "credit_type": "refundable, non-transferable",
+          "spend_cap": "first $120M qualified expenditures, plus uplifts",
+          "uplifts": [
+            {
+              "key": "out_of_zone",
+              "pct": 5,
+              "label": "Original photography outside the LA 30-mile zone"
+            },
+            {
+              "key": "vfx",
+              "pct": 5,
+              "label": "VFX: 75% of worldwide VFX or $10M in CA"
+            },
+            {
+              "key": "local_hire",
+              "pct": 10,
+              "label": "Wages to CA residents outside the LA Zone for work outside the Zone"
+            }
+          ],
+          "source": [
+            "https://film.ca.gov/tax-credit/the-basics-4-0/"
+          ],
+          "verified_on": "2026-12-17"
+        },
+        {
+          "id": "ca_independent",
+          "name": "Program 4.0 independent film",
+          "eligibility": {
+            "setup": "independent"
+          },
+          "base_pct": 35,
+          "credit_type": "refundable or transferable",
+          "spend_cap": "first $20M qualified expenditures",
+          "min_budget": "$1M",
+          "uplifts": [
+            {
+              "key": "local_hire",
+              "pct": null,
+              "label": "Local hire labor: the CFC page prints both 10% and 5% for independents [UNRESOLVED]"
+            }
+          ],
+          "source": [
+            "https://film.ca.gov/tax-credit/the-basics-4-0/"
+          ],
+          "verified_on": "2026-12-17"
+        },
+        {
+          "id": "ca_relocating_tv",
+          "name": "Program 4.0 relocating TV",
+          "eligibility": {
+            "setup": "any",
+            "production_type": "tv"
+          },
+          "base_pct": 40,
+          "note": "35% after the first California season; local hire +5%",
+          "source": [
+            "https://film.ca.gov/tax-credit/the-basics-4-0/"
+          ],
+          "verified_on": "2026-12-17"
+        }
+      ],
+      "programs_note": "CA distinguishes independent from non-independent: indies get transferability and a $20M qualified spend cap; non-indies get out-of-zone and VFX uplifts and a $120M cap."
     },
     {
       "code": "CO",
@@ -504,7 +574,7 @@
       "min_spend": "$1M or 60% budget",
       "annual_cap": "$100M",
       "project_cap": null,
-      "verified_on": "2026-08-19",
+      "verified_on": "2026-12-17",
       "notes": "Three pools: $100M general, $150M Studio Partner, $150M Film-lease. 30% within 30 mi of Columbus Circle. Buyback at 95%, capped annually. To 2049.",
       "programs": [
         {
@@ -525,7 +595,8 @@
             {
               "key": "promote_nj",
               "label": "Promote NJ plan",
-              "pct": 4
+              "pct": 4,
+              "note": "Promote NJ is limited by 1.6(o)4 to studio partners and film-lease production companies"
             }
           ],
           "uplift_cap_pct": 5,
@@ -538,7 +609,7 @@
             "https://www.njeda.gov/film/",
             "https://www.wrapbook.com/blog/new-jersey-partner-programs"
           ],
-          "verified_on": "2026-09-20"
+          "verified_on": "2026-12-17"
         },
         {
           "id": "nj_studio_partner",
@@ -549,21 +620,26 @@
             "partners": [
               "Lionsgate",
               "Netflix",
-              "Paramount"
+              "Paramount (Paramount Skydance)"
             ],
-            "note": "Designated partner has site control of a >=250,000 sq ft NJ facility for >=10 years; max 3 designations, all three awarded as of Oct 2025."
+            "note": "Designated partner has site control of a >=250,000 sq ft NJ facility for >=10 years; max 3 designations, all three awarded as of Oct 2025.",
+            "designation_rule": "Production company with site control of a production facility of at least 250,000 sq ft for at least 10 years; max 3 designations (NJEDA film page)."
           },
           "base_pct": 40,
           "uplifts": [
             {
               "key": "hiring_plan",
-              "label": "Approved hiring plan (25% from distressed areas)",
-              "pct": 4
+              "label": "Approved hiring plan (at least 25% of employees from economically disadvantaged areas, distressed municipalities or certain federal land)",
+              "pct": 4,
+              "open_to": "any approved applicant",
+              "rule": "N.J.A.C. 19:31T-1.6(o)3"
             },
             {
               "key": "promote_nj",
-              "label": "Promote NJ plan",
-              "pct": 4
+              "label": "Promote NJ plan (at least 4 of 7 criteria)",
+              "pct": 4,
+              "open_to": "studio partner or film-lease production company",
+              "rule": "N.J.A.C. 19:31T-1.6(o)4"
             }
           ],
           "uplift_cap_pct": 5,
@@ -572,11 +648,15 @@
           "atl_aggregate_cap": [
             {
               "when": "qualified_spend < $25M",
-              "cap": "$18M per project"
+              "cap": "$18M additional ATL counted per project"
             },
             {
               "when": "qualified_spend >= $25M",
-              "cap": "$72M per project"
+              "cap": "$72M additional ATL counted per project"
+            },
+            {
+              "when": "feature film, qualified_spend >= $125M",
+              "cap": "$72M additional ATL plus script costs and deferred compensation"
             }
           ],
           "annual_pool": "$150M per fiscal year (own queue; NJEDA text may mean shared with film-lease)",
@@ -584,9 +664,49 @@
           "source": [
             "https://www.njeda.gov/film/",
             "https://www.wrapbook.com/production-incentives/us/studio-partners-nj",
-            "https://mblawfirm.com/insights/new-jersey-film-media-tax-credit-2025/"
+            "https://mblawfirm.com/insights/new-jersey-film-media-tax-credit-2025/",
+            "https://www.njeda.gov/wp-content/uploads/2026/01/Film-Rules-Special-Adopted_Concurrent-Proposal-11.18.2025.pdf",
+            "https://pub.njleg.gov/Bills/2024/AL25/81_.HTM"
           ],
-          "verified_on": "2026-09-20"
+          "verified_on": "2026-12-17",
+          "base_pct_within_30mi_columbus_circle": 40,
+          "uplift_cap_rule": "N.J.A.C. 19:31T-1.6(o)5i: bonuses capped at 5% combined; 1.6(o)5ii: total capped at 45%",
+          "default_uplifts": {
+            "keys": [
+              "promote_nj"
+            ],
+            "pct": 44,
+            "source": "Brian Bell ruling 2026-12-17: a studio partner show (e.g. The Season, Netflix) budgets 44%. Rule text still requires a Promote NJ plan meeting 4 of 7 criteria."
+          },
+          "atl_rule": {
+            "highly_compensated_threshold": 750000,
+            "text": "Pay above $750,000 a person to writers, directors, music directors, producers and performers is excluded; a studio partner may count an additional amount of that excluded pay.",
+            "additional_allowance": [
+              {
+                "when": "qualified_spend < 25000000",
+                "amount": 18000000
+              },
+              {
+                "when": "qualified_spend >= 25000000",
+                "amount": 72000000
+              },
+              {
+                "when": "feature film, qualified_spend >= 125000000, application after 2025-06-30",
+                "amount": 72000000,
+                "also_counts": [
+                  "script costs",
+                  "deferred compensation, including advances"
+                ]
+              }
+            ],
+            "rule": "N.J.A.C. 19:31T-1.2, highly compensated individual; qualified film production expenses (g)1i-iii (specially adopted 2025-11-18, R.2026 d.001)"
+          },
+          "other_caps": [
+            {
+              "text": "Production insurance premiums, producer fees and rights fees may not exceed 7.5%",
+              "source": "P.L. 2025, c. 81"
+            }
+          ]
         },
         {
           "id": "nj_film_lease",
@@ -597,7 +717,7 @@
             "facilities": [
               "1888 Studios (Bayonne)"
             ],
-            "note": ">=50% of principal photography days at the facility, or facility-related qualified expenses >=33% of total; facility designation applications currently paused at NJEDA."
+            "note": ">=50% of principal photography days in NJ and lease at a film-lease facility; plus 50% of shoot days at the facility or facility expenses >=33% of qualified expenses. Credit 35-40%. Facility designation applications paused (NJEDA film page)."
           },
           "base_pct": 40,
           "base_pct_within_30mi_columbus_circle": 35,
@@ -630,7 +750,7 @@
             "https://www.njeda.gov/film/",
             "https://www.wrapbook.com/blog/new-jersey-partner-programs"
           ],
-          "verified_on": "2026-09-20"
+          "verified_on": "2026-12-17"
         }
       ],
       "programs_note": "Program tiers added 2026-09-20 from NJEDA (primary) and Wrapbook. App: findIncentive(region, setup, answers) picks the first program whose eligibility matches, else the flat row. prefill = base_pct + min(sum of chosen uplifts, uplift_cap_pct). The user chooses uplifts and the ATL spend tier; the app never assumes them.",
@@ -676,8 +796,76 @@
         "source": "N.Y. Tax Law Sec. 24(b)(1), Empire State Film Production Credit, definition of qualified production costs: https://www.nysenate.gov/legislation/laws/TAX/24",
         "verified_on": "2026-10-02"
       },
-      "verified_on": "2026-08-19",
-      "notes": "Separate $100M independent film pool. ATL per-person caps removed in the FY26 budget."
+      "verified_on": "2026-12-17",
+      "notes": "Separate $100M independent film pool. ATL per-person $500K cap removed in the FY26 budget (signed 5/9/2025); 40% of other qualified costs aggregate cap remains. The 4/18/2025 ESD guidelines still print the $500K cap: superseded.",
+      "programs": [
+        {
+          "id": "ny_production",
+          "name": "Empire State Film Production Credit",
+          "eligibility": {
+            "setup": "any"
+          },
+          "base_pct": 30,
+          "uplifts": [
+            {
+              "key": "upstate_labor",
+              "label": "Upstate counties: +10% on qualified labor (budget $500K+); all qualified costs there if >50% of PP days there",
+              "pct": 10
+            },
+            {
+              "key": "production_plus",
+              "label": "Production Plus: company (and affiliates) with 2+ applications totalling $100M+ qualified NY costs: +10% on all subsequent films",
+              "pct": 10
+            }
+          ],
+          "levels": [
+            {
+              "level": 2,
+              "who": "company majority owned by a publicly traded entity and/or budget over $15M (guidelines: more than 5% public ownership)",
+              "qpf_rule": "at least 10% of principal photography days at a qualified production facility; Level 2 QPF in NYC"
+            },
+            {
+              "level": 1,
+              "who": "not majority owned by a publicly traded company and budget $15M or less",
+              "qpf_rule": "at least one day of principal photography at a QPF"
+            }
+          ],
+          "atl_rule": "ATL qualified salaries cannot exceed 40% of all other qualified costs; per-person cap removed FY26",
+          "annual_pool": "$700M a year through 2036",
+          "source": [
+            "https://www.esd.ny.gov/new-york-state-film-tax-credit-program-production"
+          ],
+          "verified_on": "2026-12-17",
+          "discrepancy": "ESD page says Level 2 = majority owned by a publicly traded entity; 4/18/2025 guidelines appendix say more than 5%. Pending Brian."
+        },
+        {
+          "id": "ny_independent",
+          "name": "Empire State Independent Film Production Credit",
+          "eligibility": {
+            "setup": "independent",
+            "note": "qualified independent film production company; $15M budget cap removed FY26"
+          },
+          "base_pct": 30,
+          "uplifts": [
+            {
+              "key": "production_plus_indie",
+              "label": "Production Plus: 2+ applications totalling $20M+: +5% on subsequent films; at $100M: +10%",
+              "pct": 5
+            },
+            {
+              "key": "upstate_labor",
+              "label": "Upstate counties: +10% on qualified labor",
+              "pct": 10
+            }
+          ],
+          "annual_pool": "$100M per calendar year",
+          "source": [
+            "https://www.esd.ny.gov/new-york-state-independent-film-production-tax-credit-program"
+          ],
+          "verified_on": "2026-12-17"
+        }
+      ],
+      "programs_note": "Studios are not named in NY. Preference comes through Production Plus (repeat $100M+ volume, +10%); studios (Level 2) carry the stricter 10% QPF stage rule."
     },
     {
       "code": "NC",
