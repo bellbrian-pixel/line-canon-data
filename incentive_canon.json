@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-18",
   "_meta": {
     "canon": "US State Film Production Incentives",
     "verified_on": "2026-08-19",
@@ -70,7 +70,7 @@
       "min_spend": "$1M",
       "annual_cap": "$750M",
       "project_cap": "$54M",
-      "verified_on": "2026-12-17",
+      "verified_on": "2026-12-18",
       "notes": "Program 4.0; 75% in-state spend. SB122 caps credit usage at $5M/yr from 2027.",
       "programs": [
         {
@@ -117,14 +117,17 @@
           "uplifts": [
             {
               "key": "local_hire",
-              "pct": null,
-              "label": "Local hire labor: the CFC page prints both 10% and 5% for independents [UNRESOLVED]"
+              "pct": 10,
+              "label": "Wages to CA residents outside the LA Zone for work outside the Zone (OZ Labor)"
             }
           ],
           "source": [
-            "https://film.ca.gov/tax-credit/the-basics-4-0/"
+            "https://film.ca.gov/tax-credit/the-basics-4-0/",
+            "https://test.film.ca.gov/wp-content/uploads/2025/10/Program4.0QEC.pdf",
+            "https://www.malibucity.org/DocumentCenter/View/37404/CA-Film-Commission-Tax-Credit-Info-Sheet-2026"
           ],
-          "verified_on": "2026-12-17"
+          "verified_on": "2026-12-18",
+          "ruling": "Brian 2026-12-18 4:16 AM ET: 10%. The Basics 4.0 page still carries an older block saying 5% for independents; its current block, the January 2026 Qualified Expenditure Chart (OZ Labor Uplift 10% for all projects except Relocating TV) and the CFC 2026 info sheet say 10%."
         },
         {
           "id": "ca_relocating_tv",
