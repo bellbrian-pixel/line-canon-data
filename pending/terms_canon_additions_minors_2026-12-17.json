@@ -815,6 +815,160 @@
      "notes": "Read 2026-12-18 from ilga.gov section pages. Live theater is 206/45 (until 11 PM on performance nights per 30(b)), not read. Open: IDOL rules under 50(a); trust account rule for performers not read. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "MA_AGO_MINORS_ENTERTAINMENT",
+   "name": "Massachusetts child performers (M.G.L. c.149 s.60, s.104; Attorney General entertainment industry waiver)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MA",
+    "follows_minor": {
+     "rule": "none found: applies to work in Massachusetts",
+     "citation": "M.G.L. c.149 s.60, s.104; no extraterritorial clause read"
+    }
+   },
+   "sources": [
+    {
+     "file": "permitted-times-and-requirements-with-an-approved-entertainment-industry-waiver.pdf",
+     "url": "https://www.mass.gov/doc/permitted-times-and-requirements-with-an-approved-entertainment-industry-waiver/download",
+     "pages": 1,
+     "bytes": 49065,
+     "sha256": "af96573a6deea7bebf62e6796ded2bedc3fa9477e997b51b710905039cc654b8",
+     "last_modified": "Thu, 14 Nov 2024 12:49:51 GMT",
+     "pdf_dated": "Updated 11/2024",
+     "read_on": "2026-12-18",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; file not yet saved to Prodcution Standard Workspace/Massachusetts Minors/",
+     "issuer": "Office of the Attorney General, Fair Labor Division"
+    },
+    {
+     "file": "c.149 s.60",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section60",
+     "bytes": 76003,
+     "sha256": null,
+     "note": "page carries a date and weather banner; byte sha changes on every fetch (7cc4974b then 23178de6 on 12/18). Use clause hashes only.",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved"
+    },
+    {
+     "file": "c.149 s.104",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section104",
+     "sha256": null,
+     "note": "same banner; clause hashes only",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved"
+    },
+    {
+     "file": "apply-for-an-entertainment-industry-waiver",
+     "url": "https://www.mass.gov/how-to/apply-for-an-entertainment-industry-waiver",
+     "sha256": null,
+     "note": "agency how-to page; clause hash only",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "MA_AGO_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "statute_baseline": "under 15: no employment in any public exhibition as actor or other entertainment capacity except stage plays with AG written permission (s.104). Under 16: no work during school hours, before 6:30 AM or after 6 PM (s.60). Film work under 16 requires an AG waiver.",
+      "waiver_required": "under 16 for any film work outside the s.60 limits; application received at least 1 week before work, $100 fee (AGO how-to)",
+      "earliest_start": "06:00 with waiver (15 days-6 months: only 9:30-11:30 AM or 2:30-4:30 PM)",
+      "latest_before_school_day": "22:00 with waiver (6 months-15)",
+      "latest_before_non_school_day": "6 months-5: 22:00; 6-15: 00:30, with waiver",
+      "turnaround": "none read",
+      "hours": [
+       {
+        "age": "0-15 days",
+        "note": "not permitted to work"
+       },
+       {
+        "age": "15 days-6 months",
+        "location_hours": 2,
+        "work_minutes": 20,
+        "note": "one period of 2 consecutive hours, 9:30-11:30 AM or 2:30-4:30 PM; nurse per 3 or fewer babies"
+       },
+       {
+        "age": "6 months-2",
+        "work_hours": 2,
+        "shift_hours": 4.5,
+        "max_days_week": 6
+       },
+       {
+        "age": "2-5",
+        "work_hours": 3,
+        "shift_hours": 6.5,
+        "max_days_week": 6
+       },
+       {
+        "age": "6-8",
+        "work_hours": 5,
+        "shift_hours": 8.5,
+        "max_days_week": 6
+       },
+       {
+        "age": "9-15",
+        "work_hours": 7,
+        "shift_hours": 9,
+        "max_days_week": 6
+       },
+       {
+        "age": "16-17",
+        "work_hours": 9,
+        "week_hours": 48,
+        "max_days_week": 6,
+        "note": "no waivers issued; AGO will not enforce time of day between 6 AM and 12:30 AM with parent written consent that the schedule is reasonable"
+       }
+      ],
+      "shift_definition": "full shift includes studio to location travel and meal and rest breaks",
+      "infant_ratio": "1 nurse per 3 or fewer babies 15 days-6 months",
+      "teacher_ratio": "none read",
+      "permits": "youth employment work permit for all minors 14-17 (c.149 ss.86-89, cited by the AGO sheet; statute not yet read); AG waiver for under 16",
+      "penalty": "s.104: fine up to $200 or up to 6 months"
+     },
+     "citation": "M.G.L. c.149 s.60, s.104; AGO Permitted Times and Requirements with an Approved Entertainment Industry Waiver (11/2024)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "6 years to 8 years",
+      "clause_hash": "sha256:c99c9b68c39e9401057489940cf98a5bc4cc5cae96addf8a32929cf96445a731",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-18",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "AGO waiver: 15 days-6 months (pdfjs_text)": "sha256:933d5b41eb8f8dd4616bb452f3a0bbc1944f75eb92e9840db43ece7d8bb8f44f",
+      "AGO waiver: 6-8 and 9-15 (pdfjs_text)": "sha256:c99c9b68c39e9401057489940cf98a5bc4cc5cae96addf8a32929cf96445a731",
+      "AGO: 16-17 (pdfjs_text)": "sha256:f3c559c52d72a5c54b04755660abff313df2444bff72770bac6b383d5585c71e",
+      "c.149 s.60 hours (html_text)": "sha256:00782448a643f5dfab30cd3dcafecc16541c139e81411a2610c0de4ef5f4c09e",
+      "c.149 s.60 stage (html_text)": "sha256:216a9b31f3961dddca636154895fc153c2079122e27820196437e8109b392278",
+      "c.149 s.104 (html_text)": "sha256:1fdbb5f6467d0597bd2b39db1d0279b81b5bd2f5e55c062e8e23be150859cdff",
+      "AGO how-to: 1 week (html_text)": "sha256:1e2eaba5e70665f919d404e8e28cf127d6ca893de78f35d2fc7fa4d2f18860b9"
+     },
+     "notes": "Read 2026-12-18. Waiver limits are AGO policy under s.60 and s.104, not statute text; Brian to confirm treating the AGO sheet as the governing source. 16-17 time of day is AGO non-enforcement, not a waiver. Open: c.149 ss.86-89 work permit text; c.149 s.65-66 (16-17 hours) not read. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
