@@ -1,0 +1,58 @@
+{
+ "schema": "studio_conventions/1",
+ "generated": "2026-12-18",
+ "rule": "How each studio wants its budget template handled. Read on studio budget import and on every export back to the studio. Conventions are the studio's instructions, not contract law: they never change a union or state minimum.",
+ "studios": {
+  "Artists Equity": {
+   "aliases": [
+    "AE",
+    "Artists Equity"
+   ],
+   "conventions": [
+    {
+     "id": "AE_GLOBAL_PROTECTED",
+     "text": "Any line whose amount uses an \"AE global\" is never cut or reduced.",
+     "applies": "import, review, export",
+     "check": "flag any proposed change that lowers a line carrying an AE global",
+     "source": "Sasha Veneziano (SVP Physical Production, AE) email to Brian Bell, 2026-12-18 11:58 AM ET, \"The Season - Preliminary Budgets\"; restated by Brian Bell 2026-12-18 4:46 PM ET"
+    },
+    {
+     "id": "AE_NO_ROLLOVER",
+     "text": "Never roll over totals when sending a budget back.",
+     "applies": "export",
+     "check": "export back to AE keeps AE's totals as sent; changes show as variance, not as a rolled-over new original",
+     "source": "same email; Brian Bell 2026-12-18 4:46 PM ET"
+    },
+    {
+     "id": "AE_TEMPLATE_RATES_CURRENT",
+     "text": "Fringes and NY/CA rates in AE's template are current.",
+     "applies": "import",
+     "check": "use the template's fringes and NY/CA rates (studio template supersedes, per the payroll precedence rule); still show any difference from canon as information, never as a change",
+     "source": "Brian Bell 2026-12-18 4:46 PM ET"
+    },
+    {
+     "id": "AE_GLOBALS_SET_EXCEPT_OVERSCALE",
+     "text": "Globals are set, except Overscale Rate, which is adjusted in Globals. For an overscale hourly, add the overage to the scale rate in the body of the budget.",
+     "applies": "import, export",
+     "check": "do not edit AE globals other than Overscale Rate; an overscale hourly is written as scale plus overage in the line's rate, not as a new global",
+     "source": "Brian Bell 2026-12-18 4:46 PM ET"
+    },
+    {
+     "id": "AE_FLIP_FORENSIC_PASS",
+     "text": "When a budget is flipped from one state to another, check for crew doubled or matched for the new state's locals, plus leftover artifacts from the old version. Do a forensic pass before trusting any line.",
+     "applies": "import",
+     "check": "on import of a flipped budget, list positions that appear twice across the old and new state's locals, and lines that still carry the old state's locals, fringes, locations or rates",
+     "source": "same email (NJ portion has crew doubled/matched per the NJ locals; many artifacts); Brian Bell 2026-12-18 4:46 PM ET"
+    }
+   ]
+  }
+ },
+ "standing_checks": [
+  {
+   "id": "STUDIO_BUDGET_VS_SCHEDULE",
+   "text": "Whenever a studio budget arrives, compare its shoot days, stage vs location split, unit moves, and prep and wrap against the producer's own schedule, and list every mismatch.",
+   "applies": "every studio budget import, every studio",
+   "source": "Brian Bell 2026-12-18 4:46 PM ET"
+  }
+ ]
+}
