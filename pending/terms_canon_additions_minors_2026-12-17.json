@@ -6,7 +6,9 @@
  "scope": "State minors law, all states (started with CA and NJ for The Season); plan in claude/handoff-minors-canon-all-states-2026-12-18.md",
  "hash_variant_added": {
   "html_text": "html_text: sha256 of UTF-8 visible page text (browser innerText), all whitespace runs collapsed to one space, starting at the first occurrence of the anchor, 800 characters",
-  "pdfjs_text": "pdfjs_text: sha256 of UTF-8 text extracted with pdf.js 4.0.379 in the browser (page items joined by single spaces, pages by newline, then all whitespace runs collapsed to one space), starting at the LAST occurrence of the anchor (skips the table of contents), 800 characters. Used where the source PDF cannot reach pdftotext."
+  "pdfjs_text": "pdfjs_text: sha256 of UTF-8 text extracted with pdf.js 4.0.379 in the browser (page items joined by single spaces, pages by newline, then all whitespace runs collapsed to one space), starting at the LAST occurrence of the anchor (skips the table of contents), 800 characters. Used where the source PDF cannot reach pdftotext.",
+  "docx_text": "docx_text: sha256 of UTF-8 text of word/document.xml read in the browser (w:t text concatenated within each w:p, paragraphs joined by newline, w:tab and other runs not emitted, then all whitespace runs collapsed to one space), starting at the LAST occurrence of the anchor (skips the table of contents), 800 characters. Used where the official source is a .docx.",
+  "html_page_text": "html_page_text: sha256 of UTF-8 visible page text (browser innerText) with all whitespace runs collapsed to one space, whole page. Recorded beside the raw byte sha for HTML statute pages."
  },
  "add_to_existing": {},
  "new_agreements": [
@@ -399,6 +401,123 @@
       "186-8.1": "sha256:47822780e0280562212524f5d1c7325b838f78926be1844cd7e01e3d3d09d9b2"
      },
      "notes": "Read 2026-12-18 from the Part 186 PDF (31 pages). Hours above are outside live theater; live theater rules in 186-6.2(b), (g). Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
+  },
+  {
+   "agreement_id": "LA_LWC_MINORS_ENTERTAINMENT",
+   "name": "Louisiana minors in theatrical performances, motion pictures, film, video and modeling (La. R.S. 23:251; LAC 40:VII.103, 203, 303)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "LA",
+    "follows_minor": {
+     "rule": "none found: rules govern employment in Louisiana",
+     "citation": "LAC 40:VII.103, 303; La. R.S. 23:251; no extraterritorial clause read"
+    }
+   },
+   "sources": [
+    {
+     "file": "40.docx",
+     "url": "https://www.doa.la.gov/media/tdfhsrwf/40.docx",
+     "title": "LAC Title 40, Labor and Employment (Office of the State Register)",
+     "bytes": 12477231,
+     "sha256": "9d6a8a9a517a67d7bc48e170fbf253e9b14a0b49dc1889ffec2fb04aca8e24d0",
+     "last_modified": "Fri, 25 Sep 2026 14:32:45 GMT",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser: fetch bytes, unzip word/document.xml with DecompressionStream, no outside script; file not yet saved to Prodcution Standard Workspace/Louisiana Minors/",
+     "note": "official LAC is published as .docx, not PDF; pdf.js not used"
+    },
+    {
+     "file": "LawPrint d=83850",
+     "url": "https://legis.la.gov/legis/LawPrint.aspx?d=83850",
+     "title": "La. R.S. 23:251",
+     "bytes": 8018,
+     "sha256": "558c8875088340861bd7cdbf350d41d80d9278a8f4d08bd8534d7e15f5908d10",
+     "page_text_sha256": "7e1410a15a89454d9741026d654765bcf37cb8565416c461658f9aac466a7ef5",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Louisiana Minors/",
+     "note": "R.S. 23:253 and 23:254 repealed. Build chat's 7e1410a1 is the page text sha, not the byte sha; both recorded."
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "LA_LWC_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": "under 16: 07:00 studio, 06:00 location",
+      "latest_before_school_day": "under 6: 19:00; 6-15: 20:00; 16: not 23:00-05:00 if not a high school graduate; 17: not 00:00-05:00 if not a graduate",
+      "latest_before_non_school_day": "under 6: 19:00; 6-15: 22:00; 16-17: no limit read",
+      "turnaround": "under 16: 12 hours at end of each work day; 16-17: 8 hours",
+      "hours": [
+       {
+        "age": "under 6",
+        "work_hours": 6,
+        "week_hours": 36,
+        "max_consecutive_days": 6
+       },
+       {
+        "age": "6-15",
+        "work_hours": 8,
+        "week_hours": 48,
+        "max_consecutive_days": 6
+       },
+       {
+        "age": "16-17",
+        "work_hours": null,
+        "note": "no daily or weekly hour limit (303.C)"
+       }
+      ],
+      "school_hours": "under 16 may not work during school hours as defined by the local superintendent (103.A.1.a)",
+      "permits": "under 16: duly authorized agent applies to the Assistant Secretary, Office of Regulatory Services, at least 5 days before the minor starts; permit issued if supervision is adequate (203.B)",
+      "prohibited": "under 16: acrobat, contortionist, stunt rider, wire walker, dangerous or injurious practice (R.S. 23:251.A); 16-17: hazardous occupations (303.B)",
+      "teacher_ratio": "none read",
+      "waiver": "under 16: written request to the Secretary listing dates and times, plus written acknowledgement of parent or tutor advance consent (103.A.1.d.v-vi)",
+      "penalty": "criminal: up to $1,000 and/or 2 years; civil up to $500 (R.S. 23:251.B-C)"
+     },
+     "citation": "La. R.S. 23:251; LAC 40:VII.103.A.1, 203.B, 303.C-D",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "d.when employed in commercial motion picture",
+      "clause_hash": "sha256:2632a2cdfb6d41e24de63d854b4d1b7ed7cb6e6254ed8f21fe7dad55fe720dc8",
+      "hash_variant": "docx_text",
+      "last_checked": "2026-12-18",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "40:VII.103.A.1 (docx_text)": "sha256:1e3e651b884987206d8f0151f60391de16f2b19757228233b497c51d9a71b882",
+      "40:VII.103.A.1.d (docx_text)": "sha256:2632a2cdfb6d41e24de63d854b4d1b7ed7cb6e6254ed8f21fe7dad55fe720dc8",
+      "40:VII.103.A.1.d.iv (docx_text)": "sha256:e39d295cbc533368aa7d1ed676c651ca9ad46f3e7c28dfb3086683dfacb4f7a3",
+      "40:VII.203.B (docx_text)": "sha256:f64a97b9b76f4d2dc012f8dfbd80e1bef92fc4936055e0c8b054fb8459ddd667",
+      "40:VII.303.C (docx_text)": "sha256:24f08a24b51b26290bc09a41b07cc3dd84244557fe996d995a8b4ce176aa0c36",
+      "40:VII.303.D (docx_text)": "sha256:a2a38aa5edf0114dc0401bbe3b67b9f391e3b4b73741aa18b18374b195ad8894",
+      "R.S. 23:251(A) (html_text)": "sha256:3ce27137b119c5cdc231d62603b272294a319c2ad780505ab76b01e03a32f942",
+      "R.S. 23:251(B) (html_text)": "sha256:9cc6b4f4308654e88b27bb32217fce1bbb501e03060c63465ad6118c034b4a54",
+      "R.S. 23:251(H) (html_text)": "sha256:fcaa445acf8e58ce7513371cb5a3f5653d42f6e13e1a66acd0df8dc8e3d588b3"
+     },
+     "notes": "Read 2026-12-18. Time and hour limits for under 16 are in 103.A.1.d (film, video, modeling); live theater limits differ (103.A.1.c: 6 h/day, 24 h/week, not 23:00-06:00). 16-17 rules are general employment, not entertainment-specific. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
   }
