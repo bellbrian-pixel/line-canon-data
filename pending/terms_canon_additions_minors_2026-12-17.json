@@ -652,6 +652,169 @@
      "notes": "Read 2026-12-18 from the 11.1.4 NMAC PDF (9 pages). Age bands as written: 15 days-6 months, 7 months-2 years, 3-5, 6-8, 9-15, 16-18. Open: NMSA 50-6-4 (film set hazard exception) and the performing-arts work permit exception are statute; read from nmonesource.com before review. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "IL_DOL_MINORS_ENTERTAINMENT",
+   "name": "Illinois Child Labor Law of 2024 (820 ILCS 206), minors in motion pictures, television and modeling",
+   "family": "STATE_LAW",
+   "term": {
+    "from": "2025-01-01",
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "IL",
+    "follows_minor": {
+     "rule": "none found: applies to employment in Illinois",
+     "citation": "820 ILCS 206; no extraterritorial clause read"
+    }
+   },
+   "sources": [
+    {
+     "file": "820 ILCS 206/50",
+     "url": "https://ilga.gov/documents/legislation/ilcs/documents/082002060K50.htm",
+     "bytes": 16964,
+     "sha256": "b94dd2b94f0d7a18ecb783cf403da14bca8b56b2f24ea705000527602abc797d",
+     "page_text_sha256": "c44a1daa7b830fa6bc451a3afdb8beb0bd121d9c074548fdfdb833b0b15000fd",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
+    },
+    {
+     "file": "820 ILCS 206/35",
+     "url": "https://ilga.gov/documents/legislation/ilcs/documents/082002060K35.htm",
+     "bytes": 5914,
+     "sha256": "d23d3cb2f8ff2a75934737f68ae1c7c017bf3fdf5a1be635b57c10d75ca270f4",
+     "page_text_sha256": "82c2ec719b24ea5cc94c14f2ddad2616f95d3cc641897d25ca174aa6bdfb29d1",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
+    },
+    {
+     "file": "820 ILCS 206/30",
+     "url": "https://ilga.gov/documents/legislation/ilcs/documents/082002060K30.htm",
+     "bytes": 8961,
+     "sha256": "33d5907e87fb228844ab58b50c770f298f000b4ab45018971b5a17344971f64b",
+     "page_text_sha256": "41a6b1526d9e8adf11ed75d1c50ec6194d84318488c74cfe463d232e1f784e5c",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
+    },
+    {
+     "file": "820 ILCS 206/25",
+     "url": "https://ilga.gov/documents/legislation/ilcs/documents/082002060K25.htm",
+     "bytes": 3296,
+     "sha256": "2341c4b3f215de3da631af961e3ff74e971f68f94fb00d6a99d1111ca14ceb78",
+     "page_text_sha256": "7d1efb883dd1b6b3fdc65c9914ae4594a0beb5d4adef828a688a9c5f06ce162d",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
+    },
+    {
+     "file": "820 ILCS 206/10",
+     "url": "https://ilga.gov/documents/legislation/ilcs/documents/082002060K10.htm",
+     "bytes": 5995,
+     "sha256": "e57e77dadeb6f0114d1f8969f4a9f11b891d0168d587981fe04b01bbc533b312",
+     "page_text_sha256": "2053914ed4c3adefe71a5d2ab89119071e966a4f7ff150c2756979c579d9bf19",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-18",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "IL_DOL_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": "2025-01-01",
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16 only; the Act defines minor as under 16 (206/10). 16-17: no state entertainment rule; fall back to SAG",
+      "earliest_start": "07:00 (206/25(4)); 05:00-07:00 by waiver (206/50(c)(1))",
+      "latest_before_school_day": "22:00 without waiver (206/30(c), 50(c)); to 00:30 by waiver; 00:30-05:00 by overnight waiver",
+      "latest_before_non_school_day": "22:00 without waiver; same waivers",
+      "turnaround": "none read",
+      "hours": [
+       {
+        "age": "15 days-6 months",
+        "location_hours": 2,
+        "work_minutes": 20
+       },
+       {
+        "age": "6 months-2",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "2-6",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-9",
+        "location_hours": 8,
+        "work_hours_school": 4,
+        "work_hours_non_school": 6,
+        "school_hours": 3,
+        "rest_hours": 1
+       },
+       {
+        "age": "9-16",
+        "location_hours": 9,
+        "work_hours_school": 5,
+        "work_hours_non_school": 7,
+        "school_hours": 3,
+        "rest_hours": 1
+       }
+      ],
+      "hours_window": "within a 24-hour period (206/50(b))",
+      "weekly_limits": "206/25: 18 hours in a school week, 40 in a non-school week; 206/50(c)(1)(D) and (2)(I) require day and week totals within the Act's limits. Whether 25's weekly caps bind performers given 50(a) 'notwithstanding': Brian to confirm",
+      "meal": "30 minutes after no more than 5 continuous hours (206/35(d))",
+      "supervision": "adult 21 or older on site at all times (206/35(c))",
+      "studio_teacher": "206/50(b)(4)-(5) refer to a studio teacher ensuring rest; no ratio read",
+      "permits": "employment certificate from the school issuing officer, on the employer's notice of intention to employ; kept on site and for 3 years (206/35(a), (b), (f))",
+      "waiver": "10 PM-12:30 AM or 5-7 AM: granted if health, supervision, education and hour limits are met. 12:30-5 AM: also needs critical night exterior, best school day, schooling and rest schedule for the day before, of and after, and filing at least 72 hours ahead. Application on Department form signed by parent, employer and the union rep if a CBA covers the minor (206/50(c)-(d))",
+      "rules_by_department": "206/50(a): conditions may be imposed by IDOL rule; rules not yet read (procurement)"
+     },
+     "citation": "820 ILCS 206/10, 206/25, 206/30(c), 206/35(a)-(d), (f), 206/50",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(b) A child performer who works in a television",
+      "clause_hash": "sha256:d4b0216281a2f3f776a5e75b7b0e2d2745a2408f7383c7719639404393268817",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-18",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "206/50(a)": "sha256:7db377d1002859290e25fb578224bfbb8dc88415f4f3cdfd2e26dc82b867b789",
+      "206/50(b)": "sha256:d4b0216281a2f3f776a5e75b7b0e2d2745a2408f7383c7719639404393268817",
+      "206/50(c)": "sha256:4936df11e43a99ad912817bf84baba3abc3437f2d5d84f07988624a3b187e86e",
+      "206/50(c)(2)": "sha256:13e5faf4ec7af8dbc1d328bbd0420a2eca25130e03a50d83055bb3d2b523ca6b",
+      "206/50(d)": "sha256:266738c805157eb70b56ee122f72d721dc4170e326da6fc4c7179f339bc5bd6b",
+      "206/35(a)": "sha256:f627b5d8ef51e89cfe2f94c6c246615129bcb97c7d6a70d09ebbc49298cb2cb0",
+      "206/35(c)": "sha256:2035e368ea8fab32bd4ca2d43396c0a2fa4d4e15ee2a440e94f9794fb584a898",
+      "206/35(d)": "sha256:b05976b9d9e909052d1e854135ec87b5ba0dbacb883dce75e2799b6e4f1808e1",
+      "206/30(c)": "sha256:91fe42bd2407ee3de70a782c4ee269f511f8d118753eed9c675c10bdf1d39d72",
+      "206/25": "sha256:4b7a2319a6bd16aa217cdbb4573063399b0ba32918aec77a80601ed595637d80",
+      "206/10 Minor": "sha256:dc1895873f98c0eac06e56a8e72f073ecebe0cfa3ea4fcd24ca2805a5c91a04f"
+     },
+     "notes": "Read 2026-12-18 from ilga.gov section pages. Live theater is 206/45 (until 11 PM on performance nights per 30(b)), not read. Open: IDOL rules under 50(a); trust account rule for performers not read. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
