@@ -520,6 +520,138 @@
      "notes": "Read 2026-12-18. Time and hour limits for under 16 are in 103.A.1.d (film, video, modeling); live theater limits differ (103.A.1.c: 6 h/day, 24 h/week, not 23:00-06:00). 16-17 rules are general employment, not entertainment-specific. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "NM_DWS_CHILD_PERFORMERS",
+   "name": "New Mexico 11.1.4 NMAC, child performers in the entertainment industry (Child Labor Act, NMSA 50-6)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NM",
+    "follows_minor": {
+     "rule": "none found: applies to employment in New Mexico; trust account applies each time a child performer is employed in New Mexico",
+     "citation": "11.1.4.10, 11.1.4.13.A NMAC"
+    }
+   },
+   "source": {
+    "file": "11.001.0004.pdf",
+    "url": "https://www.srca.nm.gov/wp-content/uploads/attachments/11.001.0004.pdf",
+    "pages": 9,
+    "bytes": 81577,
+    "sha256": "52b2cc3de6d93c5c1eae0c78686ad8a781865cddea85526e4a3cc3177f55e64e",
+    "last_modified": "Mon, 21 Apr 2025 19:43:02 GMT",
+    "pdf_dated": "11.1.4 NMAC, Rp 11/14/2017",
+    "read_on": "2026-12-18",
+    "read_with": "pdf.js 4.0.379 in the built-in browser (approved by Brian 12/18 11:10 AM in the minors chat); file not yet saved to Prodcution Standard Workspace/New Mexico Minors/",
+    "authority": "NMSA 1978 50-6-1 to 50-6-19 (Child Labor Act); statute text not yet read from nmonesource.com",
+    "note": "srca.nm.gov HTML part page returns a server 403; PDF is the official attachment"
+   },
+   "terms": [
+    {
+     "term_id": "NM_DWS_CHILD_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": "05:00",
+      "latest_before_school_day": "22:00",
+      "latest_before_non_school_day": "00:00",
+      "meal_extension": "time at place of employment may extend 30 minutes for a meal period",
+      "turnaround": "12 hours at the end of the workday",
+      "hours": [
+       {
+        "age": "15 days-6 months",
+        "location_hours": 2,
+        "work_minutes": 20,
+        "note": "pediatrician certification required; one period of 2 consecutive hours a day"
+       },
+       {
+        "age": "7 months-2",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "3-5",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-8",
+        "location_hours": 8,
+        "work_hours_school": 4,
+        "work_hours_non_school": 6,
+        "school_hours": 3,
+        "rest_hours": 1
+       },
+       {
+        "age": "9-15",
+        "location_hours": 9,
+        "work_hours_school": 5,
+        "work_hours_non_school": 7,
+        "school_hours": 3,
+        "rest_hours": 1
+       },
+       {
+        "age": "16-18",
+        "location_hours": 10,
+        "work_hours_school": 6,
+        "work_hours_non_school": 8,
+        "school_hours": 3,
+        "rest_hours": 1
+       }
+      ],
+      "travel": "studio to location travel counts as work; daily travel from overnight location lodging does not count if 45 minutes or less each way and the company provides transport (12.K)",
+      "teacher_ratio": "1 teacher per 10 or fewer performers ages 6-18 when school is in session (12.A); teacher must be NM certified for NM public school residents, any US state certificate for non-residents (11.A)",
+      "teacher_presence": "required during school time; under 16 may go up to 1 hour without a teacher for wardrobe, make-up, hair, publicity, appearances or audio recording off the filming site or when school is out, with parent present (11.C)",
+      "parent": "parent or guardian within eyesight and earshot at all times outside teaching time (10.F)",
+      "permits": "pre-authorization certificate from DWS Labor Relations Division for every performer under 18, before work starts; valid 1 year or the project, whichever is shorter; copy at the work site (10.A-E). Teacher certification and background checks on teachers and safety technicians go to LRD before issue (10.G, 10.I)",
+      "safety": "NM certified safety trainer or technician on site whenever a child may be exposed to special effects or hazardous conditions (10.H); separate dressing rooms from adults and the opposite sex; safe rest shelter (14)",
+      "trust": "contract of $1,000 or more: trust account; employer deposits at least 15% of gross within 15 business days; withhold 15% if no account (13)",
+      "waiver": "DWS waiver of hours and start/finish times before the work: written list of dates and times plus written parent advance consent (12.I)",
+      "penalty": "refusal of certificates for 2 years after a violation; penalties under NMSA 50-6-12 (15)"
+     },
+     "citation": "11.1.4.10, 11.1.4.11, 11.1.4.12, 11.1.4.13, 11.1.4.14, 11.1.4.15 NMAC",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "11.1.4.12 LIMITATIONS OF CHILD PERFORMERS",
+      "clause_hash": "sha256:786f35b24b78ce9d8b26da41623711148a5409c0e3a6fb0cfd43162993276cd8",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-18",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "11.1.4.10.A": "sha256:6e14376d03f686f61c8bd72c0b3e1d905e4f1cc4ac33d191c7858e228030d035",
+      "11.1.4.10.F": "sha256:b5d596fef7b665ec8b37e1b793fa6eafa354f91aecc09cc0e205c507e5f5fe74",
+      "11.1.4.11.C": "sha256:4d69f5beafc9c06bcd56a07afe3958f0480bae8f9c039c6ebbb69fad96b29acb",
+      "11.1.4.12.A": "sha256:786f35b24b78ce9d8b26da41623711148a5409c0e3a6fb0cfd43162993276cd8",
+      "11.1.4.12.F": "sha256:cd099bb585491a24a460068c6fc316edab9b757cd6480d4fa748457ea1c8a0bf",
+      "11.1.4.12.I": "sha256:147778171d07d53d459fa39c93f666057f7b34c5a9bb1371468863f868208152",
+      "11.1.4.12.J": "sha256:8d0513431ab640112b263bf4db1414226431874877df56c6e6c999c174015277",
+      "11.1.4.13.E": "sha256:94926982cca7932ebcabc59ee0eb4dd1fe663a93001d26cdf7ec20ac92aa2d5f",
+      "11.1.4.14": "sha256:eb165f79b07d3a2e1c6c9e1fa902a08457ca6a3c1bd404af2f02147a2dce2cba"
+     },
+     "notes": "Read 2026-12-18 from the 11.1.4 NMAC PDF (9 pages). Age bands as written: 15 days-6 months, 7 months-2 years, 3-5, 6-8, 9-15, 16-18. Open: NMSA 50-6-4 (film set hazard exception) and the performing-arts work permit exception are statute; read from nmonesource.com before review. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
