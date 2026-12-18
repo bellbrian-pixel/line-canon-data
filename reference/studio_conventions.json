@@ -14,7 +14,10 @@
      "text": "Any line whose amount uses an \"AE global\" is never cut or reduced.",
      "applies": "import, review, export",
      "check": "flag any proposed change that lowers a line carrying an AE global",
-     "source": "Sasha Veneziano (SVP Physical Production, AE) email to Brian Bell, 2026-12-18 11:58 AM ET, \"The Season - Preliminary Budgets\"; restated by Brian Bell 2026-12-18 4:46 PM ET"
+     "source": "Sasha Veneziano (SVP Physical Production, AE) email to Brian Bell, 2026-12-18 11:58 AM ET, \"The Season - Preliminary Budgets\"; restated by Brian Bell 2026-12-18 4:46 PM ET; Overscale exclusion: John Parker (Head of Production Finance, AE Ops, LLC) email to Brian Bell, 2026-12-18 2:15 PM ET, \"Re: The Season - Preliminary Budgets\"; Brian Bell 2026-12-18 5:02 PM ET: follow AE's guidance",
+     "excludes": [
+      "Overscale Rate (adjustable in Globals per John Parker 12/18; lines on it are not protected from adjustment of that global)"
+     ]
     },
     {
      "id": "AE_NO_ROLLOVER",
@@ -28,14 +31,15 @@
      "text": "Fringes and NY/CA rates in AE's template are current.",
      "applies": "import",
      "check": "use the template's fringes and NY/CA rates (studio template supersedes, per the payroll precedence rule); still show any difference from canon as information, never as a change",
-     "source": "Brian Bell 2026-12-18 4:46 PM ET"
+     "source": "Brian Bell 2026-12-18 4:46 PM ET; John Parker (Head of Production Finance, AE Ops, LLC) email to Brian Bell, 2026-12-18 2:15 PM ET, \"Re: The Season - Preliminary Budgets\"; Brian Bell 2026-12-18 5:02 PM ET: follow AE's guidance"
     },
     {
      "id": "AE_GLOBALS_SET_EXCEPT_OVERSCALE",
      "text": "Globals are set, except Overscale Rate, which is adjusted in Globals. For an overscale hourly, add the overage to the scale rate in the body of the budget.",
      "applies": "import, export",
-     "check": "do not edit AE globals other than Overscale Rate; an overscale hourly is written as scale plus overage in the line's rate, not as a new global",
-     "source": "Brian Bell 2026-12-18 4:46 PM ET"
+     "check": "do not edit AE globals other than Overscale Rate; an overscale hourly is written in the account body as a rate line 'RATE: SCALE +$X' under the scale line (scale plus overage), not as a new global",
+     "source": "Brian Bell 2026-12-18 4:46 PM ET; John Parker (Head of Production Finance, AE Ops, LLC) email to Brian Bell, 2026-12-18 2:15 PM ET, \"Re: The Season - Preliminary Budgets\"; Brian Bell 2026-12-18 5:02 PM ET: follow AE's guidance",
+     "example": "KEY GRIP, Los Angeles Hire - Local 80: SCALE line 65.22/Hr, then a line below it 'RATE: SCALE +$4.00' at 69.22/Hr (screenshot in John Parker's email)."
     },
     {
      "id": "AE_FLIP_FORENSIC_PASS",
