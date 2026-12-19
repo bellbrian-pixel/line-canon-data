@@ -1,0 +1,538 @@
+{
+ "schema": "terms_canon_additions/1",
+ "generated": "2026-12-19",
+ "review": "Rule 15: Brian approves before merge",
+ "agreements": [
+  {
+   "agreement_id": "LOCAL798_MAJORS_2025",
+   "terms_added": [
+    {
+     "term_id": "LOCAL798_MAJORS_2025.geography.report_to_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "inside_rule": "report-to location, no travel payment; call time starts at the location and ends when dismissed there"
+     },
+     "citation": "Art. 18(a)(1)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 798 Majors Agreement.pdf",
+      "drive_id": "1x7_CSNN-HzXpuhznn-gorVlYMVAgkAC5",
+      "sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79"
+     },
+     "pdf_page": 39,
+     "watch": {
+      "anchor": "Any location within a radius of thirty (30) miles of Columbus Circle (the \"thirty (30) mile report-to zone\")",
+      "clause_hash": "sha256:548b0cea179fc4676cc6361f75758f00886af681daee5a283142bc21b45d39a1",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Same wording as Local 52 Part A Sec. 5(a)(1). Center is a geocode, not contract text."
+    },
+    {
+     "term_id": "LOCAL798_MAJORS_2025.geography.nearby_location",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "rule": "nearby location (outside the 30 mile report-to zone, not overnight)",
+      "mileage": "$0.30 a mile",
+      "mileage_from": "perimeter of the area bounded by 125th Street and the Battery",
+      "travel_time": "added to call and dismissal, measured from a mutually agreed point between 125th Street and the Battery or from that area's perimeter; parties set the travel time"
+     },
+     "citation": "Art. 18(a)(2)-(3)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 798 Majors Agreement.pdf",
+      "drive_id": "1x7_CSNN-HzXpuhznn-gorVlYMVAgkAC5",
+      "sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79"
+     },
+     "pdf_page": 39,
+     "watch": {
+      "anchor": "Any employee who is required to report to a nearby location (i.e., a location other than a distant (overnight) location which is outside the thirty (30) mile report-to zone) shall be paid mileage based on thirty cents",
+      "clause_hash": "sha256:99923896419014169f8892dcdf90d35f3038b6dd9acb46499caea089ee84a2a8",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Distant = lodged overnight, Art. 18(b)(1)."
+    }
+   ]
+  },
+  {
+   "agreement_id": "LOCAL764_MAJORS_2025",
+   "terms_added": [
+    {
+     "term_id": "LOCAL764_MAJORS_2025.geography.report_to_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "inside_rule": "report-to location, no travel payment; call time starts at the location and ends when dismissed there"
+     },
+     "citation": "Art. 8(a)(1)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 764 Majors Agreement.pdf",
+      "drive_id": "15EZyj-mXbCLbYuMe04KN3a4HHQQzjhRU",
+      "sha256": "f72e15d3b777842f0aca1b2a1806dab4f7f63614b79a31964adad7a4d0ab1e1c"
+     },
+     "pdf_page": 21,
+     "watch": {
+      "anchor": "Any location within a radius of thirty (30) miles of Columbus Circle (the “thirty (30) mile report-to zone”)",
+      "clause_hash": "sha256:dab866c54200d85556f0c1bd5bc550b4c7195cc358acb6eea381625c8cb3d438",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Center is a geocode, not contract text."
+    },
+    {
+     "term_id": "LOCAL764_MAJORS_2025.geography.nearby_location",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "rule": "nearby location (outside the 30 mile report-to zone, not overnight)",
+      "mileage": "then-current IRS rate",
+      "mileage_from": "perimeter of the area bounded by 125th Street and the Battery",
+      "travel_time": "added to call and dismissal, measured from a mutually agreed point between 125th Street and the Battery or from that area's perimeter; parties set the travel time"
+     },
+     "citation": "Art. 8(a)(2)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 764 Majors Agreement.pdf",
+      "drive_id": "15EZyj-mXbCLbYuMe04KN3a4HHQQzjhRU",
+      "sha256": "f72e15d3b777842f0aca1b2a1806dab4f7f63614b79a31964adad7a4d0ab1e1c"
+     },
+     "pdf_page": 21,
+     "watch": {
+      "anchor": "Any employee who is required to report to a nearby location (i.e., a location other than a distant (overnight) location which is outside the thirty (30) mile report-to zone) shall be paid mileage based on the then-current IRS rate",
+      "clause_hash": "sha256:c007e586aeb4531952281980b4893ea8f14b25037e36657257fe1dab93518f47",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Mileage at the IRS rate, not $0.30 (differs from 52/798/600)."
+    }
+   ]
+  },
+  {
+   "agreement_id": "LOCAL161_MAJORS_2025",
+   "terms_added": [
+    {
+     "term_id": "LOCAL161_MAJORS_2025.geography.report_to_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "positions": [
+       "Production Office Coordinator",
+       "Assistant Production Office Coordinator"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "inside_rule": "report-to location, no travel payment; call time starts at the location and ends when dismissed there; at a studio in the zone, work time and rest run from call and dismissal on the set"
+     },
+     "citation": "Art. 24(b)(2)(A)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 161 Majors Agreement.pdf",
+      "drive_id": "1FLquJa5vEHGpj6YSRc9ohtjKoplee-EV",
+      "sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6"
+     },
+     "pdf_page": 54,
+     "watch": {
+      "anchor": "Any location within a radius of thirty (30) miles of Columbus Circle (the \"thirty (30) mile report-to zone\")",
+      "clause_hash": "sha256:c620bb6f4ad0007a64a689fcd90d7e6170ce3a8fbf43097d5be7c4e24f1ad72e",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Production Office Coordinators and Assistant POCs only (Art. 24(b))."
+    },
+    {
+     "term_id": "LOCAL161_MAJORS_2025.geography.nearby_location",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "positions": [
+       "Production Office Coordinator",
+       "Assistant Production Office Coordinator"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "rule": "nearby location (outside the 30 mile report-to zone, not overnight)",
+      "mileage": "then-current IRS rate",
+      "mileage_from": "perimeter of the area bounded by 125th Street and the Battery",
+      "travel_time": "added to call and dismissal, measured from a mutually agreed point between 125th Street and the Battery or from that area's perimeter; parties set the travel time"
+     },
+     "citation": "Art. 24(b)(2)(B)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 161 Majors Agreement.pdf",
+      "drive_id": "1FLquJa5vEHGpj6YSRc9ohtjKoplee-EV",
+      "sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6"
+     },
+     "pdf_page": 54,
+     "watch": {
+      "anchor": "Any employee who is required to report to a nearby location (i.e., a location other than a distant (overnight) location which is outside the thirty (30) mile report-to zone) shall be paid mileage based on the then-current IRS rate",
+      "clause_hash": "sha256:83e5dfeb5579e5279284fa9fb9269a661ca14c1eb992da3bcdce2531e12bc6c8",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "POC and APOC only."
+    },
+    {
+     "term_id": "LOCAL161_MAJORS_2025.geography.script_supervisor_location",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "positions": [
+       "Script Supervisor"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "rule": "Script Supervisors: no 30 mile report-to zone. Work away from a studio is location work; same-day return counts all travel time as time worked (a)(2). Report-to (time from reporting to dismissal): a studio in the five boroughs, Nassau, Suffolk or within 30 miles of Columbus Circle (a)(3); Manhattan 125th Street to the Battery (a)(3); in-town Manhattan, Queens, Brooklyn, Bronx with subway-stop travel paid (a)(4); New Jersey from the Hackensack River to the Hudson, the Turnpike to Liberty State Park south, Route 80 to the GWB north (a)(5). Hired in NY/NJ/CT/DE/PA and lodged overnight in other Part III states or Part IV = Distant Hire, portal to portal (a)(6)."
+     },
+     "citation": "Art. 24(a)(1)-(5)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 161 Majors Agreement.pdf",
+      "drive_id": "1FLquJa5vEHGpj6YSRc9ohtjKoplee-EV",
+      "sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6"
+     },
+     "pdf_page": 52,
+     "watch": {
+      "anchor": "(1) All work performed away from a studio, as defined in subparagraph (d) below, shall be considered on location.",
+      "clause_hash": "sha256:1991915476e3a0dd0d400fb2a392f45c7f39445c3c5a2c73e473a876c3167783",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "NJ report-to area clause hash (a)(5): d1b1bc4fbe69c5ef4614c7a9c5cad2d2699beddd8fade62d7b6cfd8f86046e5c (p.53). Matters for NJ locations outside that box: travel time counts."
+    }
+   ]
+  },
+  {
+   "agreement_id": "LOCAL600_ICG_2021",
+   "terms_added": [
+    {
+     "term_id": "LOCAL600_ICG_2021.geography.report_to_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "region": "Eastern"
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "inside_rule": "report-to location, no travel payment, when the employee works solely within the zone"
+     },
+     "citation": "Eastern Region Amendment, item (5)(i)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2021 Local 600 (Camera) Agreement - Fully Executed.pdf",
+      "drive_id": "17-BinZJm2N3EgUQARUdWsMeFuYRS74mP",
+      "sha256": "59c875a73a9077090c7095106af4938774dafdbfd737df1522a53eb1b4ad7d24"
+     },
+     "pdf_page": 274,
+     "watch": {
+      "anchor": "Any location within a radius of thirty (30) miles of Columbus Circle (the \"thirty (30) mile report-to zone\")",
+      "clause_hash": "sha256:c743e9f5455b21cf93bbed849b9592bcebf522ef5787e464e9d102a1f6a4173b",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "New York metropolitan area, Corridor work. Center is a geocode."
+    },
+    {
+     "term_id": "LOCAL600_ICG_2021.geography.nearby_location",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "region": "Eastern"
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "rule": "nearby location (outside the 30 mile report-to zone, not overnight)",
+      "mileage": "$0.30 a mile",
+      "mileage_from": "perimeter of the area bounded by 125th Street and the Battery",
+      "travel_time": "added to call and dismissal, measured from a mutually agreed point between 125th Street and the Battery or from that area's perimeter; parties set the travel time",
+      "offered_transport": "no mileage when transportation is offered from Manhattan 125th Street to the Battery and back"
+     },
+     "citation": "Eastern Region Amendment, item (5)(ii)-(iii)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2021 Local 600 (Camera) Agreement - Fully Executed.pdf",
+      "drive_id": "17-BinZJm2N3EgUQARUdWsMeFuYRS74mP",
+      "sha256": "59c875a73a9077090c7095106af4938774dafdbfd737df1522a53eb1b4ad7d24"
+     },
+     "pdf_page": 274,
+     "watch": {
+      "anchor": "Any employee who is required to work at a nearby location (i.e., a location other than a distant (overnight) location which is outside the thirty (30) mile report-to zone) shall be paid mileage based on thirty cents",
+      "clause_hash": "sha256:b874093da08ed28858e630df2a4f65a0b15bc0e5cabc55d4b04f60a887458704",
+      "last_checked": "2026-12-19"
+     },
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "agreement_id": "TEAMSTERS817_DRV_2025",
+   "terms_added": [
+    {
+     "term_id": "TEAMSTERS817_DRV_2025.geography.location_zones",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "rule": "No report-to travel rule. Within 30 miles of Columbus Circle: meals or meal expenses on location, Art. 8(d). Outside 30 miles: all expenses paid, first class room, meal minimums, Art. 8(c). Distant beyond 50 miles: per diem, Art. 8(e). Lodged overnight beyond 30 miles: unworked 6th/7th day paid a straight day, Art. 8(f). Studio = a building for motion picture production or a location used 3 weeks or more, Art. 8(a)."
+     },
+     "citation": "Art. 8(c)-(f)",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2025 Local 817 (Drivers) Agreement.pdf",
+      "drive_id": "1gTalSfix4_z7xWwgj7MVsNBCKBSX9YpY",
+      "sha256": "75809218a3d799b1503889f7d7b2efe1500a1c1958ef432f84916791a1256db1"
+     },
+     "pdf_page": 20,
+     "watch": {
+      "anchor": "(c) Location Outside the Metropolitan Area. On all location work outside a thirty mile (30) mile radius from Columbus Circle",
+      "clause_hash": "sha256:90894943dedb4c8e404f93cc8c8294e2f8369d255d7b1e6dfed6634e8cf23e11",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Meal and per diem figures by period are in Art. 8; (e) clause hash 8d0355f4...881fc (p.20). Pricing should treat 817 inside 30 mi as local with meals, not as a travel-time zone."
+    }
+   ]
+  },
+  {
+   "agreement_id": "CWA_PPA_2024",
+   "terms_added": [
+    {
+     "term_id": "CWA_PPA_2024.geography.jurisdiction_zone",
+     "topic": "geography",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "rule": "Jurisdiction, not a report-to zone: signatories are covered within 30 miles of Columbus Circle; outside it the CBA is optional."
+     },
+     "citation": "2024-2028 highlights p.1",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "ppa_pc_contract_highlights_2024-2028_0.pdf",
+      "drive_id": "1losn8jpPMFQJoR9DKu7p4Cz4dtM8pPwo",
+      "sha256": "aba3ce6457fcf26c11f52e2136516ccb5ca361cd9f02852a7aa9c251cfc467d7"
+     },
+     "pdf_page": 1,
+     "watch": {
+      "anchor": "Recognition of the Union’s jurisdiction for specific roles within a 30-mile radius of Columbus Circle",
+      "clause_hash": "sha256:b35d75d6ab62b220137b72cf76eccde002de79fd26049d4a7f21e91c4c4af117",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Source is the union's highlights sheet, not the MOA text. Procurement: 2024 CWA PPA MOA or agreement for the clause itself."
+    }
+   ]
+  }
+ ],
+ "procurement": [
+  "DGA_BA_2023 zone: 13-110(e) and 13-117 not yet read (664-page PDF).",
+  "CWA_PPA_2024: MOA text for the 30 mile jurisdiction clause (highlights used)."
+ ]
+}
