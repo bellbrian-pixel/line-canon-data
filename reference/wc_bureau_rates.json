@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "kind": "workers_comp_bureau_rate",
+ "class": "9610",
+ "note": "Rating bureau figures per $100 of payroll. Reference only: what a production pays is the payroll company's WC rate (stored budgets: HK 9/2026 NJ 2.78%, NY crew 3.75%, CA crew 4.58%). Budget WC rows stay on the payroll company figure; these rows let the app show the bureau floor beside it.",
+ "hash_status": "NOT HASHED. The source PDFs are on njcrib.com, wcirb.com and nycirb.org; the build shell cannot reach them. Figures read through the web reader. Procurement: a saved copy of each PDF to hash.",
+ "rows": [
+  {
+   "id": "WC9610_CA_2026-09-01",
+   "state": "CA",
+   "bureau": "WCIRB",
+   "basis": "advisory pure premium rate (loss cost; insurer rates add expense load)",
+   "rate_per_100": 1.944,
+   "effective": "2026-09-01",
+   "payroll_limit": "$171,600 per person per year (actors, musicians, producers, director), USRP eff. 9/1/2026",
+   "source": "wcirb.com classification search, MOTION PICTURES - production 9610; USRP 2026-09 (wcirb.com/sites/default/files/2026-06/2026-09_usrp-final.pdf)",
+   "rate_status": "PUBLISHED"
+  },
+  {
+   "id": "WC9610_NJ_2026-01-01",
+   "state": "NJ",
+   "bureau": "NJCRIB",
+   "basis": "manual rate (full rate, no loss cost multiplier)",
+   "rate_per_100": 1.382,
+   "minimum_premium": 561,
+   "excess_element": "E",
+   "effective": "2026-01-01",
+   "source": "NJCRIB Rate & Classification Handbook, Numerical Order, effective January 1, 2026; Circular 2510",
+   "rate_status": "PUBLISHED",
+   "open": "2027 rate: NJCRIB Circular 2527 filed -1.3% for 1/1/2027; approval not found yet. Procurement."
+  },
+  {
+   "id": "WC9610_NY_2026-10-01",
+   "state": "NY",
+   "bureau": "NYCIRB",
+   "basis": "loss cost (insurer applies its loss cost multiplier)",
+   "rate_per_100": 0.786,
+   "prior": {
+    "effective": "2025-10-01",
+    "rate_per_100": 0.941
+   },
+   "effective": "2026-10-01",
+   "source": "NYCIRB R.C. 2659, Exhibit A Manual p.3 and Exhibit B",
+   "rate_status": "PUBLISHED"
+  },
+  {
+   "id": "WC8810_NY_2026-10-01",
+   "state": "NY",
+   "bureau": "NYCIRB",
+   "class": "8810",
+   "label": "clerical office",
+   "basis": "loss cost",
+   "rate_per_100": 0.06,
+   "prior": {
+    "effective": "2025-10-01",
+    "rate_per_100": 0.078
+   },
+   "effective": "2026-10-01",
+   "source": "NYCIRB R.C. 2659 Exhibit A p.3, Exhibit B",
+   "rate_status": "PUBLISHED"
+  }
+ ],
+ "approved_by": "Brian 12/19 6:12 PM ET ('Ok'); reference only, not read by pricing"
+}
