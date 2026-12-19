@@ -3,9 +3,482 @@
  "kind": "la_wage_schedule_prior_periods",
  "local": "871",
  "scope": "Features: general, full rate, studio and distant. TV-only amendment rates (APOC/ADC, Script Coordinator, Writers' Room Assistant) left out per the features scope.",
- "check": "The 2026-08-02 rows equal the live canon rows LA.871.7701-7704 S/D exactly.",
- "gap": "2021-24 Local 871 wage schedules (periods 8/1/2021 to 7/31/2024) not in Drive. Procurement.",
+ "coverage": "11 periods, 7/30/2017 to 7/31/2027, no gaps.",
+ "checks": [
+  "2026-08-02 rows equal live canon LA.871.7701-7704 S/D exactly.",
+  "2020-21 period read from both the 2018-21 schedule (00166353) and the 2021-24 compilation: all 8 rows identical.",
+  "7/30/2023-7/31/2024 rows equal the 8/1/2024-8/3/2024 bridge period."
+ ],
+ "note": "2021-24 rows come from a compilation PDF in the shared drive (2021-24 IATSE West Coast Locals Rates.pdf), not a single AMPTP document number; the file hash is recorded.",
  "rows": [
+  {
+   "local": "871",
+   "occ": "7701",
+   "description": "Script Supervisor 1st Year in Industry",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 40.27,
+    "weekly_hourly": 39.57,
+    "weekly_guarantee": 2413.77
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 377,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7702",
+   "description": "Script Supervisor 2nd Year in Industry",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 42.87,
+    "weekly_hourly": 41.59,
+    "weekly_guarantee": 2536.99
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 377,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7703",
+   "description": "Script Supervisor 3rd Year in Industry and thereafter",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 45.31,
+    "weekly_hourly": 43.9,
+    "weekly_guarantee": 2677.9
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 377,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7704",
+   "description": "Teleprompter Operator",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 47.84
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 377,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7701",
+   "description": "Script Supervisor 1st Year in Industry",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 41.48,
+    "weekly_hourly": 40.76,
+    "weekly_guarantee": 2486.36
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 378,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7702",
+   "description": "Script Supervisor 2nd Year in Industry",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 44.16,
+    "weekly_hourly": 42.84,
+    "weekly_guarantee": 2613.24
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 378,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7703",
+   "description": "Script Supervisor 3rd Year in Industry and thereafter",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 46.67,
+    "weekly_hourly": 45.22,
+    "weekly_guarantee": 2758.42
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 378,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7704",
+   "description": "Teleprompter Operator",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 49.28
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 378,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7701",
+   "description": "Script Supervisor 1st Year in Industry",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 42.72,
+    "weekly_hourly": 41.98,
+    "weekly_guarantee": 2560.78
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 379,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7702",
+   "description": "Script Supervisor 2nd Year in Industry",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 45.48,
+    "weekly_hourly": 44.13,
+    "weekly_guarantee": 2691.93
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 379,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7703",
+   "description": "Script Supervisor 3rd Year in Industry and thereafter",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 48.07,
+    "weekly_hourly": 46.58,
+    "weekly_guarantee": 2841.38
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 379,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7704",
+   "description": "Teleprompter Operator",
+   "work_relation": "studio",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 50.76
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 379,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7701",
+   "description": "Script Supervisor 1st Year in Industry",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 40.27,
+    "weekly_hourly": 39.57,
+    "weekly_guarantee": 2769.9
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 387,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7702",
+   "description": "Script Supervisor 2nd Year in Industry",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 42.87,
+    "weekly_hourly": 41.59,
+    "weekly_guarantee": 2911.3
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 387,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7703",
+   "description": "Script Supervisor 3rd Year in Industry and thereafter",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 45.31,
+    "weekly_hourly": 43.9,
+    "weekly_guarantee": 3073.0
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 387,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7704",
+   "description": "Teleprompter Operator",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2021-08-01",
+   "period_end": "2022-07-30",
+   "rates": {
+    "daily_hourly": 47.84
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 387,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7701",
+   "description": "Script Supervisor 1st Year in Industry",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 41.48,
+    "weekly_hourly": 40.76,
+    "weekly_guarantee": 2853.2
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 388,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7702",
+   "description": "Script Supervisor 2nd Year in Industry",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 44.16,
+    "weekly_hourly": 42.84,
+    "weekly_guarantee": 2998.8
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 388,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7703",
+   "description": "Script Supervisor 3rd Year in Industry and thereafter",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 46.67,
+    "weekly_hourly": 45.22,
+    "weekly_guarantee": 3165.4
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 388,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7704",
+   "description": "Teleprompter Operator",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2022-07-31",
+   "period_end": "2023-07-29",
+   "rates": {
+    "daily_hourly": 49.28
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 388,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7701",
+   "description": "Script Supervisor 1st Year in Industry",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 42.72,
+    "weekly_hourly": 41.98,
+    "weekly_guarantee": 2938.6
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 389,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7702",
+   "description": "Script Supervisor 2nd Year in Industry",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 45.48,
+    "weekly_hourly": 44.13,
+    "weekly_guarantee": 3089.1
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 389,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7703",
+   "description": "Script Supervisor 3rd Year in Industry and thereafter",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 48.07,
+    "weekly_hourly": 46.58,
+    "weekly_guarantee": 3260.6
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 389,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
+  {
+   "local": "871",
+   "occ": "7704",
+   "description": "Teleprompter Operator",
+   "work_relation": "distant",
+   "production_type": "general",
+   "rate_variant": "full",
+   "period_start": "2023-07-30",
+   "period_end": "2024-07-31",
+   "rates": {
+    "daily_hourly": 50.76
+   },
+   "source_doc": "DRIVE:16lws62XQbc_7yUuqZqVUBWHM1gp0PKSS (2021-24 IATSE West Coast Locals Rates.pdf)",
+   "source_sha256": "1b017979a9c0f31639cb122f5b84984d06e93200c78a1ee4fe4f297fb20bf404",
+   "source_page": 389,
+   "rate_status": "PUBLISHED",
+   "source_class": "PRIMARY-EXTRACTED"
+  },
   {
    "local": "871",
    "occ": "7701",
