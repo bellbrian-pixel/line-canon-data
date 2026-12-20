@@ -1,0 +1,107 @@
+{
+ "generated": "2026-12-19",
+ "agreements": [
+  {
+   "agreement_id": "DGA_BA_2023",
+   "terms_added": [
+    {
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "status": "READ_FROM_BYTES",
+     "mode": "HARVEST",
+     "source_file": {
+      "file": "2023 DGA BA Combined FINAL.pdf",
+      "url": "https://amptp.org/wp-content/themes/amptp/assets/pdf/DGA/2023%20DGA%20BA%20Combined%20FINAL.pdf",
+      "sha256": "8fa2bb1c9df347d408514401f162ef5c0946fbadcb58f66f101b6c5c2a7db9f4",
+      "note": "Same bytes as the agreement's source in terms canon (2023 Basic Agreement (BA).pdf). 2026 MOA (sha 3080339b) checked: no change to 13-110(e), 13-116(d) or 13-117."
+     },
+     "term_id": "DGA_BA_2023.geography.report_to_zone",
+     "topic": "geography",
+     "value": {
+      "kind": "geography",
+      "measure": "great_circle",
+      "center_point": "Columbus Circle, New York, NY",
+      "center_latlon": [
+       40.7681,
+       -73.9819
+      ],
+      "radius_miles": 30,
+      "excluded_areas": [
+       "Sandy Hook, New Jersey"
+      ],
+      "inside_rule": "report-to location without any travel payment requirement",
+      "scope": "work in the New York metropolitan area only"
+     },
+     "citation": "13-117",
+     "pdf_page": 251,
+     "watch": {
+      "anchor": "13-117 Work in the New York Metropolitan Area The following applies",
+      "clause_hash": "sha256:ec283ff57edab08e62ed77792fe988510281fa89b692953a8b39de6899ec5e2a",
+      "hash_method": "pdf.js text, whitespace collapsed, 800 chars from anchor (pdftotext not available for this read)",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Same zone as Local 52 / 798 / 161 / 764 (Columbus Circle, 30 mi, Sandy Hook out). Center is a geocode, not contract text."
+    },
+    {
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "status": "READ_FROM_BYTES",
+     "mode": "HARVEST",
+     "source_file": {
+      "file": "2023 DGA BA Combined FINAL.pdf",
+      "url": "https://amptp.org/wp-content/themes/amptp/assets/pdf/DGA/2023%20DGA%20BA%20Combined%20FINAL.pdf",
+      "sha256": "8fa2bb1c9df347d408514401f162ef5c0946fbadcb58f66f101b6c5c2a7db9f4",
+      "note": "Same bytes as the agreement's source in terms canon (2023 Basic Agreement (BA).pdf). 2026 MOA (sha 3080339b) checked: no change to 13-110(e), 13-116(d) or 13-117."
+     },
+     "term_id": "DGA_BA_2023.geography.nearby_outside_zone",
+     "topic": "geography",
+     "value": {
+      "kind": "zone_rule",
+      "outside_30mi_not_overnight": "nearby location (rest period, 13-116(d)); bus-to local location for the extended workday: workday starts at crew pick-up from the 125th St to Battery area, or travel time from there per the Local 52 Agreement, and each extended-workday trigger moves +0.5 hr (13-110(e)(2))",
+      "applies_to": "all but UPM for 13-110(e)(1); 13-110(e)(2) as written"
+     },
+     "citation": "13-110(e)(2); 13-116(d)",
+     "pdf_page": 239,
+     "watch": {
+      "anchor": "(d) When an Employee reports to work at a location which is outside the thirty (30) mile zone in the New York metropolitan area",
+      "clause_hash": "sha256:67bdd46dee97cda1ef7a511b69040fb761aa1031cec5fd038231421472db2a20",
+      "hash_method": "pdf.js text, whitespace collapsed, 800 chars from anchor",
+      "last_checked": "2026-12-19",
+      "also": {
+       "anchor": "(e) Special Rules for Extended Workday Payments in the New York Metropolitan Area",
+       "clause_hash": "sha256:1a10b4d88a7bbb0048f26301518bf6b6473d70e10492f99238d2acd00eda9c40"
+      }
+     },
+     "notes": "Extended-workday clock already in DGA_BA_2023.extended_workday.ny_zone; this term is the zone family entry two-base pricing reads."
+    }
+   ]
+  }
+ ],
+ "procurement": []
+}
