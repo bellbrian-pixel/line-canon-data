@@ -1,0 +1,119 @@
+{
+ "generated": "2026-12-19",
+ "agreements": [
+  {
+   "agreement_id": "LOCAL871_2024",
+   "terms_added": [
+    {
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": "2024-08-04",
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "status": "READ_FROM_BYTES",
+     "mode": "HARVEST",
+     "source_file": {
+      "file": "2024 IATSE Basic Agreement MOA FINAL (00317375)",
+      "url": "https://iatse.net/wp-content/uploads/2024/07/2024-IATSE-Basic-Agreement-MOA-FINAL.pdf",
+      "sha256": "bc2a655daa407fa48bbe1008356b21a8709e0e4ffcc300edb1f09ca546013b54"
+     },
+     "pdf_page": 33,
+     "term_id": "LOCAL871_2024.coordinators.theatrical_rate_basis",
+     "topic": "rates",
+     "value": {
+      "kind": "rate_basis",
+      "classifications": [
+       "Assistant Production Office Coordinator",
+       "Art Department Coordinator"
+      ],
+      "engagement": "hourly",
+      "rate": "NEGOTIATED",
+      "rule": "wage rates subject to individual negotiation between employee and Producer"
+     },
+     "citation": "2024 IA Basic MOA item 9.g.i (Local 871 Coordinators Amendment Agreement Para. 11(a))",
+     "watch": {
+      "anchor": "Assistant Production Office Coordinators and Art Department Coordinators employed on a theatrical motion picture shall be engaged on an hourly basis",
+      "clause_hash": "sha256:ff088401363982fddcec984351fb4efd096f86c0ea389fb988f0645a6cfca934",
+      "hash_method": "pdf.js text, whitespace collapsed, 800 chars from anchor",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Effective 8/4/2024 (ratification date placeholder resolved by the 2024-27 schedules). No published theatrical minimum: price at the producer's negotiated rate."
+    },
+    {
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": "2024-08-04",
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "status": "READ_FROM_BYTES",
+     "mode": "HARVEST",
+     "source_file": {
+      "file": "2024 IATSE Basic Agreement MOA FINAL (00317375)",
+      "url": "https://iatse.net/wp-content/uploads/2024/07/2024-IATSE-Basic-Agreement-MOA-FINAL.pdf",
+      "sha256": "bc2a655daa407fa48bbe1008356b21a8709e0e4ffcc300edb1f09ca546013b54"
+     },
+     "pdf_page": 33,
+     "term_id": "LOCAL871_2024.coordinators.theatrical_overtime",
+     "topic": "overtime",
+     "value": {
+      "kind": "overtime",
+      "classifications": [
+       "Assistant Production Office Coordinator",
+       "Art Department Coordinator"
+      ],
+      "daily": [
+       {
+        "after_hours": 8,
+        "multiplier": 1.5
+       },
+       {
+        "after_hours": 12,
+        "multiplier": 2.0
+       },
+       {
+        "after_consecutive_hours_incl_meals": 15,
+        "multiplier": 3.0
+       }
+      ],
+      "weekly": [
+       {
+        "after_hours": 40,
+        "multiplier": 1.5
+       }
+      ],
+      "compounded": false
+     },
+     "citation": "2024 IA Basic MOA item 9.g.ii (Coordinators Amendment Agreement Para. 11(b)(2))",
+     "watch": {
+      "anchor": "(2) Overtime for Assistant Production Office Coordinators and Art Department Coordinators employed on a television",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "3x after 15 consecutive hours applies to pictures commencing principal photography on or after 8/4/2024."
+    }
+   ]
+  }
+ ],
+ "procurement": [
+  "Production Office Coordinator (POC) on theatrical: rate basis is in the Local 871 Coordinators Amendment Agreement Para. 11(a), which ialocal871.org posts behind member login and AMPTP does not post. Needs a member copy (Brian or Kris)."
+ ]
+}
