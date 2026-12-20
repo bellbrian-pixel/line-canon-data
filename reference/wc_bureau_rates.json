@@ -3,7 +3,7 @@
  "kind": "workers_comp_bureau_rate",
  "class": "9610",
  "note": "Rating bureau figures per $100 of payroll. Reference only: what a production pays is the payroll company's WC rate (stored budgets: HK 9/2026 NJ 2.78%, NY crew 3.75%, CA crew 4.58%). Budget WC rows stay on the payroll company figure; these rows let the app show the bureau floor beside it.",
- "hash_status": "NOT HASHED. The source PDFs are on njcrib.com, wcirb.com and nycirb.org; the build shell cannot reach them. Figures read through the web reader. Procurement: a saved copy of each PDF to hash.",
+ "hash_status": "HASHED 2026-12-19: each PDF fetched in the built-in browser from the bureau's own site and SHA-256'd in the page; figures read from those bytes with pdf.js (CA figures from the WCIRB class page; its USRP PDF hashed only, pdf.js blocked on wcirb.com).",
  "rows": [
   {
    "id": "WC9610_CA_2026-09-01",
@@ -14,7 +14,12 @@
    "effective": "2026-09-01",
    "payroll_limit": "$171,600 per person per year (actors, musicians, producers, director), USRP eff. 9/1/2026",
    "source": "wcirb.com classification search, MOTION PICTURES - production 9610; USRP 2026-09 (wcirb.com/sites/default/files/2026-06/2026-09_usrp-final.pdf)",
-   "rate_status": "PUBLISHED"
+   "rate_status": "PUBLISHED",
+   "source_bytes": {
+    "file_url": "https://www.wcirb.com/sites/default/files/2026-06/2026-09_usrp-final.pdf",
+    "sha256": "fcba7bdb0956efa2b7b7f1640dc96a3479f9566f7176d7e697123da7feda388d",
+    "bytes": 3336865
+   }
   },
   {
    "id": "WC9610_NJ_2026-01-01",
@@ -27,7 +32,14 @@
    "effective": "2026-01-01",
    "source": "NJCRIB Rate & Classification Handbook, Numerical Order, effective January 1, 2026; Circular 2510",
    "rate_status": "PUBLISHED",
-   "open": "2027 rate: NJCRIB Circular 2527 filed -1.3% for 1/1/2027; approval not found yet. Procurement."
+   "open": "2027 rate: NJCRIB Circular 2527 filed -1.3% for 1/1/2027; approval not found yet. Procurement.",
+   "source_bytes": {
+    "file_url": "https://www.njcrib.com/Search/ViewPDFByName?documentTitle=RateClassification_Handbook_Numeric2026&share=Handbooks&extension=pdf",
+    "sha256": "e89cb52de05e771a13de53148be22a6f97a4106618014b2d8d187252d2cc0430",
+    "bytes": 931955,
+    "pages": "p.8 rate table, p.91 phraseology"
+   },
+   "payroll_limit": "directors, players, entertainers, musicians: maximum average individual payroll $3,320 per week (handbook p.91)"
   },
   {
    "id": "WC9610_NY_2026-10-01",
@@ -41,7 +53,13 @@
    },
    "effective": "2026-10-01",
    "source": "NYCIRB R.C. 2659, Exhibit A Manual p.3 and Exhibit B",
-   "rate_status": "PUBLISHED"
+   "rate_status": "PUBLISHED",
+   "source_bytes": {
+    "file_url": "https://www.nycirb.org/bulletins/rc2659.pdf",
+    "sha256": "447d30fbbd707a158205e73ddd6af03a84ee0d6502c34d8ef233a4ccb01d5eb1",
+    "bytes": 1126726,
+    "pages": "p.7 Exhibit A, p.26 Exhibit B"
+   }
   },
   {
    "id": "WC8810_NY_2026-10-01",
@@ -57,8 +75,15 @@
    },
    "effective": "2026-10-01",
    "source": "NYCIRB R.C. 2659 Exhibit A p.3, Exhibit B",
-   "rate_status": "PUBLISHED"
+   "rate_status": "PUBLISHED",
+   "source_bytes": {
+    "file_url": "https://www.nycirb.org/bulletins/rc2659.pdf",
+    "sha256": "447d30fbbd707a158205e73ddd6af03a84ee0d6502c34d8ef233a4ccb01d5eb1",
+    "bytes": 1126726,
+    "pages": "p.7, p.26"
+   },
+   "note": "Bulletin marks 8810 with '&': refer to NYCIRB for the Ex-Medical loss cost."
   }
  ],
- "approved_by": "Brian 12/19 6:12 PM ET ('Ok'); reference only, not read by pricing"
+ "approved_by": "Brian 12/19 6:12 PM ET; hashes added 12/19 10:55 PM ET"
 }
