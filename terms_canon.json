@@ -1294,7 +1294,7 @@
   },
   {
    "agreement_id": "CWA_PPA_2024",
-   "name": "CWA Parking Production Assistants (NY) - 2024-28 agreement; terms carried from the 2018 MOA",
+   "name": "CWA Parking Production Assistants and Parking Coordinators (NY) - Agreement of December 2, 2024 (12/2/2024-12/1/2028)",
    "family": "CWA",
    "term": {
     "from": "2024-12-02",
@@ -1311,14 +1311,24 @@
     "terms": "terms_canon.json > CWA_PPA_2024"
    },
    "source": {
-    "file": "2018 CWA (PPA) MOA 11-12-18 (00172867xBE9D7).PDF",
-    "drive_path": "Canons/Union Contracts/Non-AMPTP Contracts/CWA (NY Parking PAs)",
-    "sha256": "71e36d224483864db644e3e853448ef429d2f2abeeeffc91a36d78fd55963003",
-    "also": {
-     "file": "ppa_pc_contract_highlights_2024-2028_0.pdf",
-     "drive_path": "Canons/Union Contracts/Unions/New York",
-     "sha256": "aba3ce6457fcf26c11f52e2136516ccb5ca361cd9f02852a7aa9c251cfc467d7"
-    }
+    "file": "cwa_parking_production_assistants_2024-2028.pdf",
+    "title": "Agreement of December 2, 2024 between AMPTP and CWA, AFL-CIO (Parking Production Assistants and Parking Coordinators)",
+    "sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49",
+    "pages": 20,
+    "provided_by": "Brian, 12/20/2026",
+    "read": "pdftotext text layer",
+    "superseded_sources": [
+     {
+      "file": "2018 CWA (PPA) MOA 11-12-18 (00172867xBE9D7).PDF",
+      "drive_path": "Canons/Union Contracts/Non-AMPTP Contracts/CWA (NY Parking PAs)",
+      "sha256": "71e36d224483864db644e3e853448ef429d2f2abeeeffc91a36d78fd55963003",
+      "also": {
+       "file": "ppa_pc_contract_highlights_2024-2028_0.pdf",
+       "drive_path": "Canons/Union Contracts/Unions/New York",
+       "sha256": "aba3ce6457fcf26c11f52e2136516ccb5ca361cd9f02852a7aa9c251cfc467d7"
+      }
+     }
+    ]
    },
    "terms": [
     {
@@ -1349,7 +1359,7 @@
       "ot_trigger_hours": 8,
       "weekly_ot_trigger_hours": 40
      },
-     "citation": "2018 MOA Art. 10",
+     "citation": "2024 Agreement Art. 18 Secs. 1-2; Art. 20",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "guaranteed one (1) day of employment at a minimum of eight (8) hours",
@@ -1357,7 +1367,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:08d1c6ac38f41ce11ed3d86240224d789332636b4eeda3ccf5a6389140b0edf2"
      },
-     "notes": ""
+     "notes": "",
+     "citation_prior": "2018 MOA Art. 10",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.ot_ladder.standard",
@@ -1390,7 +1402,7 @@
        }
       ]
      },
-     "citation": "2018 MOA Art. 7 Secs. 1-2, 7-8",
+     "citation": "2024 Agreement Art. 18 Secs. 1-2, 7-8",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "All time worked for a single Employer in excess of eight (8) hours",
@@ -1398,7 +1410,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:2f60947b37011b55cb78661e4a4cd62e9616c93cae0f153a7e4f2265b21241b4"
      },
-     "notes": "No double-time tier. OT and premiums are not compounded."
+     "notes": "No double-time tier. OT and premiums are not compounded.",
+     "citation_prior": "2018 MOA Art. 7 Secs. 1-2, 7-8",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.ot_ladder.6th_7th",
@@ -1431,7 +1445,7 @@
        }
       ]
      },
-     "citation": "2018 MOA Art. 7 Sec. 3",
+     "citation": "2024 Agreement Art. 18 Sec. 3",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "All time worked on a sixth or seventh day worked",
@@ -1439,7 +1453,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:783d91c41b4ef7b24329b634c26c34cb963236d03c75c8e0e6c3d6fe673259b9"
      },
-     "notes": ""
+     "notes": "",
+     "citation_prior": "2018 MOA Art. 7 Sec. 3",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.ot_ladder.holiday",
@@ -1471,7 +1487,7 @@
        }
       ]
      },
-     "citation": "2018 MOA Art. 7 Secs. 4, 6",
+     "citation": "2024 Agreement Art. 18 Secs. 4, 6",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "All time worked on a recognized holiday shall be paid at two (2) times",
@@ -1479,7 +1495,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:379d3d4a22271f055a5e65f09a11c9a2d974ef6e29db08798e43dbef1a62ac4f"
      },
-     "notes": ""
+     "notes": "",
+     "citation_prior": "2018 MOA Art. 7 Secs. 4, 6",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.workweek",
@@ -1505,7 +1523,7 @@
       "days": "7 consecutive days starting on the first day worked",
       "payroll_week": "Sunday-Saturday"
      },
-     "citation": "2018 MOA Art. 7 Sec. 5; Art. 8",
+     "citation": "2024 Agreement Art. 18 Sec. 5; Art. 5",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "The workweek shall be a seven (7) consecutive day period",
@@ -1513,7 +1531,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:14917b836a9ba8a0ac708a04bb106de8960fae9595a54da1a856d51d8e466edb"
      },
-     "notes": ""
+     "notes": "",
+     "citation_prior": "2018 MOA Art. 7 Sec. 5; Art. 8",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.holidays",
@@ -1538,6 +1558,7 @@
       "kind": "holiday_list",
       "days": [
        "New Year's Day",
+       "Martin Luther King, Jr. Day",
        "Presidents' Day",
        "Good Friday",
        "Memorial Day",
@@ -1590,7 +1611,7 @@
        "saturday_stays": []
       }
      },
-     "citation": "2018 MOA Art. 12",
+     "citation": "2024 Agreement Art. 22 Secs. 1-2",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "The Employer will recognize the following holidays",
@@ -1598,7 +1619,10 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:8aa1d6c27804ca17e31d1626d51fac52e9dfcb91893b21fb641c7737943eaead"
      },
-     "notes": "9 holidays; the 2024 highlights do not add MLK or Juneteenth. Re-check if the full 2024 MOA is procured."
+     "notes": "9 holidays; the 2024 highlights do not add MLK or Juneteenth. Re-check if the full 2024 MOA is procured.",
+     "citation_prior": "2018 MOA Art. 12",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49",
+     "change_2024": "Martin Luther King, Jr. Day added (2024 Art. 22 Sec. 1 lists 10 holidays; the 2018 MOA listed 9)"
     },
     {
      "term_id": "CWA_PPA_2024.meal_allowance.not_provided",
@@ -1629,9 +1653,25 @@
        "CWAMEAL1",
        "CWAMEAL2",
        "CWAMEAL3"
+      ],
+      "steps": [
+       {
+        "from": "2024-12-02",
+        "to": "2026-11-28",
+        "first": 8.0,
+        "second": 11.0,
+        "third": 14.5
+       },
+       {
+        "from": "2026-11-29",
+        "to": "2028-12-01",
+        "first": 9.0,
+        "second": 12.5,
+        "third": 14.5
+       }
       ]
      },
-     "citation": "2018 MOA Art. 13 Sec. 3; 2024 highlights p.3",
+     "citation": "2024 Agreement Art. 23 Sec. 3",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "If the Employer does not provide a meal to the employee",
@@ -1639,7 +1679,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:500f60d5d659b0c519a09e8c5f3e190e64a3ed2d312d577f22710b2bde1a6b64"
      },
-     "notes": "$8/$11/$14.50, first meal $9 from 11/29/26."
+     "notes": "$8/$11/$14.50, first meal $9 from 11/29/26.",
+     "citation_prior": "2018 MOA Art. 13 Sec. 3; 2024 highlights p.3",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.equipment_allowance",
@@ -1666,9 +1708,21 @@
       "unit": "per_day",
       "currency": "USD",
       "fringe_global": "CWAEQ",
-      "covers": "all employee equipment including the personal vehicle"
+      "covers": "all employee equipment including the personal vehicle",
+      "steps": [
+       {
+        "from": "2024-12-02",
+        "to": "2026-11-28",
+        "amount": 20.0
+       },
+       {
+        "from": "2026-11-29",
+        "to": "2028-12-01",
+        "amount": 25.0
+       }
+      ]
      },
-     "citation": "2018 MOA Art. 14; 2024 highlights p.3",
+     "citation": "2024 Agreement Art. 24",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "When the Employer requires an employee to supply his or her own equipment",
@@ -1676,7 +1730,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:f35c1f35c2b30b742c371f042e534fb41c2f6e312ec9bbe456e32016aada16c4"
      },
-     "notes": "$10, $25 from 11/29/26."
+     "notes": "$10, $25 from 11/29/26.",
+     "citation_prior": "2018 MOA Art. 14; 2024 highlights p.3",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.cancellation",
@@ -1701,7 +1757,7 @@
       "kind": "text",
       "text": "6 hours notice (4 for inclement weather), else 8 hours pay."
      },
-     "citation": "2018 MOA Art. 11",
+     "citation": "2024 Agreement Art. 21",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Calls may be cancelled with six (6) hours",
@@ -1709,7 +1765,9 @@
       "last_checked": "2026-10-11",
       "clause_hash_prev": "sha256:edb9a3e99b630e0b5191494d90494867f2b4b7cd5e241c84f241f35db5fdc7e1"
      },
-     "notes": ""
+     "notes": "",
+     "citation_prior": "2018 MOA Art. 11",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     },
     {
      "term_id": "CWA_PPA_2024.geography.jurisdiction_zone",
@@ -1741,7 +1799,7 @@
       "radius_miles": 30,
       "rule": "Jurisdiction, not a report-to zone: signatories are covered within 30 miles of Columbus Circle; outside it the CBA is optional."
      },
-     "citation": "2024-2028 highlights p.1",
+     "citation": "2024 Agreement Art. 3 Secs. 1-2",
      "status": "READ_FROM_BYTES",
      "source_file": {
       "file": "ppa_pc_contract_highlights_2024-2028_0.pdf",
@@ -1754,7 +1812,78 @@
       "clause_hash": "sha256:b35d75d6ab62b220137b72cf76eccde002de79fd26049d4a7f21e91c4c4af117",
       "last_checked": "2026-12-19"
      },
-     "notes": "Source is the union's highlights sheet, not the MOA text. Procurement: 2024 CWA PPA MOA or agreement for the clause itself."
+     "notes": "Source is the union's highlights sheet, not the MOA text. Procurement: 2024 CWA PPA MOA or agreement for the clause itself.",
+     "citation_prior": "2024-2028 highlights p.1",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
+    },
+    {
+     "term_id": "CWA_PPA_2024.coordinator.rate_basis",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical",
+       "television"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_basis",
+      "classifications": [
+       "Parking Coordinator"
+      ],
+      "daily": {
+       "guarantee_hours": 12,
+       "ot": "1.5x after 8/day and 40/week; 6th/7th day 1.5x; holiday 2x (Art. 27 Sec. 2)"
+      },
+      "weekly_on_call": {
+       "guarantee_days": 5,
+       "prorate": "1/5 per day in partial first/last week or around a hiatus",
+       "sixth_seventh": "1.5 x 1/5 weekly",
+       "holiday_worked": "2 x 1/5 weekly"
+      },
+      "over_40_premium": "half-time premium included in individually negotiated compensation when the assignment needs over 40 hours (Art. 27 Sec. 1)"
+     },
+     "citation": "2024 Agreement Art. 16 Sec. 2; Art. 27; Art. 29; Art. 31",
+     "status": "READ_FROM_BYTES",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
+    },
+    {
+     "term_id": "CWA_PPA_2024.lead.differential",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical",
+       "television"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "differential",
+      "classifications": [
+       "Lead Parking Production Assistant",
+       "Assistant Parking Coordinator"
+      ],
+      "amount_per_hour": 1.0,
+      "over": "Parking Production Assistant rate",
+      "cap": "no more than 2 Leads on a production at any time"
+     },
+     "citation": "2024 Agreement Art. 3 Sec. 1; Art. 16 Sec. 1",
+     "status": "READ_FROM_BYTES",
+     "source_file_sha256": "b753c42ec9f99bea3ff53a756b2d45a4eba2c1acfa277da07d0e9d96191cfb49"
     }
    ]
   },
@@ -28568,6 +28697,12 @@
    ],
    "branch": "canon-review-procurement2-2026-12-19",
    "procurement": []
+  },
+  {
+   "date": "2026-12-20",
+   "pending_approval": true,
+   "branch": "canon-review-cwa2024-2026-12-20",
+   "change": "CWA_PPA_2024 re-sourced to the full 2024 Agreement (sha b753c42e...); MLK Day added to holidays; meal and equipment steps; Parking Coordinator rate basis and Lead differential terms added"
   }
  ]
 }
