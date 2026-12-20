@@ -1,0 +1,1157 @@
+{
+ "name": "nonunion_hours_canon",
+ "generated": "2026-12-20",
+ "set_by": "Brian (2026-12-20 12:33 PM ET): the law of the state being budgeted sets non-union pay hours; the user never looks it up per show.",
+ "applies_to": "Non-union crew and any position with no agreement row in terms_canon. Union positions keep their own agreement's ladder.",
+ "rule": [
+  "The work state of each day (the Schedule Read's day allocation, through the place resolver) chooses the record.",
+  "Overtime is never pyramided: an hour paid at a daily premium is not counted again toward the weekly threshold.",
+  "Weekly overtime counts the hours the person actually works in that workweek: a weekly hire works the show's days per week; a day player only the days they work that week.",
+  "Where a state has no rule of its own, the FLSA weekly 40 at 1.5x governs."
+ ],
+ "pay_hours_method": {
+  "daily_player": "Pay hours for one day of H worked hours = straight hours up to the first daily threshold, then each daily band at its factor; weekly overtime adds only if the person's hours that workweek pass 40.",
+  "weekly_hire": "Pay hours for a workweek of D days of H hours = apply the daily bands to each day, then the weekly rule to the straight hours left over 40 (whichever pays more, never both on one hour); 7th-day rules where they apply. The per-day figure is the week's pay hours / D."
+ },
+ "examples": {
+  "13h x 5 days, weekly hire": {
+   "CA": "daily 8 + 4x1.5 + 1x2 = 16 a day, 80 a week (weekly adds nothing: the 40 straight hours are not exceeded)",
+   "NJ": "40 straight + 25 x 1.5 = 77.5 a week = 15.5 a day",
+   "CO": "12 + 1x1.5 = 13.5 a day by the daily rule; weekly 40 + 25x1.5 = 77.5 = 15.5 a day pays more, so 15.5"
+  },
+  "13h, one day, day player": {
+   "CA": 16,
+   "NJ": 13,
+   "NY": "13 (+1 hour at minimum wage if spread over 10 and the rate is at or near minimum)"
+  }
+ },
+ "jurisdictions": {
+  "AK": {
+   "jurisdiction": "Alaska",
+   "code": "AK",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "AS 23.10.060"
+   },
+   "daily": [
+    {
+     "after": 8,
+     "factor": 1.5
+    }
+   ],
+   "seventh_day": null,
+   "other": [
+    "Does not apply to employers of fewer than 4 employees (not a production).",
+    "A voluntary flexible 10-hour-day plan approved by the state can lift the daily threshold to 10."
+   ],
+   "state_law": "daily 1.5x after 8; weekly 1.5x after 40",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": [
+    "Pull AS 23.10.060 text into the record."
+   ]
+  },
+  "AL": {
+   "jurisdiction": "Alabama",
+   "code": "AL",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "AR": {
+   "jurisdiction": "Arkansas",
+   "code": "AR",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "AS": {
+   "jurisdiction": "American Samoa",
+   "code": "AS",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "AZ": {
+   "jurisdiction": "Arizona",
+   "code": "AZ",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "CA": {
+   "jurisdiction": "California",
+   "code": "CA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "Cal. Lab. Code 510"
+   },
+   "daily": [
+    {
+     "after": 8,
+     "factor": 1.5
+    },
+    {
+     "after": 12,
+     "factor": 2.0
+    }
+   ],
+   "seventh_day": {
+    "rule": "7th consecutive day worked in the workweek: first 8 hours 1.5x, hours over 8 at 2x"
+   },
+   "other": [
+    "Motion picture employees fall under IWC Order 12-2001 (Motion Picture Industry), which carries the same daily, weekly and 7th-day overtime.",
+    "Hours paid at a premium are not counted again toward the 40-hour week (no pyramiding)."
+   ],
+   "state_law": "daily 1.5x after 8, 2x after 12; weekly 1.5x after 40; 7th day 1.5x first 8, 2x after 8",
+   "sources": [
+    "Cal. Lab. Code 510 (https://law.justia.com/codes/california/code-lab/division-2/part-2/chapter-1/section-510)",
+    "CA DIR DLSE Overtime FAQ (https://dir.ca.gov/dlse/FAQ_overtime.htm)",
+    "IWC Order 12-2001 Motion Picture Industry (https://www.dir.ca.gov/IWC/IWCArticle12.pdf)",
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY",
+   "verify": []
+  },
+  "CO": {
+   "jurisdiction": "Colorado",
+   "code": "CO",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "COMPS Order #40, Rule 4"
+   },
+   "daily": [
+    {
+     "after": 12,
+     "factor": 1.5
+    }
+   ],
+   "consecutive_hours": {
+    "after": 12,
+    "factor": 1.5,
+    "note": "also any 12 consecutive hours regardless of workday boundary, whichever pays more"
+   },
+   "seventh_day": null,
+   "other": [
+    "COMPS covers all private-sector employers in Colorado; the old industry limits ended with COMPS (the US DOL table note still describes them)."
+   ],
+   "state_law": "1.5x after 40 a week, 12 a day, or 12 consecutive hours, whichever pays more",
+   "sources": [
+    "Colorado CDLE COMPS Order #40, 7 CCR 1103-1, effective Feb 1 2026 (https://cdle.colorado.gov/sites/cdle/files/adopted_2026_comps_order_%2340_7_ccr_1103-1_12.8.25.docx)",
+    "CDLE 2026 COMPS poster (https://cdle.colorado.gov/sites/cdle/files/2026_comps_order_poster_english_%5Baccessible%5D.pdf)"
+   ],
+   "status": "PRIMARY",
+   "verify": [
+    "15-hour extra minimum-wage hour: excluded per Brian 2026-12-20 until confirmed in COMPS #40 text."
+   ]
+  },
+  "CT": {
+   "jurisdiction": "Connecticut",
+   "code": "CT",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    "7th consecutive day premium applies to restaurants and hotel restaurants only; not production crew."
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "DC": {
+   "jurisdiction": "District of Columbia",
+   "code": "DC",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "DE": {
+   "jurisdiction": "Delaware",
+   "code": "DE",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "FL": {
+   "jurisdiction": "Florida",
+   "code": "FL",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "GA": {
+   "jurisdiction": "Georgia",
+   "code": "GA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "GU": {
+   "jurisdiction": "Guam",
+   "code": "GU",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "HI": {
+   "jurisdiction": "Hawaii",
+   "code": "HI",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "IA": {
+   "jurisdiction": "Iowa",
+   "code": "IA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "ID": {
+   "jurisdiction": "Idaho",
+   "code": "ID",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "IL": {
+   "jurisdiction": "Illinois",
+   "code": "IL",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "IN": {
+   "jurisdiction": "Indiana",
+   "code": "IN",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "KS": {
+   "jurisdiction": "Kansas",
+   "code": "KS",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "KY": {
+   "jurisdiction": "Kentucky",
+   "code": "KY",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "KRS 337.285"
+   },
+   "daily": [],
+   "seventh_day": {
+    "rule": "Employee permitted to work 7 days in one workweek: 1.5x for all hours on the 7th day, unless the employee does not work more than 40 hours that week; overtime paid for the same hours under another law or contract is credited.",
+    "source": "KRS 337.050"
+   },
+   "other": [
+    "Supervisors whose duties are principally directing other employees are excluded from the 7th-day rule."
+   ],
+   "state_law": "weekly 1.5x after 40; 7th day worked 1.5x when over 40 that week",
+   "sources": [
+    "KRS 337.050 (https://law.justia.com/codes/kentucky/chapter-337/section-337-050)",
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY",
+   "verify": []
+  },
+  "LA": {
+   "jurisdiction": "Louisiana",
+   "code": "LA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MA": {
+   "jurisdiction": "Massachusetts",
+   "code": "MA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MD": {
+   "jurisdiction": "Maryland",
+   "code": "MD",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "ME": {
+   "jurisdiction": "Maine",
+   "code": "ME",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MI": {
+   "jurisdiction": "Michigan",
+   "code": "MI",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MN": {
+   "jurisdiction": "Minnesota",
+   "code": "MN",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    "State law threshold is 48 hours a week; the FLSA 40-hour floor governs FLSA-covered employers (productions)."
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MO": {
+   "jurisdiction": "Missouri",
+   "code": "MO",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    "Seasonal amusement/recreation threshold (52 hours) not relevant to production."
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MP": {
+   "jurisdiction": "Northern Mariana Islands",
+   "code": "MP",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MS": {
+   "jurisdiction": "Mississippi",
+   "code": "MS",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "MT": {
+   "jurisdiction": "Montana",
+   "code": "MT",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "NC": {
+   "jurisdiction": "North Carolina",
+   "code": "NC",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    "Seasonal amusement/recreation threshold (45 hours) not relevant to production."
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "ND": {
+   "jurisdiction": "North Dakota",
+   "code": "ND",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "NE": {
+   "jurisdiction": "Nebraska",
+   "code": "NE",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "NH": {
+   "jurisdiction": "New Hampshire",
+   "code": "NH",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "NJ": {
+   "jurisdiction": "New Jersey",
+   "code": "NJ",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "NM": {
+   "jurisdiction": "New Mexico",
+   "code": "NM",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "NV": {
+   "jurisdiction": "Nevada",
+   "code": "NV",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "NRS 608.018"
+   },
+   "daily": [
+    {
+     "after": 8,
+     "factor": 1.5,
+     "condition": {
+      "regular_rate_below": "1.5 x Nevada minimum wage",
+      "value_2026_07_01": 18.0,
+      "period": "8 hours in any 24-hour period"
+     }
+    }
+   ],
+   "seventh_day": null,
+   "other": [
+    "Daily overtime applies only when the regular rate is under 1.5 x the state minimum wage ($18.00 from July 1 2026); at or above it, weekly only.",
+    "A mutual 4/10 schedule moves the daily trigger to 10."
+   ],
+   "state_law": "1.5x after 8 in 24 hours for rates under 1.5x minimum wage; 1.5x after 40 a week for all",
+   "sources": [
+    "NRS 608.018 (https://www.leg.state.nv.us/NRS/NRS-608.html#NRS608Sec018)",
+    "Nevada Labor Commissioner Annual Bulletin, Daily Overtime, effective July 1 2026 (https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20Annual%20Bulletin%20-%20Daily%20Overtime.pdf)"
+   ],
+   "status": "PRIMARY",
+   "verify": []
+  },
+  "NY": {
+   "jurisdiction": "New York",
+   "code": "NY",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    {
+     "kind": "spread_of_hours",
+     "rule": "One extra hour at the basic minimum wage on any day whose spread (start to end, meals and breaks included) exceeds 10 hours, or with a split shift; applies to employees paid at or near the minimum wage under 12 NYCRR 142 (Miscellaneous Industries).",
+     "source": "12 NYCRR 142-2.4 and 142-2.18 (NY DOL, Part 142 Minimum Wage Order for Miscellaneous Industries and Occupations, https://forms.labor.ny.gov/WP/CR142.pdf)",
+     "applies_when": "non-union rate <= NY minimum wage for the work region + 1.00"
+    }
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "OH": {
+   "jurisdiction": "Ohio",
+   "code": "OH",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "OK": {
+   "jurisdiction": "Oklahoma",
+   "code": "OK",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "OR": {
+   "jurisdiction": "Oregon",
+   "code": "OR",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    "Daily overtime after 10 hours applies only to specified manufacturing establishments; not production crew."
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "PA": {
+   "jurisdiction": "Pennsylvania",
+   "code": "PA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "PR": {
+   "jurisdiction": "Puerto Rico",
+   "code": "PR",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "Act 379-1948 as amended by Act 4-2017"
+   },
+   "daily": [
+    {
+     "after": 8,
+     "factor": 1.5,
+     "note": "hours over 8 in a calendar day"
+    }
+   ],
+   "seventh_day": {
+    "rule": "Hours worked on the statutory weekly day of rest (1 in every 6 working days): 1.5x",
+    "source": "Act 289-1946 One Day of Rest Act; Act 379 Sec. 4(d)"
+   },
+   "other": [
+    "Employees hired before Jan 26 2017 keep double time; production hires are new hires, so 1.5x.",
+    "An alternative weekly schedule can move the daily trigger to 10."
+   ],
+   "state_law": "1.5x after 8 a day and 40 a week; day of rest 1.5x",
+   "sources": [
+    "PR Act 379-1948 as amended (https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/379-1948.pdf)",
+    "PR Act 289-1946 One Day of Rest Act (https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/289-1946.pdf)",
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY",
+   "verify": []
+  },
+  "RI": {
+   "jurisdiction": "Rhode Island",
+   "code": "RI",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [
+    "Sunday/holiday premium (1.5x) under separate laws for retail and certain businesses; check before budgeting retail-location work days."
+   ],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "SC": {
+   "jurisdiction": "South Carolina",
+   "code": "SC",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "SD": {
+   "jurisdiction": "South Dakota",
+   "code": "SD",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "TN": {
+   "jurisdiction": "Tennessee",
+   "code": "TN",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "TX": {
+   "jurisdiction": "Texas",
+   "code": "TX",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "UT": {
+   "jurisdiction": "Utah",
+   "code": "UT",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "VA": {
+   "jurisdiction": "Virginia",
+   "code": "VA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "VI": {
+   "jurisdiction": "U.S. Virgin Islands",
+   "code": "VI",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "VI Code"
+   },
+   "daily": [
+    {
+     "after": 8,
+     "factor": 1.5
+    }
+   ],
+   "seventh_day": {
+    "rule": "Any hours on the 6th or 7th consecutive day: 1.5x"
+   },
+   "other": [],
+   "state_law": "1.5x after 8 a day, 40 a week, and on the 6th or 7th consecutive day",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": [
+    "Pull the VI Code section into the record."
+   ]
+  },
+  "VT": {
+   "jurisdiction": "Vermont",
+   "code": "VT",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "WA": {
+   "jurisdiction": "Washington",
+   "code": "WA",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "WI": {
+   "jurisdiction": "Wisconsin",
+   "code": "WI",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "WV": {
+   "jurisdiction": "West Virginia",
+   "code": "WV",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "weekly 40 at 1.5x; no daily overtime",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  },
+  "WY": {
+   "jurisdiction": "Wyoming",
+   "code": "WY",
+   "weekly": {
+    "after": 40,
+    "factor": 1.5,
+    "basis": "FLSA 29 U.S.C. 207(a): a film production is an enterprise in interstate commerce, so the federal 40-hour week is the floor in every jurisdiction"
+   },
+   "daily": [],
+   "seventh_day": null,
+   "other": [],
+   "state_law": "none: no state overtime provision listed; FLSA governs",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/minimum-wage/state (US DOL WHD, State Minimum Wage Laws, updated Nov 5 2026: Premium Pay After Designated Hours)"
+   ],
+   "status": "PRIMARY-SUMMARY",
+   "verify": []
+  }
+ },
+ "rulings": {
+  "date": "2026-12-20",
+  "by": "Brian",
+  "approved": [
+   "CO: no extra 15-hour minimum-wage hour until confirmed in COMPS #40 text.",
+   "NY spread of hours: applies only when the non-union rate is within $1.00 of the NY minimum wage for that region; otherwise excluded.",
+   "AK and VI: carried from the US DOL WHD table; statute text to be pulled.",
+   "Default hire types: crew = weekly hire; additionals = day player unless the schedule puts that position on 3+ days in one workweek, then weekly rule."
+  ]
+ },
+ "default_hire_type": {
+  "crew": "weekly",
+  "additionals": "day",
+  "additionals_weekly_when_days_in_week_at_least": 3
+ }
+}
