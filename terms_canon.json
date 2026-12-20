@@ -18786,6 +18786,50 @@
       "last_checked": "2026-12-19"
      },
      "notes": "3x after 15 consecutive hours applies to pictures commencing principal photography on or after 8/4/2024."
+    },
+    {
+     "term_id": "LOCAL871_2024.coordinators.poc_theatrical_rate_basis",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_basis",
+      "classifications": [
+       "Production Office Coordinator"
+      ],
+      "engagement": "weekly on call",
+      "rate": "NEGOTIATED",
+      "rule": "minimum weekly on-call rate subject to individual negotiation between employee and Producer"
+     },
+     "citation": "Local 871 Coordinators (Amendment) Agreement of 2018, Para. 11(a); unchanged by the 2024 IA Basic MOA 9.g, which moved only APOC and ADC on theatrical to hourly",
+     "status": "READ_FROM_BYTES",
+     "source_file": {
+      "file": "2018 Basic Agreement - Local 871.pdf (Production Office Coordinator, Assistant Production Office Coordinator, Art Department Coordinator Agreement)",
+      "url": "https://www.ialocal871.org/Portals/0/Contracts/2018%20Basic%20Agreement%20-%20Local%20871.pdf",
+      "sha256": "9e10a62db453ed99e8892ba975c96e74db0a41c426334127a7d133cc110ec2b4"
+     },
+     "pdf_page": 173,
+     "watch": {
+      "anchor": "11. MINIMUM WAGE SCALES (a) Production Office Coordinators employed on a television or theatrical motion picture",
+      "clause_hash": "sha256:0a567ebab0f685578a272ef29b961d67488a54836d35f68f33e6129c6880e1c8",
+      "hash_method": "pdf.js text, whitespace collapsed, 800 chars from anchor",
+      "last_checked": "2026-12-19"
+     },
+     "notes": "Public copy on ialocal871.org (not behind login). The 2024 Local 871 MOA added the 'Production Coordinator' title footnote to Para. 11; rate basis unchanged. Price POC at the producer's negotiated weekly rate."
     }
    ],
    "missing_base": "2018 Script Supervisors Agreement; 2018 Coordinators Amendment",
@@ -28514,6 +28558,16 @@
    "procurement": [
     "LOCAL871 POC theatrical: Coordinators Amendment Agreement Para. 11(a) (member login)"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "approved_by": "Brian (Rule 15, 12/20 9:22 AM ET: 'yes')",
+   "added_terms": 1,
+   "term_ids": [
+    "LOCAL871_2024.coordinators.poc_theatrical_rate_basis"
+   ],
+   "branch": "canon-review-procurement2-2026-12-19",
+   "procurement": []
   }
  ]
 }
