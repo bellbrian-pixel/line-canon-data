@@ -4114,6 +4114,518 @@
      "notes": "Read 2026-12-21. Chapter 296-125 was rewritten effective 2026-07-01 (WSR 26-11-048); the old Q-and-A sections (0200 to 0772) are repealed. No entertainment-specific hours remain in the WAC: the variance carries the theatrical schedule. Ask L&I what terms a theatrical variance normally grants."
     }
    ]
+  },
+  {
+   "agreement_id": "AK_DOLWD_MINORS_ENTERTAINMENT",
+   "name": "Alaska 8 AAC 05.300 to 05.340, children in the entertainment industry",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "AK",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "8 AAC 05.300 to 05.340"
+    }
+   },
+   "sources": [
+    {
+     "file": "aac.asp#8.05.300",
+     "url": "https://www.akleg.gov/basis/aac.asp#8.05.300",
+     "bytes": 11124,
+     "sha256": "c490597ab608936891e023f48efd36e446d8b5aad3b6f70f50cce0e13c53c43b",
+     "read_with": "built-in browser; text is loaded by script, so the byte sha is the page shell only; clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/Alaska Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "AK_DOLWD_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "'child' is under 18 and not emancipated (05.900(b)); 'entertainment industry' includes motion pictures in any format, TV, theater, modeling, photography, recording, publicity (05.900(a)(7))",
+      "earliest_start": "05:00 before a school day (05.320(a))",
+      "latest_before_school_day": "22:00; ages 8-17 to 24:00 with commissioner consent if the performance begins before 22:00 (05.320(a)-(b))",
+      "latest_before_non_school_day": "00:30 (05.320(a))",
+      "turnaround": "12 hours between dismissal and next call; 12 hours between dismissal and makeup or hair start next day; if school starts within 12 hours, schooling next day at the employer's place (05.320(f)-(g))",
+      "hours": [
+       {
+        "age": "birth-6 months",
+        "work_hours": "2 at place of employment; 20 minutes actual work"
+       },
+       {
+        "age": "6 months-2",
+        "work_hours": "4; 2 work"
+       },
+       {
+        "age": "2-6",
+        "work_hours": "6; 3 work"
+       },
+       {
+        "age": "6-9",
+        "work_hours": "8; 4 work (6 when school not in session); school days include 3 hours schooling"
+       },
+       {
+        "age": "9-16",
+        "work_hours": "9; 5 work (7 when school not in session); school days include 3 hours schooling"
+       },
+       {
+        "age": "16-17",
+        "work_hours": "10; 6 work (8 when school not in session); 3 hours schooling in a 10-hour school day if enrolled"
+       }
+      ],
+      "counts_as_work": "hours exclude one meal period, which may extend the day by 30 minutes at most; travel to and from location counts as time at the place of employment; makeup or hair at home by studio personnel counts as work (05.320(d)-(f))",
+      "teacher_ratio": "studio teacher (Type A Alaska certificate with endorsement, or home-state qualified for nonresidents) required birth to 16, and 16-17 when needed for education; 1 per 10 or fewer under 16, 1 per 20 on weekends, holidays and vacations; birth-6 weeks: 1 nurse and 1 teacher per 3; 6 weeks-6 months: 1 nurse and 1 teacher per 10 (05.315(a)-(b)); no studio teacher needed when work does not conflict with school, is near home, school or a fixed employer location, and poses no serious hazard, such as film or TV work under 24 hours total (05.315(f))",
+      "supervision": "parent, guardian or representative must stay with a child under 16 on set; parent access at all times; rest and play place; nursery for age 3 and under; under 6 months no lights over 100 foot-candles more than 30 seconds; emergency transport available; prompt return transport (05.330)",
+      "permits": "department permit for each job, applied for by parent or guardian and employer on department form, with proof of age and workers' comp proof; application includes dates, locations, max daily and weekly rehearsal and performance time, pay, role description with script excerpt; talent or casting agency may hold a provisional permit as employer of record and report job details within 72 hours (05.300)",
+      "waiver": "commissioner may alter or waive 05.320 on written request if compliance makes legal employment impossible and the child's health, supervision and education are protected (05.320(h))"
+     },
+     "citation": "8 AAC 05.300, 05.305, 05.310, 05.315, 05.320, 05.330, 05.340, 05.900",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "8 AAC 05.320. Hours of work.",
+      "clause_hash": "sha256:73438458c4c98f60141b3e92ee072aa247e53fea4e57c37034f0d13db23c9d3d",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "05.300": "sha256:88083ede376829220c420aec69ca9445067c0db16f07884b662457de55d87309",
+      "05.315": "sha256:c8fe678d58540a113eea228bfa1e3d362999b620f9e69532d1a549b9ac2cf19b",
+      "05.320": "sha256:73438458c4c98f60141b3e92ee072aa247e53fea4e57c37034f0d13db23c9d3d",
+      "05.330": "sha256:e8a9e24fb2288cbb8bc90cba88214b070edd129a0df567c3402d4c1d6f4bdba4",
+      "05.900(a)(7)": "sha256:4e2ba80215a6efa409ad3a404a3d1e0e2e91191ad800edae9ef3761aa48639e6"
+     },
+     "notes": "Read 2026-12-21 from the akleg.gov Alaska Administrative Code page (8 AAC 05). Statute AS 23.10.330 and 23.10.360 not read. Hours are time at the place of employment, with separate actual-work caps."
+    }
+   ]
+  },
+  {
+   "agreement_id": "FL_DBPR_MINORS_ENTERTAINMENT",
+   "name": "Florida Stat. 450.012, 450.021, 450.132 and FAC 61L-2.006, employment of minors by the entertainment industry",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "FL",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Fla. Stat. 450.132; FAC 61L-2.006"
+    }
+   },
+   "sources": [
+    {
+     "file": "0450.132.html",
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0450/Sections/0450.132.html",
+     "bytes": 21022,
+     "sha256": "db8dcffa492825692bed7adbd84c103bd2b99aee5fb35a83f82781ee94f19c3c",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Florida Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "0450.021.html",
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0450/Sections/0450.021.html",
+     "bytes": 20257,
+     "sha256": "d33e9467008a649d7f953d55de3e1a9d6b05f082f525fe52319e2a41dfe2d569",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Florida Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "61L-2.006.doc",
+     "url": "https://flrules.org/gateway/readFile.asp?sid=0&tid=2104044&type=1&file=61L-2.006.doc",
+     "bytes": 27648,
+     "sha256": "160608f7d6d5271162db0286956b981636ccc3b3946973abba6c50e77e7e82ad",
+     "pdf_dated": "effective 10/7/1993 (latest version per flrules.org)",
+     "read_with": "built-in browser; legacy Word .doc read as printable text runs (doc_ascii_text); byte sha stable; file not yet saved to Prodcution Standard Workspace/Florida Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "FL_DBPR_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "'minor' is 17 or younger, unless married, emancipated, armed forces, court-approved, or a high school graduate (450.012(3)); minors of any age may work in the entertainment industry (450.021(1)(b))",
+      "earliest_start": "07:00 (61L-2.006(5)(a))",
+      "latest_before_school_day": "23:30 (61L-2.006(5)(a)); rule does not split school and non-school nights",
+      "latest_before_non_school_day": "23:30 (61L-2.006(5)(a))",
+      "turnaround": "12 hours between dismissal on the last day of employment and return to regular school (61L-2.006(5)(e))",
+      "hours": [
+       {
+        "age": "under 2",
+        "work_hours": "4 at place of employment; under 6 months: lights over 100 foot-candles limited; 1 to under 2: 3 work"
+       },
+       {
+        "age": "2 to under 6",
+        "work_hours": "6 at place; 4 work"
+       },
+       {
+        "age": "6 to under 9",
+        "work_hours": "9 at place; 6 work"
+       },
+       {
+        "age": "9 to under 16",
+        "work_hours": "10 at place; 7 work"
+       },
+       {
+        "age": "16-17",
+        "work_hours": "10 at place"
+       }
+      ],
+      "meal": "hours exclude the meal period, which may extend the day by no more than 30 minutes (61L-2.006(5)(d)); no more than 6 consecutive days (5)(b)",
+      "counts_as_work": "rehearsals and learning or practicing the arts in contemplation of particular pictures or shows count as work (450.132(6))",
+      "state_rule": "children may be employed by the entertainment industry notwithstanding the child labor statutes, in work not found hazardous or detrimental (450.132(1)); the general hours in 450.081 are displaced by the rule's entertainment limits",
+      "permits": "Permit to Hire from DBPR before employing any minor in Florida, form DBPR FCL 1001, limited to the production schedule, max 1 year; notify the department of start date, days worked, location and end date; Final Report DBPR FCL 1003 after each production (450.132(3), (5); 61L-2.006(2))",
+      "other": "notify parent, guardian or chaperon of terms, activities, location and duration, producer and stunt coordinator; written parent authorization for emergency medical care before work; one Child Labor Coordinator per set, named to the department (61L-2.006(3)-(4))",
+      "waiver": "Partial Waiver from the department (61L-2.007, not read); after-the-fact partial waiver for an emergency extension if the department is notified the next working day (61L-2.006(5)(f))",
+      "teacher_ratio": "none read"
+     },
+     "citation": "Fla. Stat. 450.012, 450.021(1)(b), 450.132; FAC 61L-2.006",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "450.132 Employment of children by the entertainment industry",
+      "clause_hash": "sha256:5033f91457d4a39a28cb8f1f9c5828ab5fda392a21e918e219bf6c5be0daba09",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "450.132": "sha256:5033f91457d4a39a28cb8f1f9c5828ab5fda392a21e918e219bf6c5be0daba09",
+      "450.021": "sha256:c66d71e646f58dd48c89094b50cef153019665363876dfa4dfedaf04e7a0883b",
+      "61L-2.006(2) (doc_ascii_text)": "sha256:97cc2a93eabe0cd7f22f1e0c73093746d327d7890ff4e6d7d60d80dd841813fe",
+      "61L-2.006(5) (doc_ascii_text)": "sha256:41c4aad316d43bd8da16ece970109d1598428456d5dafb995aa0fb907f2e10f0",
+      "61L-2.006(5)(c) (doc_ascii_text)": "sha256:5fc3a6bece294be17fac61c23078c6eb90dbf9b99048401eb7f6b938735cfd17",
+      "61L-2.006(6) (doc_ascii_text)": "sha256:f609e8c198569f18a17fb20876c4d3776b5dc5114b1857dbdbc6d25da18bc0b7"
+     },
+     "notes": "Read 2026-12-21. The .doc text extraction dropped part of (5)(c)1.a-b (under 6 months and 6 months to 1 year limits); read those from the FAC PDF or the department before relying on infant limits. 61L-2.007 (partial waivers) not read."
+    }
+   ]
+  },
+  {
+   "agreement_id": "ID_DOL_MINORS_THEATRICAL",
+   "name": "Idaho Code 44-1301, 44-1304, 44-1306, child labor and theatrical employment",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "ID",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Idaho Code 44-1301 to 44-1308"
+    }
+   },
+   "sources": [
+    {
+     "file": "SECT44-1301",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH13/SECT44-1301/",
+     "bytes": 84763,
+     "read_with": "built-in browser; byte sha changes between fetches (WordPress page); clause hashes only; innerText renders section titles in capitals; file not yet saved to Prodcution Standard Workspace/Idaho Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "SECT44-1304",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH13/SECT44-1304/",
+     "bytes": 83900,
+     "read_with": "built-in browser; byte sha changes between fetches (WordPress page); clause hashes only; innerText renders section titles in capitals; file not yet saved to Prodcution Standard Workspace/Idaho Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "SECT44-1306",
+     "url": "https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH13/SECT44-1306/",
+     "bytes": 85208,
+     "read_with": "built-in browser; byte sha changes between fetches (WordPress page); clause hashes only; innerText renders section titles in capitals; file not yet saved to Prodcution Standard Workspace/Idaho Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "ID_DOL_MINORS_THEATRICAL.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16",
+      "earliest_start": "06:00 (44-1304; under 14 also 44-1301)",
+      "latest_before_school_day": "21:00 (44-1304)",
+      "latest_before_non_school_day": "21:00 (44-1304)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "9 a day; 54 a week, any gainful occupation (44-1304)"
+       }
+      ],
+      "school": "under 14 may not work in any business or service during public school hours where the child resides (44-1301); under 16 working during school hours must meet basic literacy requirements (44-1302)",
+      "state_rule": "misdemeanor to employ a child under 16 in singing, playing musical instruments, dancing, rope or wire walking, as a gymnast, acrobat, contortionist or rider, or any business or exhibition injurious to health or dangerous to life or limb; exception only for church, school or academy music (44-1306). Acting is not named",
+      "permits": "none; employers in listed establishments keep a record of names, ages and residences of 14-15 (44-1303)",
+      "open_question": "44-1306 (1907) bars under-16 singing and dancing in any place, with no film exception. A scripted song or dance by an under-16 actor may fall within it. DOL index says the section 'prohibits children under 16 from certain entertainment activities'. Brian to rule how the app should flag singing or dancing roles",
+      "teacher_ratio": "none"
+     },
+     "citation": "Idaho Code 44-1301, 44-1302, 44-1304, 44-1306",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "44-1306. PROHIBITION AGAINST THEATRICAL EMPLOYMENT OF CHILDREN",
+      "clause_hash": "sha256:b0e65526e62063cf0600f7a2dc316e059799e5005020c9d1f3cca31f000b6612",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "44-1301": "sha256:b5bd404980bc25b9e551af36b2f9ad0f703f4c2fbdbf50a0ab5a24c85d9914f5",
+      "44-1304": "sha256:20b98b09a5d3b19ad95b28471e9e8491833a0c0729e273dfa76cad29c21d90b9",
+      "44-1306": "sha256:b0e65526e62063cf0600f7a2dc316e059799e5005020c9d1f3cca31f000b6612"
+     },
+     "notes": "Read 2026-12-21. Sections 44-1301 to 44-1308 read. Hours limits in 44-1304 bind performers as written (SAG Sec. 50 is likely stricter on daily hours; Idaho's 21:00 limit may be stricter on time of day)."
+    }
+   ]
+  },
+  {
+   "agreement_id": "KS_KDOL_MINORS_ENTERTAINER_EXEMPT",
+   "name": "Kansas K.S.A. 38-614 to 38-622, minor child entertainers (exemption, infants, 15% set-aside)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "KS",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "K.S.A. 38-614 to 38-622"
+    }
+   },
+   "sources": [
+    {
+     "file": "038_006_0014.html",
+     "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_006_0014.html",
+     "bytes": 14256,
+     "sha256": "5ab63523381a90864869609f10ba50c76bbc7455f30ae7d6d73f0e98027d18b7",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Kansas Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "038_006_0015.html",
+     "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_006_0015.html",
+     "bytes": 13882,
+     "sha256": "07ab42e8924bbc44558d62c34c0c9cdf8c315cc4ca8dc0b70fad0cab6f335b7d",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Kansas Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "038_006_0016.html",
+     "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_006_0016.html",
+     "bytes": 13562,
+     "sha256": "e853c7fc417a93119321b04937b9abe8ba300afab05bac68e6c8fbf5c2b08c23",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Kansas Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "038_006_0020.html",
+     "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_006_0020.html",
+     "bytes": 25319,
+     "sha256": "005377793aad377c11d2459461100529f4a21605b779a60278646411714a9ac5",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Kansas Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "KS_KDOL_MINORS_ENTERTAINER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "children employed as actors or performers in motion pictures, theatrical, radio or TV productions are not 'employment' under the child labor article, except as 38-615 to 38-622 provide; the exempt work may not be done by a child attending school during public school hours where the child resides (38-614(7))",
+      "infants": "no infant under one month on any motion picture set or location without written certification from a board-certified pediatrician that the infant is at least 15 days old, full term, normal birth weight, and physically able to handle filmmaking (38-616)",
+      "trust": "for contracts for artistic or creative services (38-618), the employer sets aside 15% of gross earnings in a trust or savings plan: by court order if the contract is court approved (38-620(b)), or by statute if not submitted or approval denied (38-620(c)); deposit within 15 business days of receiving the trustee's statement or order, holding the 15% until then; casting agency is the employer for extras and background (38-618(d)); 'gross earnings' means $5,000 or more paid directly to the minor under the contract (38-615(c))",
+      "permits": "none",
+      "procurement": "any KDOL rules for minors on motion picture sets under 38-622; not read"
+     },
+     "citation": "K.S.A. 38-614(7), 38-615, 38-616, 38-618, 38-620, 38-621, 38-622",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "38-614. Activities not considered employment",
+      "clause_hash": "sha256:26afe41ff6a819ada8845edf79bd787bc226fcafc26316461106042a5ec1cab0",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "38-614": "sha256:26afe41ff6a819ada8845edf79bd787bc226fcafc26316461106042a5ec1cab0",
+      "38-615": "sha256:0d2ff169d33fa525109a6eb75be1615b28d437ba77d0b5af94964b731b0de11a",
+      "38-616": "sha256:1b91763a7c2ec7096faad6263815c177e44aa780ac117523effc6ed811128b2a",
+      "38-620": "sha256:ddd473b5fd2d2036bbc15a49847c05b4753d25567a27427b746b5c6ae48d4c22",
+      "38-620(c)": "sha256:e8d27711f48ac01a898643d8c8f659bb2834bdc87d65f7999495fd99ed948d7b"
+     },
+     "notes": "Read 2026-12-21. 38-617, 619, 621, 622 read, not hashed. The 15% set-aside is a payroll item; 38-615(c) as written defines gross earnings by a $5,000 floor. Exemption bars school-hours work for children attending school."
+    }
+   ]
+  },
+  {
+   "agreement_id": "NH_DOL_YOUTH_EMPLOYMENT",
+   "name": "New Hampshire RSA 276-A (Youth Employment Law), no performer provision",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NH",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "RSA 276-A"
+    }
+   },
+   "sources": [
+    {
+     "file": "276-A-mrg.htm",
+     "url": "https://gc.nh.gov/rsa/html/XXIII/276-A/276-A-mrg.htm",
+     "bytes": 19559,
+     "sha256": "b341e2a62aa85b2a7c4d020374b7a9ebb9c9c15ab8d5da6c08386a5d0d7f0b3d",
+     "read_with": "built-in browser; whole-chapter page; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/New Hampshire Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "NH_DOL_YOUTH_EMPLOYMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "'youth' is under 18 (276-A:3 II)",
+      "earliest_start": "under 16: 07:00 (276-A:4 IV)",
+      "latest_before_school_day": "under 16: 21:00 (276-A:4 IV)",
+      "latest_before_non_school_day": "under 16: 21:00 (276-A:4 IV)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "3 on school days; 23 in a school week; 8 on non-school days; 48 in vacation weeks (276-A:4 IV)"
+       },
+       {
+        "age": "16-17 enrolled",
+        "work_hours": "35 in a 5-day school week; 6 consecutive days or 48 a week in vacations (276-A:4 VI-VII)"
+       }
+      ],
+      "permits": "under 16: youth employment certificate unless working for parents or guardian, casual work, or farm labor (276-A:4 II); certificate from school principal or parent after satisfactory academic performance (276-A:5); 16-17: signed parent permission on file (276-A:4 VIII)",
+      "under_12": "no youth under 12 may be employed except for parents, grandparents or guardian, casual work, or newspaper delivery (276-A:4 V); 'casual work' is infrequent or brief, sporadic income, or not commonly an employer-employee relationship (276-A:3 VII)",
+      "open_question": "No performer exemption in RSA 276-A. As written, a child under 12 can act only as 'casual work', and the under-16 hours and 21:00 limit bind film work. DOL index says New Hampshire has no entertainment rule. Brian to rule whether a short film engagement is 'casual work' and how the app treats under-12 roles",
+      "teacher_ratio": "none"
+     },
+     "citation": "RSA 276-A:3, 276-A:4, 276-A:5",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "276-A:4 Prohibitions. –",
+      "clause_hash": "sha256:52eb8164f486d24e71f64a46b250883ac851e94e6fd5c956a0e7a48dde891d2d",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "276-A:3": "sha256:28ade3a436973d7b6cbd41351c12806e9494549a0acd53ab9f67aad683e267a8",
+      "276-A:4": "sha256:52eb8164f486d24e71f64a46b250883ac851e94e6fd5c956a0e7a48dde891d2d",
+      "276-A:4 IV": "sha256:ceabfae3a96fe439abf0119100b37dc654193fde2146fc82ca5848a8dc2e38e5"
+     },
+     "notes": "Read 2026-12-21. Whole chapter searched for actor, performer, theatrical, entertainment, motion picture, model: no hits. Lab administrative rules (Lab 1000) not read."
+    }
+   ]
   }
  ]
 }
