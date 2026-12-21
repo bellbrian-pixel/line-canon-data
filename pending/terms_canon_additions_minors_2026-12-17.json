@@ -1822,6 +1822,97 @@
      "notes": "Read 2026-12-21. pdf.js renders section numbers as '12 - 401'; anchors use that spacing. Page footers ('08/26/2025 09:50:46 AM') fall inside clause text. Procurement: Ark. Code 11-12-104 statute text. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "CO_CDLE_MINORS_PERFORMERS",
+   "name": "Colorado Youth Employment Opportunity Act, C.R.S. 8-12-104(2) and 8-12-105, actors, models and performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": "2025-01-01",
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "CO",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "C.R.S. 8-12"
+    }
+   },
+   "source": {
+    "file": "colorado_youth_employment_opportunity_act_crs_8-12-101_et_seq_2025.pdf",
+    "url": "https://cdle.colorado.gov/sites/cdle/files/colorado_youth_employment_opportunity_act_crs_8-12-101_et_seq_2025.pdf",
+    "pages": 10,
+    "bytes": 283788,
+    "sha256": "d75ec8241564f577b0d87a805100f088bd63a6fd4e7440d635f9a89ad8fa0be4",
+    "last_modified": "Wed, 29 Oct 2025 20:38:27 GMT",
+    "pdf_dated": "as effective January 1, 2025",
+    "issuer": "CDLE Division of Labor Standards and Statistics (agency publication of the statute; official C.R.S. Title 8 PDF on leg.colorado.gov not read)",
+    "read_on": "2026-12-21",
+    "read_with": "pdf.js 4.0.379 in the built-in browser; file not yet saved to Prodcution Standard Workspace/Colorado Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "CO_CDLE_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "exemption": "actors, models and performers are exempt only from the minimum age of 14 in 8-12-105(1) (8-12-104(2))",
+      "earliest_start": "under 16: 05:00 before a school day (8-12-105(3))",
+      "latest_before_school_day": "under 16: 21:30 (8-12-105(3)); see open question",
+      "latest_before_non_school_day": "no limit read",
+      "turnaround": "none read",
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "6 after school hours on a school-night day; 8 in 24 hours",
+        "week_hours": 40,
+        "note": "no work during school hours except under 8-12-113 (8-12-105(2), (4))"
+       },
+       {
+        "age": "16-17",
+        "work_hours": 8,
+        "week_hours": 40,
+        "note": "8-12-105(4) applies to all minors"
+       }
+      ],
+      "permits": "no work permit under Colorado law (CDLE)",
+      "director_exemption": "director may exempt an individual minor from any provision except 8-12-113 and 8-12-114 if in the minor's best interest; any employer, minor, parent or school official may request (8-12-104(3)-(4))",
+      "open_question": "8-12-105(3) bars under-16 work 9:30 PM to 5 AM 'except as authorized by section 8-12-104(2)', but 104(2) exempts performers only from 105(1). Does the curfew apply to performers? Brian to rule"
+     },
+     "citation": "C.R.S. 8-12-104(2)-(4), 8-12-105(1)-(4)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "(2) Any minor employed as an actor, model, or performer",
+      "clause_hash": "sha256:b7ee1da4a3e52a9d83c705fda61ec053a4e5157e56a93ec2f0f2005f7dd92325",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "8-12-104(2)": "sha256:b7ee1da4a3e52a9d83c705fda61ec053a4e5157e56a93ec2f0f2005f7dd92325",
+      "8-12-105": "sha256:b595071eaa68f3788d62eb4481f92485c028ca79a1e8fa146a96d30df10983d6",
+      "8-12-105(3)": "sha256:312f23a151606ded8f0dcfbea9848ed58bea9c74348a6bad0c8c2dc0457478a6"
+     },
+     "notes": "Read 2026-12-21. CDLE INFO #22 and fact sheet not used. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
