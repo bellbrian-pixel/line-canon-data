@@ -1913,6 +1913,79 @@
      "notes": "Read 2026-12-21. CDLE INFO #22 and fact sheet not used. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "DE_DOL_MINORS_PERFORMER_PERMIT",
+   "name": "Delaware 19 Del. C. 508, special permit for model, performer or entertainer",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "DE",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "19 Del. C. ch. 5"
+    }
+   },
+   "source": {
+    "file": "title19/c005/index.html",
+    "url": "https://delcode.delaware.gov/title19/c005/index.html",
+    "bytes": 31615,
+    "sha256": "9ab7183915c13195f100f0c1f5d57a7725509b598bc2724bee0d4077059246a3",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Delaware Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "DE_DOL_MINORS_PERFORMER_PERMIT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "state_rule": "no child under 16 may work for pay as a model, performer or entertainer on a stage or in any theatrical performance, exhibition or show, except under a Department of Labor permit for a limited period (508)",
+      "permits": "DOL special permit for each child under 16, limited period, issued on evidence presented (508(b))",
+      "general_limits_under_16": "506(d)-(e): 4 hrs on school days, 8 on non-school days, 18 a school week, 40 a non-school week, 6 days; 7 AM to 7 PM, 9 PM June 1 to Labor Day. 508 does not say whether these bind a permitted performer: Brian to rule",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "open_question": "whether 506(d)-(e) hours apply to a child working under a 508 permit; whether 508 covers film and TV ('theatrical performance or other exhibition or show')"
+     },
+     "citation": "19 Del. C. 506(d)-(e), 508",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "§ 508. Special permit for model, performer",
+      "clause_hash": "sha256:4db00749794582f797eeb90ffff4b821b456f593f9c804af463fd7266f7fe0d3",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "508": "sha256:4db00749794582f797eeb90ffff4b821b456f593f9c804af463fd7266f7fe0d3",
+      "506(d)": "sha256:2951f4ab157675b77e6509d16c5ae97dd217510abe0e6a5585d0934f4e722ecd"
+     },
+     "notes": "Read 2026-12-21. Procurement: Delaware DOL permit conditions (form or regulation) for 508."
+    }
+   ]
   }
  ]
 }
