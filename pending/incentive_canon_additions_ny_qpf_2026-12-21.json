@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "status": "PENDING BRIAN",
+    "target": "incentive_canon.json states[NY].programs[id=ny_production]",
+    "written": "2026-12-21",
+    "source_note": "Read from the live web pages, not from saved copies. Saved copies are a procurement item: once downloaded to Brian's hard drive, re-verify each clause against them and replace source_sha256 'pending'.",
+    "sources": [
+      {"id": "NY_TAX_LAW_24", "title": "N.Y. Tax Law Sec. 24, Empire State Film Production Credit", "url": "https://www.nysenate.gov/legislation/laws/TAX/24", "revision": "most recent revision 2025-07-11 per page", "source_sha256": "pending"},
+      {"id": "ESD_GUIDELINES_20250418", "title": "ESD NYS Film Tax Credit Program Guidelines with Appendix, 4/18/2025", "url": "https://esd.ny.gov/sites/default/files/media/document/Film_Credit_Guidelines_W_Appendix_20250418_0.pdf", "source_sha256": "pending", "caveat": "Still prints the ATL $500K per-person cap removed in the FY26 budget; check for a newer edition."},
+      {"id": "NYCRR_5_PART170", "title": "5 NYCRR Part 170, Empire State Film Production Tax Credit Program (ESD file film-regs-draft-031926-APPROVED-FINAL)", "url": "https://esd.ny.gov/sites/default/files/media/document/film-regs-draft-031926-APPROVED-FINAL.pdf", "source_sha256": "pending", "caveat": "Marked-up text; adoption/effective date not printed."}
+    ]
+  },
+  "add_to_ny_production": {
+    "facility_spend_test": {
+      "rule": "NY qualified production costs at a qualified film production facility (QPF), excluding post production, must equal or exceed 75% of production costs (excluding post) at any film production facility within and without the state.",
+      "mandatory": true,
+      "note": "Not an alternative to the $3M rule. Out-of-state facilities are de facto non-qualified and sit in the denominator.",
+      "citations": ["Tax Law 24(a)(2)(i)", "5 NYCRR 170.6(a)(6), (b)(7)", "Guidelines pp. 4, 25"]
+    },
+    "qpf_days_level2": {
+      "rule": "Level 2 (budget over $15M and/or public ownership): at least 10% of principal photography days at a NY QPF on sets built for the production. Upstate: any QPF; NYC: Level 2 QPF.",
+      "citations": ["Tax Law 24(a)(2)(ii)", "5 NYCRR 170.2(a), 170.6(a)(7), (b)(4)", "Guidelines p. 4"],
+      "note": "Already in canon as levels[level=2].qpf_rule; citations added."
+    },
+    "location_costs_rule": {
+      "rule": "If QPF facility spend is $3M or more, qualified NY pre-production, location and post-production costs count with no location-days minimum. If under $3M, costs outside a facility count only if NY shooting days outside a facility are at least 75% of all shooting days outside a facility, in and out of NY.",
+      "precondition": "facility_spend_test met",
+      "citations": ["Tax Law 24(a)(2)", "5 NYCRR 170.6(a)(12), (b)(9)", "Guidelines pp. 4-5, 24"]
+    },
+    "facility_costs": {
+      "includes": [
+        "Facility lease or licensing, including bundled stage costs (power, HVAC)",
+        "Construction and wrap days of sets at any facility: materials, crew salaries, meals, transportation",
+        "Camera roll days at the facility: set operations, crew salaries, equipment rentals, related costs",
+        "Other expenditures at the facility, e.g. production office rented at the facility"
+      ],
+      "citations": ["Guidelines pp. 21-22", "Tax Law 24(b)(2) (expenditures for film production facilities; set construction)", "5 NYCRR 170.2(aa)"]
+    },
+    "definitions": {
+      "film_production_facility": "A building and/or complex of buildings and improvements and associated back-lot facilities, containing at least one sound stage (Tax Law 24(b)(4); 5 NYCRR 170.2(p)).",
+      "qualified_film_production_facility": "In NY; at least one sound stage with a minimum of 7,000 sq ft of contiguous open production space; NYC facilities meet added standards; certified and listed by ESD (Tax Law 24(b)(5); 5 NYCRR 170.2(h); Guidelines pp. 5, 30).",
+      "sound_stage": "A large interior room or space providing a controlled environment for filming on sets built or assembled for the production (5 NYCRR 170.2(m); Guidelines p. 31)."
+    },
+    "unresolved": [
+      "LED volume / virtual production stage: not addressed by statute, guidelines or regs. In a building with a sound stage it is a film production facility; otherwise unaddressed. PROCUREMENT: MP/TV Office ruling (filmcredits@esd.ny.gov).",
+      "Set build at a scenic shop that is not a film production facility: not addressed. Flag."
+    ]
+  }
+}
