@@ -1100,6 +1100,82 @@
      "notes": "Read 2026-12-21 from palegis.us. Same presence/work chart as NY and IL but 16-17 capped at 6 work hours (NY 6 school day / 9 non-school). Open: 34 Pa. Code Ch. 11 Subch. A predates Act 151 and cites the repealed 1915 Child Labor Law; not used. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "CT_DOL_MINORS_THEATRICAL",
+   "name": "Connecticut Gen. Stat. 31-23, minors in the theatrical industry",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "CT",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "C.G.S. 31-23"
+    }
+   },
+   "source": {
+    "file": "chap_557.htm",
+    "url": "https://www.cga.ct.gov/current/pub/chap_557.htm",
+    "bytes": 629262,
+    "sha256": "245d85c566adb58e24a3a39a2fef446f3094e1ddf159727ba2c6c90f2fc8e395",
+    "last_modified": "Mon, 16 Mar 2026 17:40:28 GMT",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Connecticut Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "CT_DOL_MINORS_THEATRICAL.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "statute_as_written": "no minor under 16 may be employed or permitted to work in the theatrical industry; the Labor Commissioner's authorization in 31-23(a) covers only work-study and approved summer work-recreation programs (31-23(a))",
+      "discrepancy": "US DOL index (2023) says under 16 may work in the theatrical industry with the Labor Commissioner's authorization. Current text read 12/21 gives no general entertainment authorization. No other performer provision in chapter 557. Brian to rule; procurement: CT DOL guidance or practice on minor performers",
+      "hazardous": "no minor under 18 in occupations declared hazardous by DPH or the Labor Department (31-23(c))",
+      "permits": "certificate of age (statement of age / working paper) under 10-193 for every minor under 18, on file at the place of employment (31-23(d))",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "no state hours rule for performers read; 31-12 to 31-18 hours rules are for named establishment types. SAG Sec. 50 governs hours"
+     },
+     "citation": "C.G.S. 31-23(a), (c), (d)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "(a) No minor under sixteen years of age shall be employed or permitted to work in any manufacturing",
+      "clause_hash": "sha256:ca7f830afa13bde03b3ee832eb8651ec663fee30e6a49d3b9f593e1b8530945e",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "31-23(a)": "sha256:ca7f830afa13bde03b3ee832eb8651ec663fee30e6a49d3b9f593e1b8530945e",
+      "31-23(c)": "sha256:fecde45ece756b2bdd587801de3b28157d61663b7b610e2e3e4d51b44bf79c3c",
+      "31-23(d)": "sha256:6cee1492762dfa26743f3092d9a1ac1ab9d49ad6835f60babba1f4e171d30e69"
+     },
+     "notes": "Read 2026-12-21 from cga.ct.gov current chapter 557 (rev. 2026-03-16). Anchors searched from the last 'Sec. 31-23.' heading (skips the table of contents). Do not load this term into the app until Brian rules on the discrepancy."
+    }
+   ]
   }
  ]
 }
