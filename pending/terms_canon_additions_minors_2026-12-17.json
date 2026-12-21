@@ -2190,6 +2190,60 @@
      "notes": "Read 2026-12-21. Variance can take up to 60 days: plan Hawaii waivers early. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "IN_DOL_MINORS_ACTORS",
+   "name": "Indiana IC 22-2-18.1 (employment of minors), actors and performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "IN",
+    "follows_minor": {
+     "rule": "not read",
+     "citation": "IC 22-2-18.1 (not read)"
+    }
+   },
+   "source": {
+    "url": "https://iga.in.gov/laws/2025/ic/titles/22",
+    "read_on": null,
+    "note": "iga.in.gov is a JavaScript app; section text did not render for reading on 2026-12-21"
+   },
+   "terms": [
+    {
+     "term_id": "IN_DOL_MINORS_ACTORS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "procurement": "need official text of IC 22-2-18.1-2, -14 and -16 as in force now. A secondary site labels 22-2-18.1-14 'repealed effective 1/1/2025'; the DOL index (2023) still cites 14 and 16. Verify the current performer exemption and its conditions (education equivalent to full-time school for under 16, not in cabarets, etc.)",
+      "hours": []
+     },
+     "citation": "IC 22-2-18.1 (not read)",
+     "status": "SOURCE_NOT_READ",
+     "watch": null,
+     "clause_hashes": {},
+     "notes": "Do not load until read from the official source."
+    }
+   ]
   }
  ]
 }
