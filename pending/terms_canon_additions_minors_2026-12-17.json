@@ -8,7 +8,8 @@
   "html_text": "html_text: sha256 of UTF-8 visible page text (browser innerText), all whitespace runs collapsed to one space, starting at the first occurrence of the anchor, 800 characters",
   "pdfjs_text": "pdfjs_text: sha256 of UTF-8 text extracted with pdf.js 4.0.379 in the browser (page items joined by single spaces, pages by newline, then all whitespace runs collapsed to one space), starting at the LAST occurrence of the anchor (skips the table of contents), 800 characters. Used where the source PDF cannot reach pdftotext.",
   "docx_text": "docx_text: sha256 of UTF-8 text of word/document.xml read in the browser (w:t text concatenated within each w:p, paragraphs joined by newline, w:tab and other runs not emitted, then all whitespace runs collapsed to one space), starting at the LAST occurrence of the anchor (skips the table of contents), 800 characters. Used where the official source is a .docx.",
-  "html_page_text": "html_page_text: sha256 of UTF-8 visible page text (browser innerText) with all whitespace runs collapsed to one space, whole page. Recorded beside the raw byte sha for HTML statute pages."
+  "html_page_text": "html_page_text: sha256 of UTF-8 visible page text (browser innerText) with all whitespace runs collapsed to one space, whole page. Recorded beside the raw byte sha for HTML statute pages.",
+  "doc_ascii_text": "doc_ascii_text: sha256 of UTF-8 text from a legacy Word .doc file read in the browser: bytes kept where 32-126, CR or LF, other bytes as separators, runs of 21+ characters joined by single spaces, all whitespace runs collapsed to one space, starting at the first occurrence of the anchor, 800 characters. Used for FAC rules published only as .doc."
  },
  "add_to_existing": {},
  "new_agreements": [
@@ -4624,6 +4625,330 @@
       "276-A:4 IV": "sha256:ceabfae3a96fe439abf0119100b37dc654193fde2146fc82ca5848a8dc2e38e5"
      },
      "notes": "Read 2026-12-21. Whole chapter searched for actor, performer, theatrical, entertainment, motion picture, model: no hits. Lab administrative rules (Lab 1000) not read."
+    }
+   ]
+  },
+  {
+   "agreement_id": "ND_DOL_MINORS_THEATER_PERMIT",
+   "name": "North Dakota Century Code 34-07-01, 34-07-15, 34-07-17, minors in theaters and places of amusement",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "ND",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "N.D.C.C. ch. 34-07"
+    }
+   },
+   "sources": [
+    {
+     "file": "t34c07.pdf",
+     "url": "https://ndlegis.gov/cencode/t34c07.pdf",
+     "pages": 5,
+     "bytes": 91196,
+     "sha256": "fe970f14b0595db5aab21b6eeb199d9576a535238903124825f4800be12086d2",
+     "last_modified": "Thu, 09 Apr 2026 16:07:45 GMT",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; byte sha stable across two fetches; pdf.js renders section numbers as '34 - 07 - 17'; file not yet saved to Prodcution Standard Workspace/North Dakota Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "ND_DOL_MINORS_THEATER_PERMIT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16",
+      "earliest_start": "14-15: 07:00 (34-07-15)",
+      "latest_before_school_day": "14-15: 19:00; 21:00 June 1 through Labor Day (34-07-15)",
+      "latest_before_non_school_day": "same (34-07-15)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "14-15",
+        "work_hours": "3 on school days; 18 in a school week; 8 on non-school days; 40 in a non-school week (34-07-15)"
+       }
+      ],
+      "permits": "under 16 may act or perform in a theater or place of amusement with a permit from the parent or guardian and the labor commissioner, if the appearance will not be detrimental to morals, health, safety, welfare or education (34-07-17); 14-15 also need an employment certificate signed by parent or guardian (34-07-02, -05)",
+      "under_14": "34-07-01 bars under 14 from any occupation except farm labor, domestic service or work for a parent, guardian or grandparent, and from any work during public school hours",
+      "open_question": "34-07-17 names a theater or place of amusement, not a film set, and does not say it overrides the under-14 ban in 34-07-01 or the hours in 34-07-15. Brian to rule whether a commissioner permit lets an under-14 actor work on a North Dakota film set and whether 34-07-15 hours still bind",
+      "teacher_ratio": "none"
+     },
+     "citation": "N.D.C.C. 34-07-01, 34-07-02, 34-07-05, 34-07-15, 34-07-17",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "34 - 07 - 17. Permit to work in theater",
+      "clause_hash": "sha256:3b67941d450fd4a44531443b1cf50497065a9bef949d51cde62adbb1d4fbf882",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "34-07-01": "sha256:cb3601d1273c281f1b1fe3a68efbcfdc6ba04c807040baf4f8a68338d3bb6d00",
+      "34-07-15": "sha256:4ff8f2e9fa54011ddb9b458b193310507bd0965a6b569d12c48388fb7cb5cc0c",
+      "34-07-17": "sha256:3b67941d450fd4a44531443b1cf50497065a9bef949d51cde62adbb1d4fbf882"
+     },
+     "notes": "Read 2026-12-21. Anchors use pdf.js spacing, e.g. '34 - 07 - 17. Permit to work in theater'. Whole chapter read."
+    }
+   ]
+  },
+  {
+   "agreement_id": "SD_DLR_MINORS_PERFORMER_EXEMPT",
+   "name": "South Dakota SDCL 60-12-1, actors and performers exempt from hours",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "SD",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "SDCL ch. 60-12"
+    }
+   },
+   "sources": [
+    {
+     "file": "Statutes/60-12",
+     "url": "https://sdlegislature.gov/Statutes/60-12",
+     "bytes": 5982,
+     "sha256": "d039ba70c2333f256b1da1dd4a018b4f56c2484242aec13cc09b5ebf6fa0d7e7",
+     "read_with": "built-in browser; text loaded by script, byte sha is the page shell only; clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/South Dakota Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "SD_DLR_MINORS_PERFORMER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "the under-16 limits (4 hours on a school day, 20 a school week, 8 on a non-school day, 40 a non-school week, not after 22:00 before a school day) do not apply to children employed as actors or performers in motion pictures, theatrical, radio or TV productions (60-12-1)",
+      "other": "no child under 16 in any occupation dangerous to life, health or morals, and no exploitation (60-12-3); under-14 limits in 60-12-2 cover factories, workshops, mines and mercantile establishments only",
+      "permits": "none"
+     },
+     "citation": "SDCL 60-12-1, 60-12-2, 60-12-3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "60-12-1. Maximum hours for children under sixteen",
+      "clause_hash": "sha256:989d351d153a327a659ec3b32f4e2f41c3f1b7320df0053581f46f6c02e92e86",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "60-12-1": "sha256:989d351d153a327a659ec3b32f4e2f41c3f1b7320df0053581f46f6c02e92e86",
+      "60-12-2": "sha256:d11186f1baf5a1ba278db484019387c102f67e7aded02f428ae3092f3edda257"
+     },
+     "notes": "Read 2026-12-21 from the chapter page."
+    }
+   ]
+  },
+  {
+   "agreement_id": "VT_DOL_MINORS_PERFORMERS",
+   "name": "Vermont 21 V.S.A. 431, 432, 434, 436, 437, children employed as actors or performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "VT",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "21 V.S.A. ch. 5, subch. 3"
+    }
+   },
+   "sources": [
+    {
+     "file": "fullchapter/21/005",
+     "url": "https://legislature.vermont.gov/statutes/fullchapter/21/005",
+     "bytes": 374173,
+     "read_with": "built-in browser; whole-chapter page; byte sha changes between fetches; clause hashes only; site calls itself an unofficial copy of V.S.A.; file not yet saved to Prodcution Standard Workspace/Vermont Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "VT_DOL_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16",
+      "earliest_start": "07:00 (434(a)(3)); actors and performers may work past midnight with written parent and Commissioner consent (434(c)(1)); no exception stated for the morning limit",
+      "latest_before_school_day": "19:00, or 21:00 June 1 through Labor Day; actors and performers to or past midnight with written consent of parent or guardian and the Commissioner of Labor (434(a)(4), (c)(1))",
+      "latest_before_non_school_day": "same (434)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "8 a day; 6 days a week; 40 a week (434(a), 437(b)); on school days 3 hours and 18 a school week (434(b)); 434(c) is 'notwithstanding (a) and (b)' for actors, but 437(b) is not covered by it"
+       }
+      ],
+      "permits": "under 16: Commissioner certificate of eligibility deposited with the employer, except for work during vacations or before or after school (431); for actors and performers the physician certificate may be waived, and the Secretary of Education must approve the educational program during the employment, for no more than 90 days in the school year (432(a)(3)-(4)); under-14 ban does not apply to actors or performers (436(3))",
+      "open_question": "434(c) lifts 434(a) and (b) for actors with written consent but says only that they may work 'until midnight or after midnight'. Whether it also lifts the 8-hour day and 3-hour school-day caps, and whether the 40-hour cap in 437(b) still binds, is Brian's call",
+      "teacher_ratio": "none read"
+     },
+     "citation": "21 V.S.A. 431, 432(a)(3)-(4), 434, 436(3), 437(b)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "§ 434. Employment of children under 16 years of age (a)",
+      "clause_hash": "sha256:d47ec0275e2f5c3079838f7ab8d5240b3a0de73dba843b260acd0a1c70822bca",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "431": "sha256:1c08bad57b1a45baf6ab7866f3a8911517625d770d690f49b40e12b8b456527e",
+      "432": "sha256:3e2f8e9e8a91dbca39a9ff46c06d55ef4b598c5436dfe615227ec7fa356d9f25",
+      "434": "sha256:d47ec0275e2f5c3079838f7ab8d5240b3a0de73dba843b260acd0a1c70822bca",
+      "436": "sha256:c473c2426b7b16b97a95515bf1c67587fb3305854f79616d77c28c43b2f507c0",
+      "437": "sha256:d0700c6b89520e7ccd70a13ae2730866ed3dd8270e70fcdd10576ef67183ea6a"
+     },
+     "notes": "Read 2026-12-21. Anchors begin '§ 431. Age limit', '§ 432. Restrictions (a)', '§ 434. Employment of children under 16 years of age (a)'."
+    }
+   ]
+  },
+  {
+   "agreement_id": "WY_DWS_MINORS_GENERAL",
+   "name": "Wyoming Stat. 27-6-110, 27-6-111, 27-6-114, child labor (no performer exemption)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "WY",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "W.S. 27-6-107 to 27-6-114"
+    }
+   },
+   "sources": [
+    {
+     "file": "title27.pdf",
+     "url": "https://wyoleg.gov/statutes/compress/title27.pdf",
+     "pages": 270,
+     "bytes": 879358,
+     "sha256": "c131a406d44bf2e556500c4ca8de7ccc3c6334cdc4d02c5e31ceabc25293b47a",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; byte sha stable across two fetches; no last-modified header; file not yet saved to Prodcution Standard Workspace/Wyoming Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "WY_DWS_MINORS_GENERAL.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16",
+      "earliest_start": "05:00 (27-6-110(a))",
+      "latest_before_school_day": "22:00 (27-6-110(a))",
+      "latest_before_non_school_day": "24:00 (27-6-110(a))",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "8 in any 12-hour period, any gainful occupation except farm or domestic service (27-6-110(a))"
+       }
+      ],
+      "school": "an enrolled child under 16 may not work while that child's classes are in session (27-6-111); no performer exception",
+      "state_rule": "unlawful to employ a child under 16 as an actor or performer in a concert hall or room where alcohol is sold or given away, or in any place injurious to morals, health or safety (27-6-114(a)); no other performer rule",
+      "permits": "proof of age kept by employer (27-6-107, -108)",
+      "teacher_ratio": "none"
+     },
+     "citation": "W.S. 27-6-107, 27-6-108, 27-6-110, 27-6-111, 27-6-114",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "27 - 6 - 110. Children; hours of labor.",
+      "clause_hash": "sha256:52df248b89248b6ed6471a033655cc42b5adadfd423176b0b175961e66a51e48",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "27-6-110": "sha256:52df248b89248b6ed6471a033655cc42b5adadfd423176b0b175961e66a51e48",
+      "27-6-111": "sha256:b1e964077f72a50ab99efc58e76df5e2b26070823e230f9fd3a3e04c13fffadf",
+      "27-6-114": "sha256:2ad26ee8e0119857d241a8c928bd6e452c54f1a742c44525ad02195cd209d092"
+     },
+     "notes": "Read 2026-12-21 from the Title 27 PDF (pdfjs_text, anchors use '27 - 6 - 110' spacing). The general hours bind performers: 8 hours in 12 is stricter than SAG for older minors; the school-hours ban means shooting on school days needs the child not enrolled or classes not in session. DOL index wording ('minors of any age may perform') is not in the statute."
     }
    ]
   }
