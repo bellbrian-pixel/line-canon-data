@@ -1146,12 +1146,18 @@
    "CO: no extra 15-hour minimum-wage hour until confirmed in COMPS #40 text.",
    "NY spread of hours: applies only when the non-union rate is within $1.00 of the NY minimum wage for that region; otherwise excluded.",
    "AK and VI: carried from the US DOL WHD table; statute text to be pulled.",
-   "Default hire types: crew = weekly hire; additionals = day player unless the schedule puts that position on 3+ days in one workweek, then weekly rule."
+   "Default hire types: crew = weekly hire; additionals = day player unless the schedule puts that position on 3+ days in one workweek, then weekly rule.",
+   "Day-player budget lines (2026-12-21): a day player prices as one person, one day, daily bands of the work state then weekly overtime only past 40 hours that workweek. Where the schedule puts the position on 3+ days in one workweek, it prices on the weekly rule. Where the budget gives a day count with no weekly spread, price at the work state's daily bands with the FLSA daily fallback of 1.5x after 8 until the schedule shows the days."
   ]
  },
  "default_hire_type": {
   "crew": "weekly",
   "additionals": "day",
   "additionals_weekly_when_days_in_week_at_least": 3
+ },
+ "status": "canon",
+ "approved": {
+  "by": "Brian (Rule 15, 12/21 7:40 AM ET: '1. Yes')",
+  "date": "2026-12-21"
  }
 }
