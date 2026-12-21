@@ -28700,9 +28700,9 @@
   },
   {
    "date": "2026-12-20",
-   "pending_approval": true,
    "branch": "canon-review-cwa2024-2026-12-20",
-   "change": "CWA_PPA_2024 re-sourced to the full 2024 Agreement (sha b753c42e...); MLK Day added to holidays; meal and equipment steps; Parking Coordinator rate basis and Lead differential terms added"
+   "change": "CWA_PPA_2024 re-sourced to the full 2024 Agreement (sha b753c42e...); MLK Day added to holidays; meal and equipment steps; Parking Coordinator rate basis and Lead differential terms added",
+   "approved_by": "Brian (Rule 15, 12/21 4:36 AM ET: 'yes')"
   }
  ]
 }
