@@ -28589,6 +28589,398 @@
      "notes": "Figures checked against the PDF text 12/14 (hours by age, curfews, teacher trigger)."
     }
    ]
+  },
+  {
+   "agreement_id": "NJ_DOL_MINORS_THEATRICAL",
+   "name": "New Jersey child labor law, theatrical productions: N.J.S.A. 34:2-21.57 et seq. (P.L.1962, c.91, as amended)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NJ",
+    "follows_minor": {
+     "rule": "none found: NJ law applies to work in NJ",
+     "citation": "N.J.S.A. 34:2-21.57 et seq. (no extraterritorial clause read)"
+    }
+   },
+   "source": {
+    "url": "https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml",
+    "kind": "html",
+    "page_sha256": "2cc654817a94c54fdd8affda917987cab34ac35f194f08cac9784175f99ef278",
+    "read_on": "2026-12-17",
+    "note": "NJDOL page text of the statute as amended; NJDOL says the one-year permit process applies from 2026-08-01 (nj.gov/labor/myworkrights/worker-protections/workers_under_18/theatrical.shtml)."
+   },
+   "terms": [
+    {
+     "term_id": "NJ_DOL_MINORS_THEATRICAL.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [
+      {
+       "from": "2026-08-01",
+       "basis": "NJDOL permit process change date"
+      }
+     ],
+     "value": {
+      "kind": "minors_rules",
+      "teacher_trigger": "minor guaranteed 3 or more days: employer provides instruction time; credentialed teacher from the 3rd missed school day",
+      "instruction": "average at least 3 hrs per missed school day, weekly basis; extra time may carry over, max 10 hrs week to week, at the teacher's discretion",
+      "representative": "parent, guardian or designated representative: direct care and supervision at all times, including while living away from home",
+      "hours": [
+       {
+        "age": "15 days-6 months",
+        "work_minutes": 20,
+        "on_set_hours": 2
+       },
+       {
+        "age": "6 months-2",
+        "work_hours": 2,
+        "on_set_hours": 4
+       },
+       {
+        "age": "2-6",
+        "work_hours": 3,
+        "on_set_hours": 6
+       },
+       {
+        "age": "6-9",
+        "work_hours_school_day": 4,
+        "work_hours_non_school_day": 6,
+        "on_set_hours": 8
+       },
+       {
+        "age": "9-16",
+        "work_hours_school_day": 5,
+        "work_hours_non_school_day": 7,
+        "on_set_hours": 9
+       },
+       {
+        "age": "16-18",
+        "work_hours_school_day": 6,
+        "work_hours_non_school_day": 9,
+        "on_set_hours": 10
+       }
+      ],
+      "max_days": "not more than 6 days in any 7",
+      "earliest_start": "05:00",
+      "latest_before_school_day": "22:00",
+      "latest_before_non_school_day": "00:30",
+      "exposure": "no light over 100 fc for more than 30 s, 15 days-6 months; no atmospheric smoke 15 days-2 yrs; prohibited performances listed in 21.57(c)",
+      "permit": "employer: one-year permit to employ minors before any minor works; parent or guardian: one-year entertainment work permit per minor, valid across employers",
+      "waiver": "Commissioner may waive permit requirements and alter the hours of the day (not total hours) for productions of significant contribution (Motion Picture and TV Commission) or good cause",
+      "cba": "a CBA with stricter standards (SAG Sec. 50) may be followed; the statute is the floor"
+     },
+     "citation": "N.J.S.A. 34:2-21.57(c), 21.58(b)-(f), 21.59(a)-(b)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The daily working hours of minors shall be as follows",
+      "clause_hash": "sha256:d8d072588f432040bc07a283bfc7535e6040bb345776e9e942df3b88933977e2",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-17"
+     },
+     "clause_hashes": {
+      "21.57(c)": "sha256:836b485bb0bc3d38a28aebd4c2fec37a5f24524358bc1f72d7075f8e91f48971",
+      "21.58(b)": "sha256:7c6a50dbb3bfd6b7ffc78e5c4d1657068daf5f7d63d7f2e08c217dd52814aec3",
+      "21.58(c)": "sha256:d8d072588f432040bc07a283bfc7535e6040bb345776e9e942df3b88933977e2",
+      "21.58(d)": "sha256:f8aef8117333f7b48e1eaeb2ec7fd1d6369072fec72da617a5bbc9a02c500249",
+      "21.58(e)": "sha256:692208629d80108480355c6a18889462ffd2a6bd02cc1f552db4e096abd7d0f1",
+      "21.58(f)": "sha256:f9bc1f6b680791093064cdda9df2da3cc51fec5bb5d277d3fa57c81c34b2bd57",
+      "21.59(a)": "sha256:7b960c1fb33d34dacfcaf5c1a6bbac3d3a849383533f4b58f84a7207590eaff1",
+      "21.59(b)": "sha256:19b75abc6343c671354d9f3d0fef6f79811f2f582faac687dd91ac725a4e01f3"
+     },
+     "notes": "Read 2026-12-17 from the NJDOL statute page. N.J.A.C. 12:58 on the same page carries no theatrical hours rule. Compare with SAG Sec. 50 per age band (system tells the user where the state is stricter)."
+    }
+   ]
+  },
+  {
+   "agreement_id": "CA_DLSE_MINORS_ENTERTAINMENT",
+   "name": "California Code of Regulations, Title 8, Ch. 6, Subch. 2, Art. 1 (secs. 11750-11765), Employment of Minors in the Entertainment Industry",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "CA",
+    "also": "applies to CA resident minors taken out of state under contracts made in CA (11756)",
+    "follows_minor": {
+     "rule": "CA child labor law and these regulations apply to a California resident minor taken to work on location in another state, when employed by a California entertainment employer under contractual arrangements made in California; includes the studio teacher requirement",
+     "citation": "8 CCR 11756",
+     "pricing": "apply CA and the work state's law (and SAG Sec. 50) together; per age band use the most protective figure",
+     "brian_note": "Brian 12/17 9:00 AM: CA is the only state whose law follows the minor wherever they are taken (other states not yet checked against this)"
+    }
+   },
+   "source": {
+    "url": "https://www.dir.ca.gov/t8/11750.html",
+    "kind": "html",
+    "read_on": "2026-12-17",
+    "page_sha256": {
+     "11754": "e503ccb3252b8a3f2da328bc76d89959e03371024234bca333ca27aedd2d44be",
+     "11755.2": "23e58a87c89ee73ee6fc65108dbe3d8f576a4e68a1d4715c4d83e752463f7ca9",
+     "11757": "31cc2d6272732f87200b52deed9a3cb05d4cd59bf71783946cd3149250493b53",
+     "11759": "d73bbf9c2f76cfe27982c0642b5dcf74c4ed6b348143c40985b112bcb5169b35",
+     "11760": "73e3d6afe9b85dadb3f283e19f2857b7581f9aae644c7617f06690de75dd91a1",
+     "11761": "e53732ebe7c6e998fd45e9b06d15894256ed502305598fd4691cee87a4d2a939"
+    },
+    "authority": "Labor Code 1308.5 et seq., 1391, 1394-1398",
+    "also_read": [
+     {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1391",
+      "kind": "html",
+      "read_on": "2026-12-18",
+      "page_sha256": "b5ad515680e58c1fd36db80f585e6b64fc3739b150c269bcddb680d38f8a6674",
+      "as_amended": "Stats. 2017, Ch. 561, Sec. 165 (AB 1516)"
+     }
+    ]
+   },
+   "terms": [
+    {
+     "term_id": "CA_DLSE_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "teacher_trigger": "studio teacher on each call for minors 15 days to 16; 16-18 when required for education (11755.2)",
+      "teacher_ratio": "1 per 10 minors; 1 per 20 on Saturdays, Sundays, holidays and school vacation (ages 15 days-16)",
+      "infant_ratio": "15 days-6 weeks: 1 nurse and 1 studio teacher per 3 or fewer babies; 6 weeks-6 months: 1 nurse and 1 teacher per 10 (11760(a)(2))",
+      "representative": "parent or guardian within sight or sound at all times under 16 (11757); blanket permits 1 parent or guardian per 20 minors (11754)",
+      "hours": [
+       {
+        "age": "15 days-6 months",
+        "location_hours": 2,
+        "work_minutes": 20
+       },
+       {
+        "age": "6 months-2",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "2-6",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-9",
+        "location_hours": 8,
+        "work_hours_school_day": 4,
+        "work_hours_non_school_day": 6,
+        "school_hours": 3
+       },
+       {
+        "age": "9-16",
+        "location_hours": 9,
+        "work_hours_school_day": 5,
+        "work_hours_non_school_day": 7,
+        "school_hours": 3
+       },
+       {
+        "age": "16-18",
+        "location_hours": 10,
+        "work_hours_school_day": 6,
+        "work_hours_non_school_day": 8,
+        "school_hours": 3
+       }
+      ],
+      "meal": "hours exclude the meal; meal no longer than 1/2 hour (11761)",
+      "travel_counting": "studio-location travel counts as work time; on overnight location, daily travel from lodging up to 45 min each way with company transport does not count (11759)",
+      "turnaround": "12 hrs between dismissal and next call; if school starts sooner, schooled at the employer's place next day (11760(i)); 12 hrs before home make-up, none before 8:30 a.m. (11763)",
+      "infants": "under 6 months: one 2-hr work window, 9:30-11:30 or 14:30-16:30 (11764)",
+      "early_or_late": "work earlier or later than the law's hours only by Labor Commissioner permission, requested in writing 48 hrs ahead (11760(g))",
+      "permit": "employer Permit to Employ Minors; minor Entertainment Work Permit (6 months) (11751-11753)",
+      "curfew": {
+       "15_and_under": "not before 07:00 or after 19:00; until 21:00 from June 1 through Labor Day",
+       "16_17": "not before 05:00; not after 22:00 on any day preceding a school day; until 00:30 on an evening preceding a non-school day",
+       "school_day": "any day the minor must attend school 240 minutes or more",
+       "citation": "Labor Code 1391(a)(1), (a)(3), (b); 8 CCR 11760(g) references these hours",
+       "waiver": "emergency early or late work (e.g. night exteriors): written request to the Labor Commissioner at least 48 hours before; each request considered individually (8 CCR 11760(g))"
+      }
+     },
+     "citation": "8 CCR 11754, 11755.2, 11757, 11759, 11760, 11761, 11763, 11764; Labor Code 1391",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The amount of time minors are permitted at the place of employment within a twenty-four (24) hour period",
+      "clause_hash": "sha256:033ca08b5f24ca4a28356076720ba3101071e66165dd4e019cca07d8e53a583a",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-17"
+     },
+     "clause_hashes": {
+      "11754(e)": "sha256:b7370bb20dcf9ed3f0b452af97b6009f022a85e003a4e9bce76ee62ff4c8aed2",
+      "11755.2": "sha256:d66b2fc6c1ada34190843fa90871ba7a6555aa47c37f738b5cda23685f13a723",
+      "11757": "sha256:ac74bc7e5794c2c380e58fa2a8405dae920528fe9d274b680043da6df803c839",
+      "11759": "sha256:6feb87861ee10f191b06adb2e3db79b377fdf07715a0ff9f5b5480d13da76f99",
+      "11760": "sha256:033ca08b5f24ca4a28356076720ba3101071e66165dd4e019cca07d8e53a583a",
+      "11760(i)": "sha256:adca20df89e6584dd946c9d4a7168f9d1b44224d8fc54afda75e58e693ad1048",
+      "11761": "sha256:9478338b6111fd67b4c18610ecfd9856f2760b30e61cdef75b0fa7d7a833aa97",
+      "LC1391(a)(1)": "sha256:11d743f589cdcdb5a36392e14dfaf0e1806de541ad5a0fda36652f43cbc1c7eb",
+      "LC1391(a)(3)": "sha256:be08f685340bb4a6e034bbf31c4c262b3826c2f08624ee192bb389f1aed2bf67",
+      "11760(g)": "sha256:a9e3f2bbe324be0ed51cf1b5794f8429e40cd1ccba3cf0193597ce1bf01c23d8"
+     },
+     "notes": "Read 2026-12-17 from dir.ca.gov. Compare each band with SAG Sec. 50. 2026-12-18: CA time of day closed from Labor Code 1391 (procurement item resolved; Brian pointed to dir.ca.gov/dlse/entertainment-work-permit.htm, which links the Labor Code)."
+    }
+   ]
+  },
+  {
+   "agreement_id": "NY_DOL_CHILD_PERFORMERS",
+   "name": "New York 12 NYCRR Part 186, Child Performers (Labor Law Article 4-A)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NY",
+    "follows_minor": {
+     "rule": "none found: Part 186 applies to employment in New York State",
+     "citation": "12 NYCRR 186-1.2 (scope); no extraterritorial clause read"
+    }
+   },
+   "source": {
+    "file": "Part186.pdf",
+    "url": "https://forms.labor.ny.gov/WP/Part186.pdf",
+    "pages": 31,
+    "bytes": 287397,
+    "sha256": "5298c40da0af62837b087a90c80e1821ebbd11be8e5602701282f68ec2b8feb4",
+    "pdf_dated": "Part 186 (08/24)",
+    "read_on": "2026-12-18",
+    "read_with": "pdf.js in the built-in browser (approved by Brian 12/18 7:20 AM); file not yet saved to Prodcution Standard Workspace/New York Minors/",
+    "authority": "Labor Law Article 4-A"
+   },
+   "terms": [
+    {
+     "term_id": "NY_DOL_CHILD_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": "05:00",
+      "latest_before_school_day": "22:00 (outside live theater); 00:00 in live theater",
+      "latest_before_non_school_day": "00:30",
+      "turnaround": "at least 12 hours between dismissal and next required arrival",
+      "hours": [
+       {
+        "age": "15 days-6 months",
+        "location_hours": 2,
+        "work_minutes": 20
+       },
+       {
+        "age": "6 months-2",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "2-6",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-9",
+        "location_hours": 8,
+        "work_hours_school": 4,
+        "work_hours_non_school": 6,
+        "school_hours": 3
+       },
+       {
+        "age": "9-16",
+        "location_hours": 9,
+        "work_hours_school": 5,
+        "work_hours_non_school": 7,
+        "school_hours": 3
+       },
+       {
+        "age": "16-18",
+        "location_hours": 10,
+        "work_hours_school": 6,
+        "work_hours_non_school": 9,
+        "school_hours": 3
+       }
+      ],
+      "one_day_extension": "6 months-17: daily work and presence may rise up to 2 hours to finish a one-day assignment; no work the following day",
+      "after_school": "presence limit reduced by 3 hours on days the child worked after attending school",
+      "school_hours_release": "14-17 with school permission: up to 8 hours a day for up to 2 consecutive days",
+      "limits_follow_child": "limits apply to the child across all employers in a day",
+      "teacher_trigger": "from the 3rd day of missed instruction; from day 1 if guaranteed 3+ consecutive days (186-5.1(e)(4))",
+      "instruction": "average 3 hours per school day weekly; minimum 1 hour each school day; blocks of 20 minutes or more; banking above 3 hours, max 5 hours carried week to week",
+      "teacher_ratio": "1 per 10 children or fraction",
+      "responsible_person": "every child under 16: an adult 18+ within sight or sound all day (186-4.6)",
+      "infant_ratio": "15 days-6 weeks: 1 RN with pediatric experience and 1 responsible person per 3 babies; 6 weeks-6 months: 1 each per 10",
+      "permits": "Child Performer Permit (child, via parent) and Employer Certificate of Eligibility (186-3.1, 186-4.1); trust account required (186-3.5)",
+      "cba": "a collective bargaining agreement with more stringent standards may be followed (186-7.1)",
+      "waiver": "variance on written request for significant hardship, at least 2 business days before (186-8.1)"
+     },
+     "citation": "12 NYCRR 186-3.1, 186-4.6, 186-4.7, 186-5.1(e), 186-6.2, 186-7.1, 186-8.1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "186-6.2 Hours and days of work. (a)",
+      "clause_hash": "sha256:528ab3f5f7e45246b75fd45d1a50d2f0bd218179074fb339c8dfe767bdb35a67",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-18",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "186-6.2(a)": "sha256:528ab3f5f7e45246b75fd45d1a50d2f0bd218179074fb339c8dfe767bdb35a67",
+      "186-6.2(c)": "sha256:3b83611f0ade4135052c0a6f278d484f8794eddd917804c0bea5bf442c73369b",
+      "186-6.2(f)": "sha256:075f89bf50a6a4b6a4a71a15c982faaef176696a1ac569fbbd4dd8a1883476bb",
+      "186-6.2(h)": "sha256:a70f8cb5cd2c492eb2d728137189a9dc16423536e241f460f6d6d735bca31f7c",
+      "186-5.1(e)(4)": "sha256:bf1f4b4d3412665e3640465bbfcae2b5b56943cd1d54180aded282aec9259146",
+      "186-5.1(e)(8)": "sha256:bc45ce8d56392f612296a3b221325ad1e553e6eb246c94929164a3a7f134afff",
+      "186-4.6": "sha256:f1dc0a58ed08cc3b3510203ca76e53df73dcdf4d73cc96192721eaea7ea060f0",
+      "186-4.7": "sha256:e96df0b4015acc2f7d46a79ea8889be030fdc9af01a09f78bf00558d8e18ffff",
+      "186-7.1": "sha256:1be1eb57c2b7d273f43ed675f835ef40643c7b2f07610f59922f036b0c86b3ba",
+      "186-8.1": "sha256:47822780e0280562212524f5d1c7325b838f78926be1844cd7e01e3d3d09d9b2"
+     },
+     "notes": "Read 2026-12-18 from the Part 186 PDF (31 pages). Hours above are outside live theater; live theater rules in 186-6.2(b), (g). Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ],
  "hash_method": "sha256 of UTF-8 text: poppler pdftotext -layout output, all whitespace runs collapsed to one space, starting at the first occurrence of the anchor (matched after the same collapse), 800 characters",
@@ -28613,7 +29005,9 @@
  },
  "hash_method_variants": {
   "paymaster_page": "sha256 of UTF-8 text: poppler pdftotext -layout output, all whitespace runs collapsed to one space, starting at the first occurrence of the anchor at or after the start of the cited page (pages split on form feed) (matched after the same collapse), 800 characters",
-  "ocr": "sha256 of UTF-8 text: tesseract 300 dpi OCR of the cited page (scan, no text layer), all whitespace runs collapsed to one space, starting at the first occurrence of the anchor (matched after the same collapse), 800 characters"
+  "ocr": "sha256 of UTF-8 text: tesseract 300 dpi OCR of the cited page (scan, no text layer), all whitespace runs collapsed to one space, starting at the first occurrence of the anchor (matched after the same collapse), 800 characters",
+  "html_text": "html_text: sha256 of UTF-8 visible page text (browser innerText), all whitespace runs collapsed to one space, starting at the first occurrence of the anchor, 800 characters",
+  "pdfjs_text": "pdfjs_text: sha256 of UTF-8 text extracted with pdf.js 4.0.379 in the browser (page items joined by single spaces, pages by newline, then all whitespace runs collapsed to one space), starting at the LAST occurrence of the anchor (skips the table of contents), 800 characters. Used where the source PDF cannot reach pdftotext."
  },
  "schema_notes": {
   "inherits": "An agreement may list `inherits: [agreement_id]` and `wcsl_local_key`. resolveTerms returns the agreement's own rows plus the inherited agreement's rows whose applies.locals includes wcsl_local_key (or has no locals key) and whose applies.locals_excluded does not. Own rows beat inherited rows of the same topic and day_class.",
@@ -28703,6 +29097,17 @@
    "branch": "canon-review-cwa2024-2026-12-20",
    "change": "CWA_PPA_2024 re-sourced to the full 2024 Agreement (sha b753c42e...); MLK Day added to holidays; meal and equipment steps; Parking Coordinator rate basis and Lead differential terms added",
    "approved_by": "Brian (Rule 15, 12/21 4:36 AM ET: 'yes')"
+  },
+  {
+   "date": "2026-12-21",
+   "approved_by": "Brian (Rule 15, 12/21 4:36 AM ET: 'yes')",
+   "added_agreements": [
+    "NJ_DOL_MINORS_THEATRICAL",
+    "CA_DLSE_MINORS_ENTERTAINMENT",
+    "NY_DOL_CHILD_PERFORMERS"
+   ],
+   "branch": "canon-review-minors-2026-12-17",
+   "note": "NJ N.J.S.A. 34:2-21.57 to .59; CA 8 CCR 11750-11765 with Labor Code 1391 time of day; NY 12 NYCRR Part 186. hash variants html_text, pdfjs_text added"
   }
  ]
 }
