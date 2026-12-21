@@ -1251,6 +1251,117 @@
      "notes": "Read 2026-12-21. Open: G.S. 48A-11 to 48A-18 (minor performer contracts and court set-aside) and 13 NCAC 12 certificate rules not read."
     }
    ]
+  },
+  {
+   "agreement_id": "TX_TWC_CHILD_ACTORS",
+   "name": "Texas Labor Code Ch. 51 and 40 TAC Ch. 817 Subch. C, child actors under 14",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "TX",
+    "follows_minor": {
+     "rule": "none found: applies to employment in Texas",
+     "citation": "40 TAC 817.31(a)"
+    }
+   },
+   "sources": [
+    {
+     "file": "rules-chapter-817-child-labor-twc.pdf",
+     "url": "https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-817-child-labor-twc.pdf",
+     "pages": 12,
+     "bytes": 72926,
+     "sha256": "dd9e7e74cb5b5182aa6f27a02e94d557a3710afdb57d5bac74e0a69ab9fb2801",
+     "last_modified": "Mon, 30 Dec 2024 14:10:27 GMT",
+     "pdf_dated": "amended eff. 2024-12-30, 49 TexReg 10662",
+     "read_on": "2026-12-21",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; file not yet saved to Prodcution Standard Workspace/Texas Minors/"
+    },
+    {
+     "file": "LA.51.htm",
+     "url": "https://statutes.capitol.texas.gov/Docs/LA/htm/LA.51.htm",
+     "bytes": 250874,
+     "sha256": "dbfba8a96dc3cd584157ca66aaafdf67e0ed15dd5a0c8a58f3d4bd0f109fc646",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "TX_TWC_CHILD_ACTORS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 14: child actor rules (Subch. C). 14-15: Labor Code 51.013 hours plus federal rules adopted by 817.21. 16-17: federal rules adopted by 817.23 (no state hours limit read)",
+      "earliest_start": "under 14 and 14-15: 05:00 (51.013(b)); under 14 may work otherwise prohibited hours with parental consent (817.33(3))",
+      "latest_before_school_day": "22:00 for 14-15 enrolled in school (51.013(b)(1)); same for under 14 unless parent consents",
+      "latest_before_non_school_day": "00:00 (51.013(b)(2), (c))",
+      "turnaround": "under 14 working otherwise prohibited hours: 12 hours before working again for the same employer (817.33(3))",
+      "hours": [
+       {
+        "age": "under 14",
+        "work_hours": 8,
+        "week_hours": 48,
+        "note": "cap applies when working otherwise prohibited hours with parent consent (817.33(3))"
+       },
+       {
+        "age": "14-15",
+        "work_hours": 8,
+        "week_hours": 48,
+        "note": "51.013(a)"
+       }
+      ],
+      "permits": "Child Actor Authorization from TWC for every child under 14 before employment; parent signs; proof of age and photo; valid until age 14 (817.31). Extras under 14: no application if employer notifies TWC before work, gets parent written consent, notifies school principals, and files a post-production report within 10 days (817.32). Certificate of age available 14+ (51.022)",
+      "teacher": "Texas-certified tutor after 2 consecutive school days when school attendance is required (817.33(9))",
+      "parent": "parent may be present and within sight and sound at all times; parent supervises wardrobe, makeup and hair (817.33(6)-(8))",
+      "dressing_rooms": "not shared with an adult or a child of the opposite sex; suitable rest and play area (817.33(4)-(5))",
+      "school": "no employment that causes loss of class credit through unexcused absences (817.33(1))",
+      "trust": "not in Ch. 51; DOL index cites Family Code court set-aside; not read",
+      "penalty": "administrative penalty up to $10,000 per violation (817.34(c))"
+     },
+     "citation": "Tex. Labor Code 51.011, 51.012, 51.013, 51.022; 40 TAC 817.23, 817.31, 817.32, 817.33",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "§ 817.33. Limitations on Employment of Child Actors .",
+      "clause_hash": "sha256:4af962179eb1310ac693490a282a6eb5292973c06232f79c369ce475210c7023",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "817.31 (pdfjs_text)": "sha256:00e733305ec5cc86f7ba910c904926dcb7961b1ac8380b18b19923ae76bb2042",
+      "817.32 (pdfjs_text)": "sha256:a5bae541c52a82e3d8eba4e1948e65d3618b30654072b573097d925281cc99be",
+      "817.33 (pdfjs_text)": "sha256:4af962179eb1310ac693490a282a6eb5292973c06232f79c369ce475210c7023",
+      "817.33(3) (pdfjs_text)": "sha256:9459b45fed90d7878323d04e306279e11973516987a3847dcc25fcedbf24ba00",
+      "817.33(9) (pdfjs_text)": "sha256:2c70fc7f0ad511f795c78f5d1b98ad23435d9022b9c0ae62e59c124c21f60a75",
+      "817.23 (pdfjs_text)": "sha256:37885e1a0ec2cb117cf1bf8839785431222b3a8c78174405bcaf9b85d9120dc8",
+      "51.011 (html_text)": "sha256:7f69305f713f7d1eacb86a52d5675ddc158ec403bd5f38e90f00138f0c505438",
+      "51.012 (html_text)": "sha256:89ee534110544d2c1fa2e0ccdd570dd5f4e99e22bf389bfecb715952b7bf8f4a",
+      "51.013 (html_text)": "sha256:e82839380daf33f73054ce564dc0bf46f4ca69930a3f847bcaa00c1aef83d3c3",
+      "51.023 (html_text)": "sha256:5d3629e81392fb179e3eadba448a0ed623c4178633b61c6cc5168c7868d61c46"
+     },
+     "notes": "Read 2026-12-21. pdf.js splits small caps in this PDF ('S UBCHAPTER'); anchors use section headings as extracted. Texas has no presence chart by age; SAG Sec. 50 will govern most hour items. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
