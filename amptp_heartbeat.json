@@ -1,7 +1,7 @@
 {
   "watcher": "AMPTP Contracts",
   "watcher_version": "v5.1",
-  "generated_at": "2026-12-14",
-  "ran_at_utc": "2026-12-14T11:07:06.471Z",
+  "generated_at": "2026-12-21",
+  "ran_at_utc": "2026-12-21T11:07:28.810Z",
   "note": "Weekly heartbeat. Re-stamped every Monday run even when no new contracts are found."
 }
