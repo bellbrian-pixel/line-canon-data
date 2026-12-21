@@ -1576,6 +1576,135 @@
      "notes": "Read 2026-12-21. Hour limits are Department conditions on the 409.114 approval, not statute text. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "AZ_ICA_MINORS_PERFORMER_EXEMPT",
+   "name": "Arizona A.R.S. 23-235(A)(2), performer exemption with notice",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "AZ",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "A.R.S. 23-235(A)(2)"
+    }
+   },
+   "source": {
+    "file": "23/00235.htm",
+    "url": "https://www.azleg.gov/ars/23/00235.htm",
+    "bytes": 3193,
+    "sha256": "86851dfd74ca9253c00be042499667ba7ad882912abec583585351835d56a64b",
+    "page_text_sha256": "1b4a84e861e7a6131f694940533f107a44b6e92a44bd60908ab8aeb499dc70b2",
+    "page_text_variant": "html_page_text",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Arizona Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "AZ_ICA_MINORS_PERFORMER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "state_rule": "23-231, 23-232 and 23-233 (prohibited occupations and hours) do not apply to stars or performers in motion picture, theatrical, radio or television productions if, before production begins, the production company gives the Industrial Commission labor department the person's name and address, length, location and hours of employment and any other information it requires",
+      "permits": "pre-production notice to the Industrial Commission of Arizona, labor department",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items"
+     },
+     "citation": "A.R.S. 23-235(A)(2)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "2. Employed as stars or performers in motion picture",
+      "clause_hash": "sha256:530537522095db4407e6e70d026ee99731151cdbbfde4f8ba6a08521f183fb9f",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "23-235 (section)": "sha256:cf30ba46e3c207b5d22e178291dbbae09134fc3114dcc2049fd034c0a950e985",
+      "23-235(A)(2)": "sha256:530537522095db4407e6e70d026ee99731151cdbbfde4f8ba6a08521f183fb9f"
+     },
+     "notes": "Read 2026-12-21. 23-231 read in part (prohibited occupations under 18). Notice form and content per department not read."
+    }
+   ]
+  },
+  {
+   "agreement_id": "AL_DOW_MINORS_ACTORS",
+   "name": "Alabama Code 25-8-60, minors employed as actors or performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "AL",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Ala. Code 25-8-60 (not read)"
+    }
+   },
+   "source": {
+    "url": "https://alison.legislature.state.al.us/code-of-alabama?section=25-8-60",
+    "read_on": null,
+    "note": "unreachable 2026-12-21"
+   },
+   "terms": [
+    {
+     "term_id": "AL_DOW_MINORS_ACTORS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "procurement": "official text on alison.legislature.state.al.us did not load in the built-in browser on 12/21 (page load failed twice). Need the official 25-8-60 and 25-8-61 text. Do not use DOL index or secondary sites.",
+      "index_says": "written consent of the Alabama Film Office, the Department and the parent; production approved and coordinated by the Film Office (map only, unverified)",
+      "hours": []
+     },
+     "citation": "Ala. Code 25-8-60 (not read)",
+     "status": "SOURCE_NOT_READ",
+     "watch": null,
+     "clause_hashes": {},
+     "notes": "Do not load until read from the official source."
+    }
+   ]
   }
  ]
 }
