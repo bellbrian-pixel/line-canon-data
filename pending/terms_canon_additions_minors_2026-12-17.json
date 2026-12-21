@@ -1176,6 +1176,81 @@
      "notes": "Read 2026-12-21 from cga.ct.gov current chapter 557 (rev. 2026-03-16). Anchors searched from the last 'Sec. 31-23.' heading (skips the table of contents). Do not load this term into the app until Brian rules on the discrepancy."
     }
    ]
+  },
+  {
+   "agreement_id": "NC_DOL_YOUTH_PERFORMERS",
+   "name": "North Carolina G.S. 95-25.5, youth employment; performers exempt except certificate",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NC",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "G.S. 95-25.5"
+    }
+   },
+   "source": {
+    "file": "GS_95-25.5.html",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-25.5.html",
+    "bytes": 15769,
+    "sha256": "11e697f5098d4e665d4bdd06a04fa5f531aef78898ce96b0a5a35809b83ecca3",
+    "page_text_sha256": "52239a748fbc3e11cf6ed964949618ed21745ee6c546e8115815a9af3c24f60d",
+    "page_text_variant": "html_page_text",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/North Carolina Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "NC_DOL_YOUTH_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "state_rule": "models and actors or performers in motion pictures, theatrical, radio or television productions are exempt from every provision of 95-25.5 except the youth employment certificate (95-25.5(g))",
+      "permits": "youth employment certificate from the Commissioner of Labor for every youth under 18 (95-25.5(a))",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "no state hours, time of day, rest or teacher rule for performers; SAG Sec. 50 governs those items",
+      "trust": "G.S. 48A-13 lets a court require earnings be set aside (per DOL index); not read, not an employer default"
+     },
+     "citation": "G.S. 95-25.5(a), (g)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(g) Youths employed as models, or as actors",
+      "clause_hash": "sha256:49226c4ccea9a78c6031a99e0ff6f3ab337a8925dddc617f231286053f7c3d32",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "95-25.5(a)": "sha256:1438e5f383c12ba77d95970b1ebc6b79c21c8de22d04e8cadc70669e62e866d1",
+      "95-25.5(g)": "sha256:49226c4ccea9a78c6031a99e0ff6f3ab337a8925dddc617f231286053f7c3d32"
+     },
+     "notes": "Read 2026-12-21. Open: G.S. 48A-11 to 48A-18 (minor performer contracts and court set-aside) and 13 NCAC 12 certificate rules not read."
+    }
+   ]
   }
  ]
 }
