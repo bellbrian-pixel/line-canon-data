@@ -1986,6 +1986,101 @@
      "notes": "Read 2026-12-21. Procurement: Delaware DOL permit conditions (form or regulation) for 508."
     }
    ]
+  },
+  {
+   "agreement_id": "DC_MINORS_THEATRICAL_PERMIT",
+   "name": "District of Columbia Code 32-206, theatrical employment permits for minors under 18",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "DC",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "D.C. Code 32-206"
+    }
+   },
+   "source": {
+    "file": "sections/32-206",
+    "url": "https://code.dccouncil.gov/us/dc/council/code/sections/32-206",
+    "sha256": null,
+    "note": "page carries a 'Current through' banner that changes; clause hashes only. Section last modified 2021-10-18; code current through 2026-12-16 when read",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/District of Columbia Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "DC_MINORS_THEATRICAL_PERMIT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": "07:00",
+      "latest_before_school_day": "23:30",
+      "latest_before_non_school_day": "23:30",
+      "turnaround": "none read",
+      "hours": [
+       {
+        "age": "under 6 months",
+        "location_hours": 2,
+        "work_minutes": 20
+       },
+       {
+        "age": "6-30 months",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "30 months-7",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "8-17",
+        "note": "no presence chart in 32-206; 32-202 general hours not read"
+       }
+      ],
+      "hours_window": "within a 24-hour period (32-206(d))",
+      "infant_ratio": "1 LPN with substantial pediatric experience or pediatric nurse practitioner RN per 3 or fewer infants under 30 months (32-206(c))",
+      "live_limits": "2 live performances a day, 8 a week (32-206(c))",
+      "permits": "theatrical employment permit from the Board of Education for any minor under 18 in a motion picture, TV, radio, stage, recital, modeling or pro sports; parent (and agent) applies; issued if education, health and supervision are provided; Board may require the employer to fund them (32-206(a)-(b))",
+      "teacher_ratio": "none set; education provision is a permit condition (32-206(b))"
+     },
+     "citation": "D.C. Code 32-206(a)-(e)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(d) A theatrical employment permit shall limit the time",
+      "clause_hash": "sha256:40a2af85ada490081fc10039fafe44ec7f476ed7839da198b1524266ee50215a",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "32-206(a)": "sha256:1b68f754ec8c9371d65cbef81fd5f790704cd2846cbc27fbd72d4d5b70ded0f1",
+      "32-206(c)": "sha256:9c6dc4e504bf1fa854e8d765433a20406ca29c534895c59241ce15a5bc423254",
+      "32-206(d)": "sha256:40a2af85ada490081fc10039fafe44ec7f476ed7839da198b1524266ee50215a"
+     },
+     "notes": "Read 2026-12-21. The site asks readers not to scrape; the watcher should fetch this one section page, or use the site's bulk download. Open: 32-202 (hours for minors under 18) interplay with a 32-206 permit. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
