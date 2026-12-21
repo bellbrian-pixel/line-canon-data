@@ -2730,6 +2730,492 @@
      "notes": "Do not load until read."
     }
    ]
+  },
+  {
+   "agreement_id": "MD_DLI_MINORS_SPECIAL_PERMIT",
+   "name": "Maryland Labor and Employment 3-207, 3-210, 3-211, special permit for entertainers, models and performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MD",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Md. Code, Lab. & Empl. 3-201 to 3-216"
+    }
+   },
+   "sources": [
+    {
+     "file": "StatuteText gle 3-207",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-207",
+     "bytes": 63618,
+     "sha256": "e6e07cd9f2b6b3728c3ef2226b5c943bf43b23b2e3373a534d8db2acd18cccdf",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maryland Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "StatuteText gle 3-209",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-209",
+     "bytes": 62410,
+     "sha256": "04c78a8e984ffd4d5048bafc34644fd1829b248b75be54181637c8ceb1984cfa",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maryland Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "StatuteText gle 3-210",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-210",
+     "bytes": 63591,
+     "sha256": "0385fd90b9495f582295e6fc65d7a6074676bd5bcb046c3501932ab3966448f0",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maryland Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "StatuteText gle 3-211",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&enactments=false&section=3-211",
+     "bytes": 64903,
+     "sha256": "356eb1d3de84ff6baf5b7494fb2019db99810d54704c74c7837268a187277035",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maryland Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "MD_DLI_MINORS_SPECIAL_PERMIT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "any age under 18 (3-201, 3-207(a))",
+      "earliest_start": "under 16: 07:00 (3-211(a)(1)(i))",
+      "latest_before_school_day": "under 16: 20:00 day after Labor Day to day before Memorial Day; 21:00 Memorial Day to Labor Day (3-211(a)(1)(ii)-(iii)); statute does not split school and non-school nights",
+      "latest_before_non_school_day": "same as school day (3-211)",
+      "turnaround": "all minors: 8 consecutive hours free of school and work in a calendar day (3-210(a)(2)(ii))",
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "4 on a school day; 8 on a non-school day; 23 in a 5-day school week; 40 in a non-school week (3-211(a)(1)(iv))"
+       },
+       {
+        "age": "under 18",
+        "work_hours": "school plus work no more than 12 in a calendar day (3-210(a)(2)(i))"
+       }
+      ],
+      "meal": "no more than 5 consecutive hours without a 30-minute nonworking period, all minors (3-210(a)(1))",
+      "permits": "special permit from the Commissioner for a minor of any age as entertainer, model or performer; Commissioner's form; issued if not detrimental to health or welfare, adequately supervised, and education not neglected; notarized consent of parent and employer (3-207); no work without a permit (3-205); valid for the employer as specified (3-208)",
+      "waiver": "Commissioner may except 3-210(a)(2) (12-hour and 8-hour rest) and 3-211 (hours, time of day) with written parent consent, no hazard to health or welfare, and no impediment to graduation (3-210(b), 3-211(b))",
+      "teacher_ratio": "none read",
+      "procurement": "COMAR regulations for the special permit and application form, if any; not read"
+     },
+     "citation": "Md. Code, Lab. & Empl. 3-205, 3-207, 3-209, 3-210, 3-211",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "§3–207.",
+      "clause_hash": "sha256:ee00ba3b60f0798ebf311baa387f8974f896986ff6880ec72323d21bdfced4dc",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "3-207": "sha256:ee00ba3b60f0798ebf311baa387f8974f896986ff6880ec72323d21bdfced4dc",
+      "3-209": "sha256:fa5f3edf5cbcb559f7d6b389f7caa0bc2871a5eea1ba548abbd402d1071b2f08",
+      "3-210": "sha256:f5cdf9c8b620744614573b0b3c85aedca7110190e875d41d965615acfe14e8b1",
+      "3-211": "sha256:c1fdcfec3cc82d07fa8f84b6bf23dc9b0124202d1f854018cb377169c40d4830"
+     },
+     "notes": "Read 2026-12-21. Performers are not exempt from the hours sections; 3-203 exemptions do not name performers. Hours and time of day bind unless the Commissioner grants an exception."
+    }
+   ]
+  },
+  {
+   "agreement_id": "ME_BLS_MINORS_ACTORS",
+   "name": "Maine 26 M.R.S. 771, 773-A, 774, 775, employment of minors, theatrical and film actors",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "ME",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "26 M.R.S. 771 to 785"
+    }
+   },
+   "sources": [
+    {
+     "file": "title26sec771.html",
+     "url": "https://legislature.maine.gov/statutes/26/title26sec771.html",
+     "bytes": 10432,
+     "sha256": "c59c1092bff82b3f9460f47281378e2c90dc80081fd602b89011922b73d9893f",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maine Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "title26sec773-A.html",
+     "url": "https://legislature.maine.gov/statutes/26/title26sec773-A.html",
+     "bytes": 17143,
+     "sha256": "f9686951713763972be54f4d90c7b63cc6340d1d30cd53e9e4964303c9c99bcc",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maine Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "title26sec774.html",
+     "url": "https://legislature.maine.gov/statutes/26/title26sec774.html",
+     "bytes": 23562,
+     "sha256": "ba90a35e466b950d277575c9db31c2caaa479adb8b295bcd325f4d9897d95fd2",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maine Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "title26sec775.html",
+     "url": "https://legislature.maine.gov/statutes/26/title26sec775.html",
+     "bytes": 19522,
+     "sha256": "4334cc0d0e9cbf1adb2de7c466e77cd0d2a4f8122092e2dbf725c6f790c42b63",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Maine Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "ME_BLS_MINORS_ACTORS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 18; hours exemption and permit apply to under 16",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items once the 774(4) exemption applies",
+      "state_rule": "work as an employed or in-training theatrical or film actor is exempt from 774 (hours), provided a minor under 16 has been excused by the local superintendent of schools (774(4)); 16-17 may work as a theatrical or film actor (773-A(3)(B))",
+      "permits": "under 16: work permit signed by the superintendent of schools where the minor resides and issued by the Bureau of Labor Standards; valid only for the employer and positions listed (775(1), (3-A)); no actor exception in 775(6)",
+      "under_14": "771 bars a minor under 14 from all nonagricultural employment; no actor exception found in 771 to 785",
+      "under_16_other": "773-A(1) bars under 16 from any commercial place of amusement including a traveling show; 773-A(2) bars 14-15 from work that keeps the minor away from home overnight",
+      "open_question": "773 (the old actor provision) was repealed by PL 2017 c. 286. As written, 771 bars actors under 14 and 773-A(2) bars 14-15 from overnight distant locations. DOL index (2023) still cites 773 to 775. Brian to rule"
+     },
+     "citation": "26 M.R.S. 771, 773-A, 774(4), 775",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "4. Exemptions.",
+      "clause_hash": "sha256:d8783332cd16eb8a2b76feb056f05fdc5ef1fc6c1d6949a2de6210d10dc7de5e",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "771": "sha256:c8f884956292d81c3419def5a331782a1f36978f830a275f74ed16ee42eb3541",
+      "773-A(1)": "sha256:970c400e5dbb79c6763d1eaea42c06c4600bc23d96e1abd00ca02e0624a5ec10",
+      "773-A(3)": "sha256:97d44b0f0caaab8acbc3f0ad02d4c3c9b9f52f514aba7ecdd5f24f9be2413a42",
+      "774(2)": "sha256:6499526ceccf4c7962c32c28335a8b41c8c3acb49a3f349588eb0ec7bfea5db3",
+      "774(4)": "sha256:d8783332cd16eb8a2b76feb056f05fdc5ef1fc6c1d6949a2de6210d10dc7de5e",
+      "775(1)": "sha256:c6128c104c33644bda9cada24ac097a057e657f0e3e1dbc4add6c2ec3b2e8fe4",
+      "775(6)": "sha256:e41dfa6ae3b009fe948590aa02ace0860f3a802666b40acfaf2f48cb2f01a8c2"
+     },
+     "notes": "Read 2026-12-21. Sections searched for actor/performer/theatrical/film: 771 to 785. Only 773-A(3)(B) and 774(4) name actors."
+    }
+   ]
+  },
+  {
+   "agreement_id": "MN_DLI_MINORS_ACTORS",
+   "name": "Minnesota Stat. 181A.04, 181A.05, 181A.07, child labor standards, actors, models and performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MN",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Minn. Stat. 181A.01 to 181A.12"
+    }
+   },
+   "sources": [
+    {
+     "file": "181A.04",
+     "url": "https://www.revisor.mn.gov/statutes/cite/181A.04",
+     "bytes": 70573,
+     "sha256": "fd54d2d855b1e472dfdef938b9024cda6a30bab6ae432f52d8514fb022792327",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Minnesota Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "181A.05",
+     "url": "https://www.revisor.mn.gov/statutes/cite/181A.05",
+     "bytes": 64286,
+     "sha256": "45734715f2d07ccd2d6e2eff8a9784f152a67f6b1b9dfedd032c9f011d6a60a1",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Minnesota Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "181A.07",
+     "url": "https://www.revisor.mn.gov/statutes/cite/181A.07",
+     "bytes": 67770,
+     "sha256": "52f2078400fe02b7a7b5a5c471313a2b14ca27fbe5d27f06715d25a17477e2b5",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Minnesota Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "MN_DLI_MINORS_ACTORS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 18; actors exempt from the under-14 minimum age only (181A.07 subd 2)",
+      "earliest_start": "under 16: 07:00 (181A.04 subd 3); high school 16-17: actors exempt from the 05:00 school-day limit (subd 6(1) cites 181A.07 subd 2)",
+      "latest_before_school_day": "under 16: 21:00 any day (181A.04 subd 3); high school 16-17: actors exempt from the 23:00 limit (subd 6(1))",
+      "latest_before_non_school_day": "under 16: 21:00 (181A.04 subd 3)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "8 in any 24-hour period; 40 a week (181A.04 subd 4)"
+       }
+      ],
+      "school_hours": "under 16 may not work during school hours on school days except under an employment certificate (181A.04 subd 2); certificates under 181A.05 are only for ages 14-15, for a specific position and employer, with parent consent, from the school district superintendent",
+      "permits": "age certificate or proof of age kept by employer (181A.06); employment certificate for 14-15 during school hours (181A.05)",
+      "waiver": "commissioner may exempt an individual minor from any provision of 181A.01 to 181A.12 in the minor's best interest, under department rules; request by parent, school official or youth employment specialist (181A.07 subd 5, 6)",
+      "teacher_ratio": "none read",
+      "open_question": "no path in the statute for an actor under 14 to work during school hours except a commissioner exemption under subd 5",
+      "procurement": "Minnesota Rules ch. 5200 (child labor) provisions on commissioner exemptions; not read"
+     },
+     "citation": "Minn. Stat. 181A.04, 181A.05, 181A.06, 181A.07 subd 2 and 5",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Subd. 2.Entertainers and models.",
+      "clause_hash": "sha256:98eb12a4fa26163476cbbbb7af40e10eed6bd40860a44e2f40abee3d4211664b",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "181A.04 subd 1": "sha256:48a3de857992f76721a85e59aade1373ddfa0ace6dd7f18002c87982e297c39a",
+      "181A.04 subd 6": "sha256:e175f3d271329e6078e74f69f0a3307848e0181bb3622d9a7772004b635df78e",
+      "181A.05": "sha256:3eace21d0e7d1cbfedbf2b8d3f9c7442f17938344abfe9d634d99f34a64ffbc0",
+      "181A.07 subd 2": "sha256:98eb12a4fa26163476cbbbb7af40e10eed6bd40860a44e2f40abee3d4211664b",
+      "181A.07 subd 5": "sha256:ebd645d246de22aa87998da64746cc3a9f1827aba2079647e7a99a2a18f5e334"
+     },
+     "notes": "Read 2026-12-21. 181A.06 read, not hashed. The DOL index says the commissioner may waive hours; the statute route is subd 5 individual exemptions."
+    }
+   ]
+  },
+  {
+   "agreement_id": "MO_DOLIR_MINORS_ENTERTAINMENT",
+   "name": "Missouri RSMo 294.022 and 294.030, children in the entertainment industry",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MO",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "RSMo 294.011 to 294.135"
+    }
+   },
+   "sources": [
+    {
+     "file": "OneSection 294.022",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=294.022",
+     "bytes": 34349,
+     "read_with": "built-in browser; byte sha changes every fetch (ASP.NET page); clause hashes only; file not yet saved to Prodcution Standard Workspace/Missouri Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "OneSection 294.030",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=294.030",
+     "bytes": 32018,
+     "read_with": "built-in browser; byte sha changes every fetch (ASP.NET page); clause hashes only; file not yet saved to Prodcution Standard Workspace/Missouri Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "OneSection 294.021",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=294.021",
+     "bytes": 28221,
+     "read_with": "built-in browser; byte sha changes every fetch (ASP.NET page); clause hashes only; file not yet saved to Prodcution Standard Workspace/Missouri Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "OneSection 294.011",
+     "url": "https://revisor.mo.gov/main/OneSection.aspx?section=294.011",
+     "read_with": "built-in browser; read, not hashed",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "MO_DOLIR_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "'child' means under 16 (294.011(1)); no entertainment rules for 16-17",
+      "earliest_start": "07:00 (294.030.1), waivable by the director for 294.022 employment",
+      "latest_before_school_day": "19:00 Labor Day to June 1; 21:00 June 1 to Labor Day (294.030.2); statute does not split school and non-school nights; waivable",
+      "latest_before_non_school_day": "same (294.030.2)",
+      "turnaround": "12-hour rest at the end of the work day before the next day of the same employment (294.022.6)",
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "3 on a school day; 8 on a non-school day; 6 days or 40 hours a week (294.030.1); waivable by the director in writing for 294.022 employment"
+       }
+      ],
+      "meal": "meal period 30 to 60 minutes, excluded from hours; no more than 5.5 hours at the place of employment without a meal break; 15-minute rest after each 2 hours of continuous work (294.022.5-.6)",
+      "counts_as_work": "rehearsals and learning or practicing the arts under the direction of the studio count as work time; rest breaks count; meal breaks do not (294.022.8)",
+      "supervision": "parent, guardian or written designee present at all times at the place of employment (294.022.3); employer names one welfare coordinator per set (294.022.4); place to rest or play (294.022.7)",
+      "safety": "no clear and present danger; dangerous animals only with a qualified trainer present; stunts need prior consultation and written parent consent for hazardous activity, with emergency medical person and transport on hand; no work near explosives or unguarded moving equipment, aircraft, vessels, blades or propellers (294.022.9-.12)",
+      "permits": "entertainment work permit from the Division of Labor Standards director for every child under 16, generally 12 months, renewable at next birthday; needs proof of age and written parent consent; employer keeps a written statement of nature and projected duration on file (294.022.1(3), .2)",
+      "school": "permit does not excuse school absence (294.022.13)",
+      "waiver": "director may waive 294.030.1 and .2 in full or part, in writing to the employer, only for 294.022 employment",
+      "teacher_ratio": "none read"
+     },
+     "citation": "RSMo 294.011, 294.021, 294.022, 294.030",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "294.022. Employment in entertainment industry",
+      "clause_hash": "sha256:f8e0d0823dc520d48fe04b3c6632b4445bbb69d74c04c9ec599c3fb4e4bbd6c9",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "294.022(1)": "sha256:f8e0d0823dc520d48fe04b3c6632b4445bbb69d74c04c9ec599c3fb4e4bbd6c9",
+      "294.022(5)": "sha256:aef97a61937e8dd753a0aa92f13a4a050ebf5fb56f2d11716be00c2711de8933",
+      "294.022(8)": "sha256:3e169943ee5adb4d3fa4806be4051c63b5b55367712ef065c8fee1ef87920189",
+      "294.030": "sha256:b65355b96e828d99edf520bee65faea2fae83f3b37149d25535a7e7e0db9a654",
+      "294.021": "sha256:171c58cc62800345d588567b4c62f79850b58d589da1089771e6c848a09ac431"
+     },
+     "notes": "Read 2026-12-21. revisor.mo.gov byte sha changes every fetch: clause hashes only. 294.021 under-14 ban yields to 'as provided in this chapter'; 294.022 covers any child under 16."
+    }
+   ]
+  },
+  {
+   "agreement_id": "MS_MDES_MINORS_NO_ENTERTAINMENT_RULE",
+   "name": "Mississippi Code 71-1-17 to 71-1-31, child labor (mills, canneries, workshops, factories)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MS",
+    "follows_minor": {
+     "rule": "not read",
+     "citation": "Miss. Code 71-1-17 (not read)"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://law.justia.com/codes/mississippi/title-71/chapter-1/",
+     "read_on": null,
+     "note": "Justia is not a source. The official Mississippi Code is published through LexisNexis public access; not opened in the built-in browser on 2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "MS_MDES_MINORS_NO_ENTERTAINMENT_RULE.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs if no state entertainment rule is confirmed",
+      "lead": "DOL index (2023): no entertainment permit, no rule. Secondary copies show 71-1-17, -19, -21 apply only to mills, canneries, workshops, factories and manufacturing establishments",
+      "procurement": "official text of Miss. Code 71-1-17 to 71-1-31 from the state's official code publisher"
+     },
+     "citation": "Miss. Code 71-1-17 to 71-1-31 (not read)",
+     "status": "SOURCE_NOT_READ",
+     "watch": null,
+     "clause_hashes": {},
+     "notes": "Do not load until read from the official source. Same handling as TN."
+    }
+   ]
   }
  ]
 }
