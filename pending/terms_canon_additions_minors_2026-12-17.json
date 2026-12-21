@@ -1436,6 +1436,146 @@
      "notes": "Read 2026-12-21. DOL index row for Ohio describes 4109.06(A)(4) (unpaid charity performances), not the paid-performer exemption in (A)(3)."
     }
    ]
+  },
+  {
+   "agreement_id": "MI_LEO_PERFORMING_ARTS",
+   "name": "Michigan Youth Employment Standards Act s.14 (MCL 409.114) and LEO Performing Arts Authorization (WHD-9407)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MI",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "MCL 409.114"
+    }
+   },
+   "sources": [
+    {
+     "file": "WHD_9407_performingarts_AUTH_DEV_TDS_EDITS.pdf",
+     "url": "https://www.michigan.gov/documents/leo/WHD_9407_performingarts_AUTH_DEV_TDS_EDITS_674947_7.pdf",
+     "pages": 2,
+     "bytes": 160046,
+     "sha256": "0826fb5b6b2fafffbfa05d5c4deb3f4c6c6fb95759418642cd72c594dfd8fa54",
+     "last_modified": "Thu, 14 Mar 2024 12:46:08 GMT",
+     "pdf_dated": "WHD-9407 Rev: 3/24",
+     "read_on": "2026-12-21",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; redirects to michigan.gov/-/media/.../WHD_9407_performingarts_AUTH_DEV_TDS_EDITS.pdf; file not yet saved to Prodcution Standard Workspace/Michigan Minors/"
+    },
+    {
+     "file": "MCL-409-114.pdf",
+     "url": "https://www.legislature.mi.gov/documents/mcl/pdf/MCL-409-114.pdf",
+     "pages": 1,
+     "bytes": 17296,
+     "sha256": "d7147e5d74533edde25c589b40be4ed052137e673077d260068d5202784456c4",
+     "note": "re-rendered daily ('Rendered Sunday, December 20, 2026'); file sha will drift; use clause hash",
+     "read_on": "2026-12-21",
+     "read_with": "pdf.js 4.0.379 in the built-in browser"
+    },
+    {
+     "file": "performing-arts-authorization",
+     "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/performing-arts-authorization",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; clause hash only"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "MI_LEO_PERFORMING_ARTS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "statute": "the Act does not prevent employment in a performance by a performing arts organization with a Department letter of approval, issued only if not detrimental, adequately supervised and education not neglected (MCL 409.114)",
+      "earliest_start": "06:00 (6 months and older); infants 15 days-5 months only 9:30 AM to 4:30 PM",
+      "latest_before_school_day": "6 months-1: 19:00; 2-5: 21:00; 6-15: 22:30; 16-17: 23:30 (later only with Department approval)",
+      "latest_before_non_school_day": "6 months-1: 19:00; 2-5: 21:00; 6-13: 22:30; 14-17: 00:30",
+      "turnaround": "none read",
+      "hours": [
+       {
+        "age": "15 days-5 months",
+        "location_hours": 2,
+        "work_minutes": 20,
+        "note": "no light over 100 foot-candles for more than 30 seconds; nurse per 3 infants 15 days-5 weeks, per 10 infants 6 weeks-5 months; parent always present"
+       },
+       {
+        "age": "6 months-1",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "2-5",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-8",
+        "location_hours": 8,
+        "work_hours_school": 4,
+        "work_hours_non_school": 6
+       },
+       {
+        "age": "9-13",
+        "location_hours": 9,
+        "work_hours_school": 5,
+        "work_hours_non_school": 7
+       },
+       {
+        "age": "14-15",
+        "location_hours": 10,
+        "work_hours": 10
+       },
+       {
+        "age": "16-17",
+        "location_hours": 10,
+        "work_hours": 10
+       }
+      ],
+      "all_ages": "adult supervision at all times; 30-minute meal or rest after no more than 5 continuous hours; 6 days a week max; 48 hours a week max (items 1-4, 12)",
+      "permits": "approved Performing Arts Authorization for every minor 15 days to 17 years before any rehearsal or performance; written parent permission; workers' comp certificates from company, payroll company and production company; filed at least 10 days ahead (LEO page) or 10 business days (form); kept on site with posting requirements",
+      "gaps": "form lists 6 months-1 year then 2-5 years: no limits stated for ages 1 to 2. Form is Rev. 3/24, before 2024 PA 196 (eff. 2025-04-02). LEO page says 10 days, form says 10 business days. Brian to rule on all three",
+      "teacher_ratio": "none read"
+     },
+     "citation": "MCL 409.114; LEO WHD-9407 Restrictions items 1-12 (Rev. 3/24)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "RESTRICTIONS FOR EMPLOYMENT OF MINORS BY PERFORMING ARTS",
+      "clause_hash": "sha256:9dd261bfa23c59c26a790b79f2868a225431d6bb4ca7d8173ce291b45d3e3b94",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "WHD-9407 items 1-5 (pdfjs_text)": "sha256:9dd261bfa23c59c26a790b79f2868a225431d6bb4ca7d8173ce291b45d3e3b94",
+      "WHD-9407 item 6": "sha256:6c01fe812eb05a6d2a9503aa478e5aacfe359e7974a1f9471ed8104f1ace1964",
+      "WHD-9407 item 9": "sha256:4cc32ae55529db2d286b4a2e94ca925fb53afecbfa31655c1eed495e1974d86f",
+      "WHD-9407 item 11": "sha256:5e7ff716dfc0335eecaafd070f381314f8334d385d6092387c80a656c69d5ef1",
+      "WHD-9407 item 12": "sha256:7f409613cc15690e8c7874dc57b48d4488e7fbab242252f3e28af207d4ea3cd1",
+      "WHD-9407 10 business days": "sha256:7db86c5403b071f1766c1483606031846cb5732a81ae17fa5c3558a3a5aa78ac",
+      "MCL 409.114 Sec. 14 (pdfjs_text)": "sha256:6b30372203377319119b5b739344827a803db271b3cf6e131645cf8bb0e78122",
+      "LEO page (html_text)": "sha256:8687ceed77d13f7c013c0cfbb733d9d62345fcaa6468d5bad696086a3e2c1314"
+     },
+     "notes": "Read 2026-12-21. Hour limits are Department conditions on the 409.114 approval, not statute text. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
