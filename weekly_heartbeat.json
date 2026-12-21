@@ -1,11 +1,13 @@
 {
  "schema": "weekly_heartbeat/1",
- "generated_at": "2026-12-14",
- "started": "2026-12-14T11:47:54.319Z",
- "ok": true,
- "failed": [],
+ "generated_at": "2026-12-21",
+ "started": "2026-12-21T11:47:54.827Z",
+ "ok": false,
+ "failed": [
+  "rates"
+ ],
  "steps": {
-  "rates": "OK",
+  "rates": "FAILED: GATE 2 FAILED — generated 314 rows, reference has 315.",
   "archive": "OK",
   "termspublish": "OK",
   "termswatch": "OK"
