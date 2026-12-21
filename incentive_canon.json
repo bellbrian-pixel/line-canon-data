@@ -1,1145 +1,1215 @@
 {
-  "generated_at": "2026-12-21",
-  "_meta": {
-    "canon": "US State Film Production Incentives",
-    "verified_on": "2026-08-19",
-    "source": "Incentive_Canon.md (Film Canon > Incentive Canons), verified against state statutes, revenue departments, and film offices",
-    "jurisdictions": 52,
-    "schema": "The app reads states[] by state/code, gates on has_program, prefills from headline_pct. headline_pct = null means DO NOT prefill (published rate but cannot currently pay, or no program). '[UNRESOLVED]' in notes marks a value where state sources conflict. Per-entry verified_on feeds the watcher's staleness alarm. No lookup mirror: the app does not read it."
+ "generated_at": "2026-12-21",
+ "_meta": {
+  "canon": "US State Film Production Incentives",
+  "verified_on": "2026-08-19",
+  "source": "Incentive_Canon.md (Film Canon > Incentive Canons), verified against state statutes, revenue departments, and film offices",
+  "jurisdictions": 52,
+  "schema": "The app reads states[] by state/code, gates on has_program, prefills from headline_pct. headline_pct = null means DO NOT prefill (published rate but cannot currently pay, or no program). '[UNRESOLVED]' in notes marks a value where state sources conflict. Per-entry verified_on feeds the watcher's staleness alarm. No lookup mirror: the app does not read it."
+ },
+ "states": [
+  {
+   "code": "AL",
+   "state": "Alabama",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 45,
+   "type": "Refundable credit",
+   "min_spend": "$500K",
+   "annual_cap": "$22M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "25% expenditures / 35% resident payroll. New 45% lane for $100K–$499K spend from 10/1/26. Only the first $20M of spend qualifies."
   },
-  "states": [
+  {
+   "code": "AK",
+   "state": "Alaska",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No active program (provisional)."
+  },
+  {
+   "code": "AZ",
+   "state": "Arizona",
+   "has_program": true,
+   "headline_pct": 15,
+   "max_pct": 30,
+   "type": "Refundable credit",
+   "min_spend": "$250K or 10% of budget",
+   "annual_cap": "$125M",
+   "project_cap": "$25M",
+   "verified_on": "2026-08-19",
+   "notes": "Tiered 15% / 17.5% / 20% by spend. Only $25M available to practical-location shoots. Under constitutional challenge on appeal."
+  },
+  {
+   "code": "AR",
+   "state": "Arkansas",
+   "has_program": true,
+   "headline_pct": null,
+   "max_pct": 30,
+   "type": "Rebate or transferable credit",
+   "min_spend": "$200K",
+   "annual_cap": "$4M (credit only)",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Rebate has no appropriation — funded from discretionary gubernatorial funds; reported on hold. Uplifts do not fully stack; 30% ceiling."
+  },
+  {
+   "code": "CA",
+   "state": "California",
+   "has_program": true,
+   "headline_pct": 35,
+   "max_pct": 45,
+   "type": "Refundable / transferable (indies)",
+   "min_spend": "$1M",
+   "annual_cap": "$750M",
+   "project_cap": "$54M",
+   "verified_on": "2026-12-18",
+   "notes": "Program 4.0; 75% in-state spend. SB122 caps credit usage at $5M/yr from 2027.",
+   "programs": [
     {
-      "code": "AL",
-      "state": "Alabama",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 45,
-      "type": "Refundable credit",
-      "min_spend": "$500K",
-      "annual_cap": "$22M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "25% expenditures / 35% resident payroll. New 45% lane for $100K–$499K spend from 10/1/26. Only the first $20M of spend qualifies."
-    },
-    {
-      "code": "AK",
-      "state": "Alaska",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
-    },
-    {
-      "code": "AZ",
-      "state": "Arizona",
-      "has_program": true,
-      "headline_pct": 15,
-      "max_pct": 30,
-      "type": "Refundable credit",
-      "min_spend": "$250K or 10% of budget",
-      "annual_cap": "$125M",
-      "project_cap": "$25M",
-      "verified_on": "2026-08-19",
-      "notes": "Tiered 15% / 17.5% / 20% by spend. Only $25M available to practical-location shoots. Under constitutional challenge on appeal."
-    },
-    {
-      "code": "AR",
-      "state": "Arkansas",
-      "has_program": true,
-      "headline_pct": null,
-      "max_pct": 30,
-      "type": "Rebate or transferable credit",
-      "min_spend": "$200K",
-      "annual_cap": "$4M (credit only)",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Rebate has no appropriation — funded from discretionary gubernatorial funds; reported on hold. Uplifts do not fully stack; 30% ceiling."
-    },
-    {
-      "code": "CA",
-      "state": "California",
-      "has_program": true,
-      "headline_pct": 35,
-      "max_pct": 45,
-      "type": "Refundable / transferable (indies)",
-      "min_spend": "$1M",
-      "annual_cap": "$750M",
-      "project_cap": "$54M",
-      "verified_on": "2026-12-18",
-      "notes": "Program 4.0; 75% in-state spend. SB122 caps credit usage at $5M/yr from 2027.",
-      "programs": [
-        {
-          "id": "ca_non_indie_feature",
-          "name": "Program 4.0 feature film (non-independent)",
-          "eligibility": {
-            "setup": "studio"
-          },
-          "base_pct": 35,
-          "credit_type": "refundable, non-transferable",
-          "spend_cap": "first $120M qualified expenditures, plus uplifts",
-          "uplifts": [
-            {
-              "key": "out_of_zone",
-              "pct": 5,
-              "label": "Original photography outside the LA 30-mile zone"
-            },
-            {
-              "key": "vfx",
-              "pct": 5,
-              "label": "VFX: 75% of worldwide VFX or $10M in CA"
-            },
-            {
-              "key": "local_hire",
-              "pct": 10,
-              "label": "Wages to CA residents outside the LA Zone for work outside the Zone"
-            }
-          ],
-          "source": [
-            "https://film.ca.gov/tax-credit/the-basics-4-0/"
-          ],
-          "verified_on": "2026-12-17"
-        },
-        {
-          "id": "ca_independent",
-          "name": "Program 4.0 independent film",
-          "eligibility": {
-            "setup": "independent"
-          },
-          "base_pct": 35,
-          "credit_type": "refundable or transferable",
-          "spend_cap": "first $20M qualified expenditures",
-          "min_budget": "$1M",
-          "uplifts": [
-            {
-              "key": "local_hire",
-              "pct": 10,
-              "label": "Wages to CA residents outside the LA Zone for work outside the Zone (OZ Labor)"
-            }
-          ],
-          "source": [
-            "https://film.ca.gov/tax-credit/the-basics-4-0/",
-            "https://test.film.ca.gov/wp-content/uploads/2025/10/Program4.0QEC.pdf",
-            "https://www.malibucity.org/DocumentCenter/View/37404/CA-Film-Commission-Tax-Credit-Info-Sheet-2026"
-          ],
-          "verified_on": "2026-12-18",
-          "ruling": "Brian 2026-12-18 4:16 AM ET: 10%. The Basics 4.0 page still carries an older block saying 5% for independents; its current block, the January 2026 Qualified Expenditure Chart (OZ Labor Uplift 10% for all projects except Relocating TV) and the CFC 2026 info sheet say 10%."
-        },
-        {
-          "id": "ca_relocating_tv",
-          "name": "Program 4.0 relocating TV",
-          "eligibility": {
-            "setup": "any",
-            "production_type": "tv"
-          },
-          "base_pct": 40,
-          "note": "35% after the first California season; local hire +5%",
-          "source": [
-            "https://film.ca.gov/tax-credit/the-basics-4-0/"
-          ],
-          "verified_on": "2026-12-17"
-        }
-      ],
-      "programs_note": "CA distinguishes independent from non-independent: indies get transferability and a $20M qualified spend cap; non-indies get out-of-zone and VFX uplifts and a $120M cap."
-    },
-    {
-      "code": "CO",
-      "state": "Colorado",
-      "has_program": true,
-      "headline_pct": 20,
-      "max_pct": 22,
-      "type": "Refundable credit",
-      "min_spend": "$100K",
-      "annual_cap": "$5M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Merit-based, two-stage, not first-come. 50% CO resident crew; 80% financing proof. [UNRESOLVED]",
-      "pending": [],
-      "rejected": [
-        {
-          "field": "max_pct",
-          "value": "20%",
-          "locator": "up to 20% of qualified expenses, or 22% if using locations in an Enterprise Zone",
-          "locator_hash": "c56fde9405668a83e8925fe13f983858",
-          "rejected_at": "2026-11-08"
-        }
-      ]
-    },
-    {
-      "code": "CT",
-      "state": "Connecticut",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": "$100K",
-      "annual_cap": "None",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "10% / 15% / 30% by spend band. Transfer limited to 25%/yr unless at a qualified CT facility or a C-corp subject to CT tax."
-    },
-    {
-      "code": "DE",
-      "state": "Delaware",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": "$100K / 12 months",
-      "annual_cap": "$10M",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Signed 7/1/26; fiscal note places funding in FY2028–29. Confirm window before relying.",
-      "pending": [],
-      "rejected": [
-        {
-          "field": "review",
-          "value": null,
-          "locator": "Progress Status: House Revenue & Finance",
-          "locator_hash": "daedb720ef7dbb93de36cff2d1fab50b",
-          "rejected_at": "2026-09-27"
-        },
-        {
-          "field": "review",
-          "value": null,
-          "locator": "Progress Status: House Revenue & Finance",
-          "locator_hash": "8f26b37e122da0626f761c795647a707",
-          "rejected_at": "2026-11-12"
-        }
-      ]
-    },
-    {
-      "code": "DC",
-      "state": "Dist. of Columbia",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 35,
-      "type": "Rebate",
-      "min_spend": "$250K",
-      "annual_cap": "Annual (set)",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Unverified — not checked against a primary source."
-    },
-    {
-      "code": "FL",
-      "state": "Florida",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "Local rebates only",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No statewide program. Orange County $25M over five years from 2026, up to 20%."
-    },
-    {
-      "code": "GA",
-      "state": "Georgia",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": "$500K",
-      "annual_cap": "None",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "20% base + 10% logo. Mandatory audit. Post-production credit reinstated 2026 ($11M).",
-      "pending": [],
-      "rejected": [
-        {
-          "field": "review",
-          "value": null,
-          "locator": "Georgia Entertainment Industry Investment Act",
-          "locator_hash": "d9ac9cfb83006c166632777157780ad5",
-          "rejected_at": "2026-11-08"
-        },
-        {
-          "field": "review",
-          "value": null,
-          "locator": "Georgia Entertainment Industry Investment Act",
-          "locator_hash": "4d7e62a677f60df1cf5240784567370e",
-          "rejected_at": "2026-11-08"
-        }
-      ]
-    },
-    {
-      "code": "HI",
-      "state": "Hawaii",
-      "has_program": true,
-      "headline_pct": 22,
-      "max_pct": 32,
-      "type": "Refundable credit",
-      "min_spend": "$100K",
-      "annual_cap": "$60M",
-      "project_cap": "$20M",
-      "verified_on": "2026-08-19",
-      "notes": "22% Oahu / 27% neighbor islands; +5% at 80% local hire. Exempt from per-production cap above $60M spend. Act 185, to 2038."
-    },
-    {
-      "code": "ID",
-      "state": "Idaho",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
-    },
-    {
-      "code": "IL",
-      "state": "Illinois",
-      "has_program": true,
-      "headline_pct": 35,
-      "max_pct": 45,
-      "type": "Transferable credit",
-      "min_spend": "$100K",
-      "annual_cap": "None",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "35% resident labor & vendor spend; 30% non-resident up to $500K each, 13 crew max. To 2038."
-    },
-    {
-      "code": "IN",
-      "state": "Indiana",
-      "has_program": true,
-      "headline_pct": 20,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": null,
-      "annual_cap": "$2M",
-      "project_cap": "$250K",
-      "verified_on": "2026-08-19",
-      "notes": "$250K per-project cap — maxes out at ~$1.25M spend. $2M may be program-lifetime, not annual. [UNRESOLVED]"
-    },
-    {
-      "code": "IA",
-      "state": "Iowa",
-      "has_program": true,
-      "headline_pct": null,
-      "max_pct": 30,
-      "type": "Rebate",
-      "min_spend": "$500K ($1M budget)",
-      "annual_cap": "$4M total",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Window closed 3/16/26. Iowa studios apply, not productions. $4M is the whole pilot."
-    },
-    {
-      "code": "KS",
-      "state": "Kansas",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
-    },
-    {
-      "code": "KY",
-      "state": "Kentucky",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 35,
-      "type": "Refundable credit",
-      "min_spend": "$125K–$250K",
-      "annual_cap": "$75M",
-      "project_cap": "$10M",
-      "verified_on": "2026-08-19",
-      "notes": "35% resident / enhanced counties. $25M reserved for continuous productions. ~$42.9M remaining as of 5/28/26.",
-      "pending": [],
-      "rejected": [
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG — verifying the panel. Safe to Reject.",
-          "locator": "verification test",
-          "locator_hash": "test-verify-0001",
-          "rejected_at": "2026-08-19"
-        },
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG 2026-09-10 - verifying the rotated Base44 GITHUB_TOKEN. NOT a real value. REJECT this.",
-          "locator": "token rotation test 2026-09-10",
-          "locator_hash": "test-verify-0002",
-          "rejected_at": "2026-09-10"
-        },
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG 2026-09-10 #3 - checking which GitHub token the Base44 backend actually holds. NOT a real value. REJECT this.",
-          "locator": "token attribution test 2026-09-10",
-          "locator_hash": "test-verify-0003",
-          "rejected_at": "2026-09-10"
-        },
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG 2026-09-10 #4 - Base44 secret re-created, checking the backend now writes with base44-incentiveCanonDecision. NOT a real value. REJECT this.",
-          "locator": "token attribution test 2026-09-10 #4",
-          "locator_hash": "test-verify-0004",
-          "rejected_at": "2026-09-10"
-        },
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG 2026-09-10 #5 - Base44 secret re-set to the full token (len 93, sha256 5032b01e57b3) and function redeployed. NOT a real value. REJECT this.",
-          "locator": "token attribution test 2026-09-10 #5",
-          "locator_hash": "test-verify-0005",
-          "rejected_at": "2026-09-10"
-        },
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG 2026-09-10 #6 - base44-canon-write deleted at GitHub. If this reject lands, the backend is not on it. NOT a real value. REJECT this.",
-          "locator": "token attribution test 2026-09-10 #6",
-          "locator_hash": "test-verify-0006",
-          "rejected_at": "2026-09-10"
-        },
-        {
-          "field": "annual_cap",
-          "value": "TEST FLAG 2026-09-11 #7 - panel fix verification. NOT a real value. REJECT this.",
-          "locator": "panel fix test 2026-09-11 #7",
-          "locator_hash": "test-verify-0007",
-          "rejected_at": "2026-09-11"
-        }
-      ]
-    },
-    {
-      "code": "LA",
-      "state": "Louisiana",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 40,
-      "type": "Partially refundable credit",
-      "min_spend": "$300K",
-      "annual_cap": "$125M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Cap segmented: $95M open, $15M indie, $7.5M QEC, $7.5M LA screenplay. Sunset 7/1/31. Per-project and per-person caps removed."
-    },
-    {
-      "code": "ME",
-      "state": "Maine",
-      "has_program": true,
-      "headline_pct": 12,
-      "max_pct": 12,
-      "type": "Wage reimbursement + credit",
-      "min_spend": "$75K",
-      "annual_cap": "None",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "12% resident / 10% non-resident wages, first $50K each, + 5% non-wage credit. The 5% credit cannot be carried forward."
-    },
-    {
-      "code": "MD",
-      "state": "Maryland",
-      "has_program": true,
-      "headline_pct": 28,
-      "max_pct": 30,
-      "type": "Refundable credit",
-      "min_spend": "$250K",
-      "annual_cap": "$12M",
-      "project_cap": "$10M",
-      "verified_on": "2026-08-19",
-      "notes": "30% for TV series. Must be organized in MD 3+ months and not a subsidiary. Cap reverted to $12M on 7/1/26."
-    },
-    {
-      "code": "MA",
-      "state": "Massachusetts",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 25,
-      "type": "Transferable / 90% refundable",
-      "min_spend": "$50K",
-      "annual_cap": "None",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Two separate credits: payroll (gate: $50K) and production expense (gate: 75% spend or days). No residency requirement."
-    },
-    {
-      "code": "MI",
-      "state": "Michigan",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
-    },
-    {
-      "code": "MN",
-      "state": "Minnesota",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 25,
-      "type": "Transferable credit",
-      "min_spend": "$1M",
-      "annual_cap": "$25M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "~$88M available as of 8/1/26 — carryover far exceeds the fund. $500K non-resident ATL cap waived at a qualified facility."
-    },
-    {
-      "code": "MS",
-      "state": "Mississippi",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 35,
-      "type": "Rebate",
-      "min_spend": "$50K",
-      "annual_cap": "$20M",
-      "project_cap": "$10M",
-      "verified_on": "2026-08-19",
-      "notes": "30% resident / 25% non-res & local. 20% minimum resident crew. Separate $10M episodic pool."
-    },
-    {
-      "code": "MO",
-      "state": "Missouri",
-      "has_program": true,
-      "headline_pct": 20,
-      "max_pct": 42,
-      "type": "Transferable credit",
-      "min_spend": "$50K–$100K",
-      "annual_cap": "$16M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Pools split $8M film / $8M episodic — both ~98% used in 2025. Apprentice/veteran mandate. 5% bonus requires DED review of the script."
-    },
-    {
-      "code": "MT",
-      "state": "Montana",
-      "has_program": true,
-      "headline_pct": null,
-      "max_pct": 35,
-      "type": "Transferable credit",
-      "min_spend": "$350K",
-      "annual_cap": "$12M",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Closed — applications paused; $12M committed through 2029. SB326 adds 30% veteran/tribal; sunset 2045."
-    },
-    {
-      "code": "NE",
-      "state": "Nebraska",
-      "has_program": true,
-      "headline_pct": 20,
-      "max_pct": 35,
-      "type": "Refundable credit",
-      "min_spend": null,
-      "annual_cap": "$500K",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "$500K total annual pool. Statutory transfer floor at 85% of value. 40% NE production days + 40% BTL residents required."
-    },
-    {
-      "code": "NV",
-      "state": "Nevada",
-      "has_program": true,
-      "headline_pct": 15,
-      "max_pct": 25,
-      "type": "Transferable credit",
-      "min_spend": "$500K + 60% budget",
-      "annual_cap": "$10M",
-      "project_cap": "$6M",
-      "verified_on": "2026-08-19",
-      "notes": "15% resident & local; 12% ATL non-res. \"Rural\" defined dynamically — county list changes annually. 2025 expansion failed; do not carry it as pending."
-    },
-    {
-      "code": "NH",
-      "state": "New Hampshire",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
-    },
-    {
-      "code": "NJ",
-      "state": "New Jersey",
-      "has_program": true,
-      "headline_pct": 35,
-      "max_pct": 40,
-      "type": "Transferable credit",
-      "min_spend": "$1M or 60% budget",
-      "annual_cap": "$100M",
-      "project_cap": null,
-      "verified_on": "2026-12-17",
-      "notes": "Three pools: $100M general, $150M Studio Partner, $150M Film-lease. 30% within 30 mi of Columbus Circle. Buyback at 95%, capped annually. To 2049.",
-      "programs": [
-        {
-          "id": "nj_general",
-          "name": "Film & Digital Media Tax Credit (standard)",
-          "eligibility": {
-            "setup": "any",
-            "partner_designation": null
-          },
-          "base_pct": 35,
-          "base_pct_within_30mi_columbus_circle": 30,
-          "uplifts": [
-            {
-              "key": "hiring_plan",
-              "label": "Approved hiring plan (25% from distressed areas)",
-              "pct": 4
-            },
-            {
-              "key": "promote_nj",
-              "label": "Promote NJ plan",
-              "pct": 4,
-              "note": "Promote NJ is limited by 1.6(o)4 to studio partners and film-lease production companies"
-            }
-          ],
-          "uplift_cap_pct": 5,
-          "max_pct": 40,
-          "atl_per_person_cap": "$750K",
-          "atl_aggregate_cap": null,
-          "annual_pool": "$100M (per existing canon notes; not restated on the NJEDA page)",
-          "sunset": "2049-06-30",
-          "source": [
-            "https://www.njeda.gov/film/",
-            "https://www.wrapbook.com/blog/new-jersey-partner-programs"
-          ],
-          "verified_on": "2026-12-17"
-        },
-        {
-          "id": "nj_studio_partner",
-          "name": "New Jersey Studio Partner project",
-          "eligibility": {
-            "setup": "studio",
-            "partner_designation": "studio_partner",
-            "partners": [
-              "Lionsgate",
-              "Netflix",
-              "Paramount (Paramount Skydance)"
-            ],
-            "note": "Designated partner has site control of a >=250,000 sq ft NJ facility for >=10 years; max 3 designations, all three awarded as of Oct 2025.",
-            "designation_rule": "Production company with site control of a production facility of at least 250,000 sq ft for at least 10 years; max 3 designations (NJEDA film page)."
-          },
-          "base_pct": 40,
-          "uplifts": [
-            {
-              "key": "hiring_plan",
-              "label": "Approved hiring plan (at least 25% of employees from economically disadvantaged areas, distressed municipalities or certain federal land)",
-              "pct": 4,
-              "open_to": "any approved applicant",
-              "rule": "N.J.A.C. 19:31T-1.6(o)3"
-            },
-            {
-              "key": "promote_nj",
-              "label": "Promote NJ plan (at least 4 of 7 criteria)",
-              "pct": 4,
-              "open_to": "studio partner or film-lease production company",
-              "rule": "N.J.A.C. 19:31T-1.6(o)4"
-            }
-          ],
-          "uplift_cap_pct": 5,
-          "max_pct": 45,
-          "atl_per_person_cap": "$750K",
-          "atl_aggregate_cap": [
-            {
-              "when": "qualified_spend < $25M",
-              "cap": "$18M additional ATL counted per project"
-            },
-            {
-              "when": "qualified_spend >= $25M",
-              "cap": "$72M additional ATL counted per project"
-            },
-            {
-              "when": "feature film, qualified_spend >= $125M",
-              "cap": "$72M additional ATL plus script costs and deferred compensation"
-            }
-          ],
-          "annual_pool": "$150M per fiscal year (own queue; NJEDA text may mean shared with film-lease)",
-          "sunset": "2049-06-30",
-          "source": [
-            "https://www.njeda.gov/film/",
-            "https://www.wrapbook.com/production-incentives/us/studio-partners-nj",
-            "https://mblawfirm.com/insights/new-jersey-film-media-tax-credit-2025/",
-            "https://www.njeda.gov/wp-content/uploads/2026/01/Film-Rules-Special-Adopted_Concurrent-Proposal-11.18.2025.pdf",
-            "https://pub.njleg.gov/Bills/2024/AL25/81_.HTM"
-          ],
-          "verified_on": "2026-12-17",
-          "base_pct_within_30mi_columbus_circle": 40,
-          "uplift_cap_rule": "N.J.A.C. 19:31T-1.6(o)5i: bonuses capped at 5% combined; 1.6(o)5ii: total capped at 45%",
-          "default_uplifts": {
-            "keys": [
-              "promote_nj"
-            ],
-            "pct": 44,
-            "source": "Brian Bell ruling 2026-12-17: a studio partner show (e.g. The Season, Netflix) budgets 44%. Rule text still requires a Promote NJ plan meeting 4 of 7 criteria."
-          },
-          "atl_rule": {
-            "highly_compensated_threshold": 750000,
-            "text": "Pay above $750,000 a person to writers, directors, music directors, producers and performers is excluded; a studio partner may count an additional amount of that excluded pay.",
-            "additional_allowance": [
-              {
-                "when": "qualified_spend < 25000000",
-                "amount": 18000000
-              },
-              {
-                "when": "qualified_spend >= 25000000",
-                "amount": 72000000
-              },
-              {
-                "when": "feature film, qualified_spend >= 125000000, application after 2025-06-30",
-                "amount": 72000000,
-                "also_counts": [
-                  "script costs",
-                  "deferred compensation, including advances"
-                ]
-              }
-            ],
-            "rule": "N.J.A.C. 19:31T-1.2, highly compensated individual; qualified film production expenses (g)1i-iii (specially adopted 2025-11-18, R.2026 d.001)"
-          },
-          "other_caps": [
-            {
-              "text": "Production insurance premiums, producer fees and rights fees may not exceed 7.5%",
-              "source": "P.L. 2025, c. 81"
-            }
-          ]
-        },
-        {
-          "id": "nj_film_lease",
-          "name": "Film-Lease Production Company",
-          "eligibility": {
-            "setup": "any",
-            "partner_designation": "film_lease",
-            "facilities": [
-              "1888 Studios (Bayonne)"
-            ],
-            "note": ">=50% of principal photography days in NJ and lease at a film-lease facility; plus 50% of shoot days at the facility or facility expenses >=33% of qualified expenses. Credit 35-40%. Facility designation applications paused (NJEDA film page)."
-          },
-          "base_pct": 40,
-          "base_pct_within_30mi_columbus_circle": 35,
-          "uplifts": [
-            {
-              "key": "hiring_plan",
-              "pct": 4
-            },
-            {
-              "key": "promote_nj",
-              "pct": 4
-            }
-          ],
-          "uplift_cap_pct": 5,
-          "max_pct": 45,
-          "atl_per_person_cap": "$750K",
-          "atl_aggregate_cap": [
-            {
-              "when": "qualified_spend < $50M",
-              "cap": "$15M per project"
-            },
-            {
-              "when": "qualified_spend >= $50M",
-              "cap": "$60M per project"
-            }
-          ],
-          "annual_pool": "$150M per fiscal year",
-          "sunset": "2049-06-30",
-          "source": [
-            "https://www.njeda.gov/film/",
-            "https://www.wrapbook.com/blog/new-jersey-partner-programs"
-          ],
-          "verified_on": "2026-12-17"
-        }
-      ],
-      "programs_note": "Program tiers added 2026-09-20 from NJEDA (primary) and Wrapbook. App: findIncentive(region, setup, answers) picks the first program whose eligibility matches, else the flat row. prefill = base_pct + min(sum of chosen uplifts, uplift_cap_pct). The user chooses uplifts and the ATL spend tier; the app never assumes them.",
-      "pending": [],
-      "rejected": [
-        {
-          "field": "review",
-          "value": null,
-          "locator": "The credit is 35% of the qualified film production expenses",
-          "locator_hash": "559976327b07a1cca43c75097456a512",
-          "rejected_at": "2026-12-13"
-        }
-      ]
-    },
-    {
-      "code": "NM",
-      "state": "New Mexico",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 40,
-      "type": "Refundable credit",
-      "min_spend": "None",
-      "annual_cap": "$130M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Cap unresolved: $130M vs $140M rising to $160M by 2028. Needs NM Film Office. [UNRESOLVED]"
-    },
-    {
-      "code": "NY",
-      "state": "New York",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 40,
-      "type": "Refundable credit",
-      "min_spend": "$250K–$1M",
-      "annual_cap": "$700M",
-      "project_cap": null,
-      "atl_aggregate_cap": "40% of all other qualified production costs",
-      "atl_cap_rule": {
-        "pct_of_other_qualified_costs": 40,
-        "covers": "producers, writers, directors, performers (other than background actors with no scripted lines), and composers",
-        "measured": "aggregate across the whole qualified film, not per person",
-        "source": "N.Y. Tax Law Sec. 24(b)(1), Empire State Film Production Credit, definition of qualified production costs: https://www.nysenate.gov/legislation/laws/TAX/24",
-        "verified_on": "2026-10-02"
+     "id": "ca_non_indie_feature",
+     "name": "Program 4.0 feature film (non-independent)",
+     "eligibility": {
+      "setup": "studio"
+     },
+     "base_pct": 35,
+     "credit_type": "refundable, non-transferable",
+     "spend_cap": "first $120M qualified expenditures, plus uplifts",
+     "uplifts": [
+      {
+       "key": "out_of_zone",
+       "pct": 5,
+       "label": "Original photography outside the LA 30-mile zone"
       },
-      "verified_on": "2026-12-17",
-      "notes": "Separate $100M independent film pool. ATL per-person $500K cap removed in the FY26 budget (signed 5/9/2025); 40% of other qualified costs aggregate cap remains. The 4/18/2025 ESD guidelines still print the $500K cap: superseded.",
-      "programs": [
-        {
-          "id": "ny_production",
-          "name": "Empire State Film Production Credit",
-          "eligibility": {
-            "setup": "any"
-          },
-          "base_pct": 30,
-          "uplifts": [
-            {
-              "key": "upstate_labor",
-              "label": "Upstate counties: +10% on qualified labor (budget $500K+); all qualified costs there if >50% of PP days there",
-              "pct": 10
-            },
-            {
-              "key": "production_plus",
-              "label": "Production Plus: company (and affiliates) with 2+ applications totalling $100M+ qualified NY costs: +10% on all subsequent films",
-              "pct": 10
-            }
-          ],
-          "levels": [
-            {
-              "level": 2,
-              "who": "company majority owned by a publicly traded entity and/or budget over $15M (guidelines: more than 5% public ownership)",
-              "qpf_rule": "at least 10% of principal photography days at a qualified production facility; Level 2 QPF in NYC"
-            },
-            {
-              "level": 1,
-              "who": "not majority owned by a publicly traded company and budget $15M or less",
-              "qpf_rule": "at least one day of principal photography at a QPF"
-            }
-          ],
-          "atl_rule": "ATL qualified salaries cannot exceed 40% of all other qualified costs; per-person cap removed FY26",
-          "annual_pool": "$700M a year through 2036",
-          "source": [
-            "https://www.esd.ny.gov/new-york-state-film-tax-credit-program-production"
-          ],
-          "verified_on": "2026-12-17",
-          "discrepancy": "ESD page says Level 2 = majority owned by a publicly traded entity; 4/18/2025 guidelines appendix say more than 5%. Pending Brian."
-        },
-        {
-          "id": "ny_independent",
-          "name": "Empire State Independent Film Production Credit",
-          "eligibility": {
-            "setup": "independent",
-            "note": "qualified independent film production company; $15M budget cap removed FY26"
-          },
-          "base_pct": 30,
-          "uplifts": [
-            {
-              "key": "production_plus_indie",
-              "label": "Production Plus: 2+ applications totalling $20M+: +5% on subsequent films; at $100M: +10%",
-              "pct": 5
-            },
-            {
-              "key": "upstate_labor",
-              "label": "Upstate counties: +10% on qualified labor",
-              "pct": 10
-            }
-          ],
-          "annual_pool": "$100M per calendar year",
-          "source": [
-            "https://www.esd.ny.gov/new-york-state-independent-film-production-tax-credit-program"
-          ],
-          "verified_on": "2026-12-17"
-        }
-      ],
-      "programs_note": "Studios are not named in NY. Preference comes through Production Plus (repeat $100M+ volume, +10%); studios (Level 2) carry the stricter 10% QPF stage rule."
+      {
+       "key": "vfx",
+       "pct": 5,
+       "label": "VFX: 75% of worldwide VFX or $10M in CA"
+      },
+      {
+       "key": "local_hire",
+       "pct": 10,
+       "label": "Wages to CA residents outside the LA Zone for work outside the Zone"
+      }
+     ],
+     "source": [
+      "https://film.ca.gov/tax-credit/the-basics-4-0/"
+     ],
+     "verified_on": "2026-12-17"
     },
     {
-      "code": "NC",
-      "state": "North Carolina",
-      "has_program": true,
-      "headline_pct": null,
-      "max_pct": 25,
-      "type": "Grant / rebate",
-      "min_spend": "$250K–$1.5M",
-      "annual_cap": "$31M",
-      "project_cap": "$20M film / $25M TV",
-      "verified_on": "2026-08-19",
-      "notes": "Funds obligated through FY2027-28, possibly 2028-29. Per-project caps raised without raising the appropriation."
+     "id": "ca_independent",
+     "name": "Program 4.0 independent film",
+     "eligibility": {
+      "setup": "independent"
+     },
+     "base_pct": 35,
+     "credit_type": "refundable or transferable",
+     "spend_cap": "first $20M qualified expenditures",
+     "min_budget": "$1M",
+     "uplifts": [
+      {
+       "key": "local_hire",
+       "pct": 10,
+       "label": "Wages to CA residents outside the LA Zone for work outside the Zone (OZ Labor)"
+      }
+     ],
+     "source": [
+      "https://film.ca.gov/tax-credit/the-basics-4-0/",
+      "https://test.film.ca.gov/wp-content/uploads/2025/10/Program4.0QEC.pdf",
+      "https://www.malibucity.org/DocumentCenter/View/37404/CA-Film-Commission-Tax-Credit-Info-Sheet-2026"
+     ],
+     "verified_on": "2026-12-18",
+     "ruling": "Brian 2026-12-18 4:16 AM ET: 10%. The Basics 4.0 page still carries an older block saying 5% for independents; its current block, the January 2026 Qualified Expenditure Chart (OZ Labor Uplift 10% for all projects except Relocating TV) and the CFC 2026 info sheet say 10%."
     },
     {
-      "code": "ND",
-      "state": "North Dakota",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
-    },
-    {
-      "code": "OH",
-      "state": "Ohio",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Refundable credit",
-      "min_spend": "$300K",
-      "annual_cap": "$50M + rollover",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "$5M reserved for Broadway/theatrical. Applications are now rolling year-round — the two-round system is gone."
-    },
-    {
-      "code": "OK",
-      "state": "Oklahoma",
-      "has_program": true,
-      "headline_pct": 20,
-      "max_pct": 30,
-      "type": "Rebate",
-      "min_spend": "$25K–$50K",
-      "annual_cap": "$30M",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Cap split by your budget: $7.5M for productions under $7.5M spend, $22.5M above. 30% resident labor flat; non-res BTL 20% flat, no uplifts. Apprentice mandate 2–16. [UNRESOLVED]"
-    },
-    {
-      "code": "OR",
-      "state": "Oregon",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 31.2,
-      "type": "Rebate",
-      "min_spend": "$1M",
-      "annual_cap": "$21.2M",
-      "project_cap": "50% of fund",
-      "verified_on": "2026-08-19",
-      "notes": "25% goods/services, 20% payroll, +6.2% Greenlight. Auction-funded. Benefits qualify; payroll taxes do not. DEI + anti-harassment policies required."
-    },
-    {
-      "code": "PA",
-      "state": "Pennsylvania",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": "None — 60% of budget must be PA",
-      "annual_cap": "$100M",
-      "project_cap": "20% of annual cap",
-      "verified_on": "2026-08-19",
-      "notes": "No dollar minimum, it's a ratio test. 70% financing proof required. Quarterly windows. [UNRESOLVED]"
-    },
-    {
-      "code": "PR",
-      "state": "Puerto Rico",
-      "has_program": true,
-      "headline_pct": 40,
-      "max_pct": 40,
-      "type": "Transferable credit",
-      "min_spend": "$50K",
-      "annual_cap": "$38M",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "FY22's $38M went to four projects. 1% filing fee (max $250K), half due 30 days after decree. New readiness framework FY2026-27."
-    },
-    {
-      "code": "RI",
-      "state": "Rhode Island",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": "$100K",
-      "annual_cap": "$20M",
-      "project_cap": "$7M",
-      "verified_on": "2026-08-19",
-      "notes": "Cap shared with the theatrical credit. Sunset unresolved: 2027 vs 2029. RI's own regulations are stale. [UNRESOLVED]"
-    },
-    {
-      "code": "SC",
-      "state": "South Carolina",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Rebate",
-      "min_spend": "$1M",
-      "annual_cap": "~$16M",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Formula-derived cap: $10M general fund + 26% of admissions taxes. 30% in-state supplier / 25% out-of-state / 25% resident wages / 20% non-res."
-    },
-    {
-      "code": "SD",
-      "state": "South Dakota",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No tax incentive; some grant funding",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No tax incentive; some grant funding (provisional)."
-    },
-    {
-      "code": "TN",
-      "state": "Tennessee",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 25,
-      "type": "Grant",
-      "min_spend": "$500K",
-      "annual_cap": "Set annually",
-      "project_cap": "None",
-      "verified_on": "2026-09-10",
-      "notes": "Discretionary, not first-come. Minimum is $500K: TEC states a 25% grant on $500,000 or more of Qualified Tennessee Spend, per episode or per project, with no per-project cap. The earlier $200K/$500K self-contradiction on the TEC page is gone as of 2026-09-09."
-    },
-    {
-      "code": "TX",
-      "state": "Texas",
-      "has_program": true,
-      "headline_pct": 25,
-      "max_pct": 31,
-      "type": "Grant",
-      "min_spend": "$250K",
-      "annual_cap": "$300M / biennium",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Tiered 5% / 10% / 25% — 25% only above $1.5M spend. Effective 9/1/25."
-    },
-    {
-      "code": "UT",
-      "state": "Utah",
-      "has_program": true,
-      "headline_pct": 20,
-      "max_pct": 25,
-      "type": "Refundable credit / rebate",
-      "min_spend": "$500K",
-      "annual_cap": "$6.79M + $12M rural",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "Under $1M spend requires 75% UT cast/crew just for the base rate. Credits over $2M paid in installments up to three years. [UNRESOLVED]"
-    },
-    {
-      "code": "VT",
-      "state": "Vermont",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No tax incentive; some grant funding",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No tax incentive; some grant funding (provisional)."
-    },
-    {
-      "code": "VA",
-      "state": "Virginia",
-      "has_program": true,
-      "headline_pct": 15,
-      "max_pct": 40,
-      "type": "Refundable credit / grant",
-      "min_spend": "$250K (credit); none (grant)",
-      "annual_cap": "$6.5M",
-      "project_cap": "None",
-      "verified_on": "2026-09-10",
-      "notes": "Sunset 1/1/2031. Va. Code § 58.1-439.12:03 now reads \"prior to January 1, 2031\"; the statute has been amended to match the bills, resolving the conflict with the former 1/1/2027 reading. Confirmed against law.lis.virginia.gov (rank-0 legislative source) on 2026-09-09 and again on 2026-09-10. Operative terms unchanged: 15% base, 20% in an economically distressed area, $250,000 minimum. Grant fund has no minimum spend.",
-      "pending": [],
-      "rejected": [
-        {
-          "field": "sunset",
-          "value": "$250,000",
-          "locator": "prior to January 1, 2031, any motion picture production company with qualifying expenses of at least $250,000",
-          "locator_hash": "8b45020c2711a22030730b8aace9907d",
-          "rejected_at": "2026-09-10"
-        },
-        {
-          "field": "review",
-          "value": "$250,000",
-          "locator": "prior to January 1, 2031, any motion picture production company with qualifying expenses of at least $250,000",
-          "locator_hash": "c666b12278b36725c33050e6c538bbdb",
-          "rejected_at": "2026-11-08"
-        },
-        {
-          "field": "review",
-          "value": "$250,000",
-          "locator": "prior to January 1, 2031, any motion picture production company with qualifying expenses of at least $250,000",
-          "locator_hash": "bd52bc6fb3e4ddb694155ccf862e8f91",
-          "rejected_at": "2026-11-08"
-        }
-      ]
-    },
-    {
-      "code": "WA",
-      "state": "Washington",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 45,
-      "type": "Rebate",
-      "min_spend": "$150K–$500K",
-      "annual_cap": "$15M",
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "35% for series 6+ episodes; +10% rural or underrepresented story. Minimums exclude non-resident payroll. Requires union-standard health & retirement on CBA-covered positions."
-    },
-    {
-      "code": "WV",
-      "state": "West Virginia",
-      "has_program": true,
-      "headline_pct": 27,
-      "max_pct": 31,
-      "type": "Transferable credit",
-      "min_spend": "$50K cumulative/yr",
-      "annual_cap": "None",
-      "project_cap": "None",
-      "verified_on": "2026-08-19",
-      "notes": "+4% for 10+ WV residents full-time. Transferee protected from clawback — improves sale price."
-    },
-    {
-      "code": "WI",
-      "state": "Wisconsin",
-      "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 30,
-      "type": "Transferable credit",
-      "min_spend": "$50K–$100K",
-      "annual_cap": "$5M",
-      "project_cap": "$1M",
-      "verified_on": "2026-08-19",
-      "notes": "Transferable, refundable and non-refundable components."
-    },
-    {
-      "code": "WY",
-      "state": "Wyoming",
-      "has_program": false,
-      "headline_pct": null,
-      "max_pct": null,
-      "type": "No program",
-      "min_spend": null,
-      "annual_cap": null,
-      "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Added 2026-08 — was missing from the prior canon entirely."
+     "id": "ca_relocating_tv",
+     "name": "Program 4.0 relocating TV",
+     "eligibility": {
+      "setup": "any",
+      "production_type": "tv"
+     },
+     "base_pct": 40,
+     "note": "35% after the first California season; local hire +5%",
+     "source": [
+      "https://film.ca.gov/tax-credit/the-basics-4-0/"
+     ],
+     "verified_on": "2026-12-17"
     }
-  ]
+   ],
+   "programs_note": "CA distinguishes independent from non-independent: indies get transferability and a $20M qualified spend cap; non-indies get out-of-zone and VFX uplifts and a $120M cap."
+  },
+  {
+   "code": "CO",
+   "state": "Colorado",
+   "has_program": true,
+   "headline_pct": 20,
+   "max_pct": 22,
+   "type": "Refundable credit",
+   "min_spend": "$100K",
+   "annual_cap": "$5M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Merit-based, two-stage, not first-come. 50% CO resident crew; 80% financing proof. [UNRESOLVED]",
+   "pending": [],
+   "rejected": [
+    {
+     "field": "max_pct",
+     "value": "20%",
+     "locator": "up to 20% of qualified expenses, or 22% if using locations in an Enterprise Zone",
+     "locator_hash": "c56fde9405668a83e8925fe13f983858",
+     "rejected_at": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "code": "CT",
+   "state": "Connecticut",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": "$100K",
+   "annual_cap": "None",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "10% / 15% / 30% by spend band. Transfer limited to 25%/yr unless at a qualified CT facility or a C-corp subject to CT tax."
+  },
+  {
+   "code": "DE",
+   "state": "Delaware",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": "$100K / 12 months",
+   "annual_cap": "$10M",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "Signed 7/1/26; fiscal note places funding in FY2028–29. Confirm window before relying.",
+   "pending": [],
+   "rejected": [
+    {
+     "field": "review",
+     "value": null,
+     "locator": "Progress Status: House Revenue & Finance",
+     "locator_hash": "daedb720ef7dbb93de36cff2d1fab50b",
+     "rejected_at": "2026-09-27"
+    },
+    {
+     "field": "review",
+     "value": null,
+     "locator": "Progress Status: House Revenue & Finance",
+     "locator_hash": "8f26b37e122da0626f761c795647a707",
+     "rejected_at": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "code": "DC",
+   "state": "Dist. of Columbia",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 35,
+   "type": "Rebate",
+   "min_spend": "$250K",
+   "annual_cap": "Annual (set)",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "Unverified — not checked against a primary source."
+  },
+  {
+   "code": "FL",
+   "state": "Florida",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "Local rebates only",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No statewide program. Orange County $25M over five years from 2026, up to 20%."
+  },
+  {
+   "code": "GA",
+   "state": "Georgia",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": "$500K",
+   "annual_cap": "None",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "20% base + 10% logo. Mandatory audit. Post-production credit reinstated 2026 ($11M).",
+   "pending": [],
+   "rejected": [
+    {
+     "field": "review",
+     "value": null,
+     "locator": "Georgia Entertainment Industry Investment Act",
+     "locator_hash": "d9ac9cfb83006c166632777157780ad5",
+     "rejected_at": "2026-11-08"
+    },
+    {
+     "field": "review",
+     "value": null,
+     "locator": "Georgia Entertainment Industry Investment Act",
+     "locator_hash": "4d7e62a677f60df1cf5240784567370e",
+     "rejected_at": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "code": "HI",
+   "state": "Hawaii",
+   "has_program": true,
+   "headline_pct": 22,
+   "max_pct": 32,
+   "type": "Refundable credit",
+   "min_spend": "$100K",
+   "annual_cap": "$60M",
+   "project_cap": "$20M",
+   "verified_on": "2026-08-19",
+   "notes": "22% Oahu / 27% neighbor islands; +5% at 80% local hire. Exempt from per-production cap above $60M spend. Act 185, to 2038."
+  },
+  {
+   "code": "ID",
+   "state": "Idaho",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No active program (provisional)."
+  },
+  {
+   "code": "IL",
+   "state": "Illinois",
+   "has_program": true,
+   "headline_pct": 35,
+   "max_pct": 45,
+   "type": "Transferable credit",
+   "min_spend": "$100K",
+   "annual_cap": "None",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "35% resident labor & vendor spend; 30% non-resident up to $500K each, 13 crew max. To 2038."
+  },
+  {
+   "code": "IN",
+   "state": "Indiana",
+   "has_program": true,
+   "headline_pct": 20,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": null,
+   "annual_cap": "$2M",
+   "project_cap": "$250K",
+   "verified_on": "2026-08-19",
+   "notes": "$250K per-project cap — maxes out at ~$1.25M spend. $2M may be program-lifetime, not annual. [UNRESOLVED]"
+  },
+  {
+   "code": "IA",
+   "state": "Iowa",
+   "has_program": true,
+   "headline_pct": null,
+   "max_pct": 30,
+   "type": "Rebate",
+   "min_spend": "$500K ($1M budget)",
+   "annual_cap": "$4M total",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "Window closed 3/16/26. Iowa studios apply, not productions. $4M is the whole pilot."
+  },
+  {
+   "code": "KS",
+   "state": "Kansas",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No active program (provisional)."
+  },
+  {
+   "code": "KY",
+   "state": "Kentucky",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 35,
+   "type": "Refundable credit",
+   "min_spend": "$125K–$250K",
+   "annual_cap": "$75M",
+   "project_cap": "$10M",
+   "verified_on": "2026-08-19",
+   "notes": "35% resident / enhanced counties. $25M reserved for continuous productions. ~$42.9M remaining as of 5/28/26.",
+   "pending": [],
+   "rejected": [
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG — verifying the panel. Safe to Reject.",
+     "locator": "verification test",
+     "locator_hash": "test-verify-0001",
+     "rejected_at": "2026-08-19"
+    },
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG 2026-09-10 - verifying the rotated Base44 GITHUB_TOKEN. NOT a real value. REJECT this.",
+     "locator": "token rotation test 2026-09-10",
+     "locator_hash": "test-verify-0002",
+     "rejected_at": "2026-09-10"
+    },
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG 2026-09-10 #3 - checking which GitHub token the Base44 backend actually holds. NOT a real value. REJECT this.",
+     "locator": "token attribution test 2026-09-10",
+     "locator_hash": "test-verify-0003",
+     "rejected_at": "2026-09-10"
+    },
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG 2026-09-10 #4 - Base44 secret re-created, checking the backend now writes with base44-incentiveCanonDecision. NOT a real value. REJECT this.",
+     "locator": "token attribution test 2026-09-10 #4",
+     "locator_hash": "test-verify-0004",
+     "rejected_at": "2026-09-10"
+    },
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG 2026-09-10 #5 - Base44 secret re-set to the full token (len 93, sha256 5032b01e57b3) and function redeployed. NOT a real value. REJECT this.",
+     "locator": "token attribution test 2026-09-10 #5",
+     "locator_hash": "test-verify-0005",
+     "rejected_at": "2026-09-10"
+    },
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG 2026-09-10 #6 - base44-canon-write deleted at GitHub. If this reject lands, the backend is not on it. NOT a real value. REJECT this.",
+     "locator": "token attribution test 2026-09-10 #6",
+     "locator_hash": "test-verify-0006",
+     "rejected_at": "2026-09-10"
+    },
+    {
+     "field": "annual_cap",
+     "value": "TEST FLAG 2026-09-11 #7 - panel fix verification. NOT a real value. REJECT this.",
+     "locator": "panel fix test 2026-09-11 #7",
+     "locator_hash": "test-verify-0007",
+     "rejected_at": "2026-09-11"
+    }
+   ]
+  },
+  {
+   "code": "LA",
+   "state": "Louisiana",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 40,
+   "type": "Partially refundable credit",
+   "min_spend": "$300K",
+   "annual_cap": "$125M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Cap segmented: $95M open, $15M indie, $7.5M QEC, $7.5M LA screenplay. Sunset 7/1/31. Per-project and per-person caps removed."
+  },
+  {
+   "code": "ME",
+   "state": "Maine",
+   "has_program": true,
+   "headline_pct": 12,
+   "max_pct": 12,
+   "type": "Wage reimbursement + credit",
+   "min_spend": "$75K",
+   "annual_cap": "None",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "12% resident / 10% non-resident wages, first $50K each, + 5% non-wage credit. The 5% credit cannot be carried forward."
+  },
+  {
+   "code": "MD",
+   "state": "Maryland",
+   "has_program": true,
+   "headline_pct": 28,
+   "max_pct": 30,
+   "type": "Refundable credit",
+   "min_spend": "$250K",
+   "annual_cap": "$12M",
+   "project_cap": "$10M",
+   "verified_on": "2026-08-19",
+   "notes": "30% for TV series. Must be organized in MD 3+ months and not a subsidiary. Cap reverted to $12M on 7/1/26."
+  },
+  {
+   "code": "MA",
+   "state": "Massachusetts",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 25,
+   "type": "Transferable / 90% refundable",
+   "min_spend": "$50K",
+   "annual_cap": "None",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Two separate credits: payroll (gate: $50K) and production expense (gate: 75% spend or days). No residency requirement."
+  },
+  {
+   "code": "MI",
+   "state": "Michigan",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No active program (provisional)."
+  },
+  {
+   "code": "MN",
+   "state": "Minnesota",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 25,
+   "type": "Transferable credit",
+   "min_spend": "$1M",
+   "annual_cap": "$25M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "~$88M available as of 8/1/26 — carryover far exceeds the fund. $500K non-resident ATL cap waived at a qualified facility."
+  },
+  {
+   "code": "MS",
+   "state": "Mississippi",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 35,
+   "type": "Rebate",
+   "min_spend": "$50K",
+   "annual_cap": "$20M",
+   "project_cap": "$10M",
+   "verified_on": "2026-08-19",
+   "notes": "30% resident / 25% non-res & local. 20% minimum resident crew. Separate $10M episodic pool."
+  },
+  {
+   "code": "MO",
+   "state": "Missouri",
+   "has_program": true,
+   "headline_pct": 20,
+   "max_pct": 42,
+   "type": "Transferable credit",
+   "min_spend": "$50K–$100K",
+   "annual_cap": "$16M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Pools split $8M film / $8M episodic — both ~98% used in 2025. Apprentice/veteran mandate. 5% bonus requires DED review of the script."
+  },
+  {
+   "code": "MT",
+   "state": "Montana",
+   "has_program": true,
+   "headline_pct": null,
+   "max_pct": 35,
+   "type": "Transferable credit",
+   "min_spend": "$350K",
+   "annual_cap": "$12M",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "Closed — applications paused; $12M committed through 2029. SB326 adds 30% veteran/tribal; sunset 2045."
+  },
+  {
+   "code": "NE",
+   "state": "Nebraska",
+   "has_program": true,
+   "headline_pct": 20,
+   "max_pct": 35,
+   "type": "Refundable credit",
+   "min_spend": null,
+   "annual_cap": "$500K",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "$500K total annual pool. Statutory transfer floor at 85% of value. 40% NE production days + 40% BTL residents required."
+  },
+  {
+   "code": "NV",
+   "state": "Nevada",
+   "has_program": true,
+   "headline_pct": 15,
+   "max_pct": 25,
+   "type": "Transferable credit",
+   "min_spend": "$500K + 60% budget",
+   "annual_cap": "$10M",
+   "project_cap": "$6M",
+   "verified_on": "2026-08-19",
+   "notes": "15% resident & local; 12% ATL non-res. \"Rural\" defined dynamically — county list changes annually. 2025 expansion failed; do not carry it as pending."
+  },
+  {
+   "code": "NH",
+   "state": "New Hampshire",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No active program (provisional)."
+  },
+  {
+   "code": "NJ",
+   "state": "New Jersey",
+   "has_program": true,
+   "headline_pct": 35,
+   "max_pct": 40,
+   "type": "Transferable credit",
+   "min_spend": "$1M or 60% budget",
+   "annual_cap": "$100M",
+   "project_cap": null,
+   "verified_on": "2026-12-17",
+   "notes": "Three pools: $100M general, $150M Studio Partner, $150M Film-lease. 30% within 30 mi of Columbus Circle. Buyback at 95%, capped annually. To 2049.",
+   "programs": [
+    {
+     "id": "nj_general",
+     "name": "Film & Digital Media Tax Credit (standard)",
+     "eligibility": {
+      "setup": "any",
+      "partner_designation": null
+     },
+     "base_pct": 35,
+     "base_pct_within_30mi_columbus_circle": 30,
+     "uplifts": [
+      {
+       "key": "hiring_plan",
+       "label": "Approved hiring plan (25% from distressed areas)",
+       "pct": 4
+      },
+      {
+       "key": "promote_nj",
+       "label": "Promote NJ plan",
+       "pct": 4,
+       "note": "Promote NJ is limited by 1.6(o)4 to studio partners and film-lease production companies"
+      }
+     ],
+     "uplift_cap_pct": 5,
+     "max_pct": 40,
+     "atl_per_person_cap": "$750K",
+     "atl_aggregate_cap": null,
+     "annual_pool": "$100M (per existing canon notes; not restated on the NJEDA page)",
+     "sunset": "2049-06-30",
+     "source": [
+      "https://www.njeda.gov/film/",
+      "https://www.wrapbook.com/blog/new-jersey-partner-programs"
+     ],
+     "verified_on": "2026-12-17"
+    },
+    {
+     "id": "nj_studio_partner",
+     "name": "New Jersey Studio Partner project",
+     "eligibility": {
+      "setup": "studio",
+      "partner_designation": "studio_partner",
+      "partners": [
+       "Lionsgate",
+       "Netflix",
+       "Paramount (Paramount Skydance)"
+      ],
+      "note": "Designated partner has site control of a >=250,000 sq ft NJ facility for >=10 years; max 3 designations, all three awarded as of Oct 2025.",
+      "designation_rule": "Production company with site control of a production facility of at least 250,000 sq ft for at least 10 years; max 3 designations (NJEDA film page)."
+     },
+     "base_pct": 40,
+     "uplifts": [
+      {
+       "key": "hiring_plan",
+       "label": "Approved hiring plan (at least 25% of employees from economically disadvantaged areas, distressed municipalities or certain federal land)",
+       "pct": 4,
+       "open_to": "any approved applicant",
+       "rule": "N.J.A.C. 19:31T-1.6(o)3"
+      },
+      {
+       "key": "promote_nj",
+       "label": "Promote NJ plan (at least 4 of 7 criteria)",
+       "pct": 4,
+       "open_to": "studio partner or film-lease production company",
+       "rule": "N.J.A.C. 19:31T-1.6(o)4"
+      }
+     ],
+     "uplift_cap_pct": 5,
+     "max_pct": 45,
+     "atl_per_person_cap": "$750K",
+     "atl_aggregate_cap": [
+      {
+       "when": "qualified_spend < $25M",
+       "cap": "$18M additional ATL counted per project"
+      },
+      {
+       "when": "qualified_spend >= $25M",
+       "cap": "$72M additional ATL counted per project"
+      },
+      {
+       "when": "feature film, qualified_spend >= $125M",
+       "cap": "$72M additional ATL plus script costs and deferred compensation"
+      }
+     ],
+     "annual_pool": "$150M per fiscal year (own queue; NJEDA text may mean shared with film-lease)",
+     "sunset": "2049-06-30",
+     "source": [
+      "https://www.njeda.gov/film/",
+      "https://www.wrapbook.com/production-incentives/us/studio-partners-nj",
+      "https://mblawfirm.com/insights/new-jersey-film-media-tax-credit-2025/",
+      "https://www.njeda.gov/wp-content/uploads/2026/01/Film-Rules-Special-Adopted_Concurrent-Proposal-11.18.2025.pdf",
+      "https://pub.njleg.gov/Bills/2024/AL25/81_.HTM"
+     ],
+     "verified_on": "2026-12-17",
+     "base_pct_within_30mi_columbus_circle": 40,
+     "uplift_cap_rule": "N.J.A.C. 19:31T-1.6(o)5i: bonuses capped at 5% combined; 1.6(o)5ii: total capped at 45%",
+     "default_uplifts": {
+      "keys": [
+       "promote_nj"
+      ],
+      "pct": 44,
+      "source": "Brian Bell ruling 2026-12-17: a studio partner show (e.g. The Season, Netflix) budgets 44%. Rule text still requires a Promote NJ plan meeting 4 of 7 criteria."
+     },
+     "atl_rule": {
+      "highly_compensated_threshold": 750000,
+      "text": "Pay above $750,000 a person to writers, directors, music directors, producers and performers is excluded; a studio partner may count an additional amount of that excluded pay.",
+      "additional_allowance": [
+       {
+        "when": "qualified_spend < 25000000",
+        "amount": 18000000
+       },
+       {
+        "when": "qualified_spend >= 25000000",
+        "amount": 72000000
+       },
+       {
+        "when": "feature film, qualified_spend >= 125000000, application after 2025-06-30",
+        "amount": 72000000,
+        "also_counts": [
+         "script costs",
+         "deferred compensation, including advances"
+        ]
+       }
+      ],
+      "rule": "N.J.A.C. 19:31T-1.2, highly compensated individual; qualified film production expenses (g)1i-iii (specially adopted 2025-11-18, R.2026 d.001)"
+     },
+     "other_caps": [
+      {
+       "text": "Production insurance premiums, producer fees and rights fees may not exceed 7.5%",
+       "source": "P.L. 2025, c. 81"
+      }
+     ]
+    },
+    {
+     "id": "nj_film_lease",
+     "name": "Film-Lease Production Company",
+     "eligibility": {
+      "setup": "any",
+      "partner_designation": "film_lease",
+      "facilities": [
+       "1888 Studios (Bayonne)"
+      ],
+      "note": ">=50% of principal photography days in NJ and lease at a film-lease facility; plus 50% of shoot days at the facility or facility expenses >=33% of qualified expenses. Credit 35-40%. Facility designation applications paused (NJEDA film page)."
+     },
+     "base_pct": 40,
+     "base_pct_within_30mi_columbus_circle": 35,
+     "uplifts": [
+      {
+       "key": "hiring_plan",
+       "pct": 4
+      },
+      {
+       "key": "promote_nj",
+       "pct": 4
+      }
+     ],
+     "uplift_cap_pct": 5,
+     "max_pct": 45,
+     "atl_per_person_cap": "$750K",
+     "atl_aggregate_cap": [
+      {
+       "when": "qualified_spend < $50M",
+       "cap": "$15M per project"
+      },
+      {
+       "when": "qualified_spend >= $50M",
+       "cap": "$60M per project"
+      }
+     ],
+     "annual_pool": "$150M per fiscal year",
+     "sunset": "2049-06-30",
+     "source": [
+      "https://www.njeda.gov/film/",
+      "https://www.wrapbook.com/blog/new-jersey-partner-programs"
+     ],
+     "verified_on": "2026-12-17"
+    }
+   ],
+   "programs_note": "Program tiers added 2026-09-20 from NJEDA (primary) and Wrapbook. App: findIncentive(region, setup, answers) picks the first program whose eligibility matches, else the flat row. prefill = base_pct + min(sum of chosen uplifts, uplift_cap_pct). The user chooses uplifts and the ATL spend tier; the app never assumes them.",
+   "pending": [],
+   "rejected": [
+    {
+     "field": "review",
+     "value": null,
+     "locator": "The credit is 35% of the qualified film production expenses",
+     "locator_hash": "559976327b07a1cca43c75097456a512",
+     "rejected_at": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "code": "NM",
+   "state": "New Mexico",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 40,
+   "type": "Refundable credit",
+   "min_spend": "None",
+   "annual_cap": "$130M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Cap unresolved: $130M vs $140M rising to $160M by 2028. Needs NM Film Office. [UNRESOLVED]"
+  },
+  {
+   "code": "NY",
+   "state": "New York",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 40,
+   "type": "Refundable credit",
+   "min_spend": "$250K–$1M",
+   "annual_cap": "$700M",
+   "project_cap": null,
+   "atl_aggregate_cap": "40% of all other qualified production costs",
+   "atl_cap_rule": {
+    "pct_of_other_qualified_costs": 40,
+    "covers": "producers, writers, directors, performers (other than background actors with no scripted lines), and composers",
+    "measured": "aggregate across the whole qualified film, not per person",
+    "source": "N.Y. Tax Law Sec. 24(b)(1), Empire State Film Production Credit, definition of qualified production costs: https://www.nysenate.gov/legislation/laws/TAX/24",
+    "verified_on": "2026-10-02"
+   },
+   "verified_on": "2026-12-17",
+   "notes": "Separate $100M independent film pool. ATL per-person $500K cap removed in the FY26 budget (signed 5/9/2025); 40% of other qualified costs aggregate cap remains. The 4/18/2025 ESD guidelines still print the $500K cap: superseded.",
+   "programs": [
+    {
+     "id": "ny_production",
+     "name": "Empire State Film Production Credit",
+     "eligibility": {
+      "setup": "any"
+     },
+     "base_pct": 30,
+     "uplifts": [
+      {
+       "key": "upstate_labor",
+       "label": "Upstate counties: +10% on qualified labor (budget $500K+); all qualified costs there if >50% of PP days there",
+       "pct": 10
+      },
+      {
+       "key": "production_plus",
+       "label": "Production Plus: company (and affiliates) with 2+ applications totalling $100M+ qualified NY costs: +10% on all subsequent films",
+       "pct": 10
+      }
+     ],
+     "levels": [
+      {
+       "level": 2,
+       "who": "company majority owned by a publicly traded entity and/or budget over $15M (guidelines: more than 5% public ownership)",
+       "qpf_rule": "at least 10% of principal photography days at a qualified production facility; Level 2 QPF in NYC",
+       "citations": [
+        "Tax Law 24(a)(2)(ii)",
+        "5 NYCRR 170.2(a), 170.6(a)(7), (b)(4)",
+        "Guidelines p. 4"
+       ]
+      },
+      {
+       "level": 1,
+       "who": "not majority owned by a publicly traded company and budget $15M or less",
+       "qpf_rule": "at least one day of principal photography at a QPF"
+      }
+     ],
+     "atl_rule": "ATL qualified salaries cannot exceed 40% of all other qualified costs; per-person cap removed FY26",
+     "annual_pool": "$700M a year through 2036",
+     "source": [
+      "https://www.esd.ny.gov/new-york-state-film-tax-credit-program-production"
+     ],
+     "verified_on": "2026-12-21",
+     "discrepancy": "ESD page says Level 2 = majority owned by a publicly traded entity; 4/18/2025 guidelines appendix say more than 5%. Pending Brian.",
+     "facility_spend_test": {
+      "rule": "NY qualified production costs at a qualified film production facility (QPF), excluding post production, must equal or exceed 75% of production costs (excluding post) at any film production facility within and without the state.",
+      "mandatory": true,
+      "note": "Not an alternative to the $3M rule. Out-of-state facilities are de facto non-qualified and sit in the denominator.",
+      "citations": [
+       "Tax Law 24(a)(2)(i)",
+       "5 NYCRR 170.6(a)(6), (b)(7)",
+       "Guidelines pp. 4, 25"
+      ]
+     },
+     "location_costs_rule": {
+      "rule": "If QPF facility spend is $3M or more, qualified NY pre-production, location and post-production costs count with no location-days minimum. If under $3M, costs outside a facility count only if NY shooting days outside a facility are at least 75% of all shooting days outside a facility, in and out of NY.",
+      "precondition": "facility_spend_test met",
+      "citations": [
+       "Tax Law 24(a)(2)",
+       "5 NYCRR 170.6(a)(12), (b)(9)",
+       "Guidelines pp. 4-5, 24"
+      ]
+     },
+     "facility_costs": {
+      "includes": [
+       "Facility lease or licensing, including bundled stage costs (power, HVAC)",
+       "Construction and wrap days of sets at any facility: materials, crew salaries, meals, transportation",
+       "Camera roll days at the facility: set operations, crew salaries, equipment rentals, related costs",
+       "Other expenditures at the facility, e.g. production office rented at the facility"
+      ],
+      "citations": [
+       "Guidelines pp. 21-22",
+       "Tax Law 24(b)(2) (expenditures for film production facilities; set construction)",
+       "5 NYCRR 170.2(aa)"
+      ]
+     },
+     "facility_definitions": {
+      "film_production_facility": "A building and/or complex of buildings and improvements and associated back-lot facilities, containing at least one sound stage (Tax Law 24(b)(4); 5 NYCRR 170.2(p)).",
+      "qualified_film_production_facility": "In NY; at least one sound stage with a minimum of 7,000 sq ft of contiguous open production space; NYC facilities meet added standards; certified and listed by ESD (Tax Law 24(b)(5); 5 NYCRR 170.2(h); Guidelines pp. 5, 30).",
+      "sound_stage": "A large interior room or space providing a controlled environment for filming on sets built or assembled for the production (5 NYCRR 170.2(m); Guidelines p. 31)."
+     },
+     "unresolved": [
+      "LED volume / virtual production stage: not addressed by statute, guidelines or regs. In a building with a sound stage it is a film production facility; otherwise unaddressed. PROCUREMENT: MP/TV Office ruling (filmcredits@esd.ny.gov).",
+      "Set build at a scenic shop that is not a film production facility: not addressed. Flag."
+     ],
+     "rule_sources": [
+      {
+       "id": "NY_TAX_LAW_24",
+       "title": "N.Y. Tax Law Sec. 24, Empire State Film Production Credit",
+       "url": "https://www.nysenate.gov/legislation/laws/TAX/24",
+       "revision": "most recent revision 2025-07-11 per page",
+       "source_sha256": "pending"
+      },
+      {
+       "id": "ESD_GUIDELINES_20250418",
+       "title": "ESD NYS Film Tax Credit Program Guidelines with Appendix, 4/18/2025",
+       "url": "https://esd.ny.gov/sites/default/files/media/document/Film_Credit_Guidelines_W_Appendix_20250418_0.pdf",
+       "source_sha256": "pending",
+       "caveat": "Still prints the ATL $500K per-person cap removed in the FY26 budget; check for a newer edition."
+      },
+      {
+       "id": "NYCRR_5_PART170",
+       "title": "5 NYCRR Part 170, Empire State Film Production Tax Credit Program (ESD file film-regs-draft-031926-APPROVED-FINAL)",
+       "url": "https://esd.ny.gov/sites/default/files/media/document/film-regs-draft-031926-APPROVED-FINAL.pdf",
+       "source_sha256": "pending",
+       "caveat": "Marked-up text; adoption/effective date not printed."
+      }
+     ],
+     "rule_sources_note": "Brian approved 2026-12-21. Read from live web pages; saved copies pending (procurement). Re-verify clauses and fill source_sha256 when saved to Prodcution Standard Workspace/NY Film Credit."
+    },
+    {
+     "id": "ny_independent",
+     "name": "Empire State Independent Film Production Credit",
+     "eligibility": {
+      "setup": "independent",
+      "note": "qualified independent film production company; $15M budget cap removed FY26"
+     },
+     "base_pct": 30,
+     "uplifts": [
+      {
+       "key": "production_plus_indie",
+       "label": "Production Plus: 2+ applications totalling $20M+: +5% on subsequent films; at $100M: +10%",
+       "pct": 5
+      },
+      {
+       "key": "upstate_labor",
+       "label": "Upstate counties: +10% on qualified labor",
+       "pct": 10
+      }
+     ],
+     "annual_pool": "$100M per calendar year",
+     "source": [
+      "https://www.esd.ny.gov/new-york-state-independent-film-production-tax-credit-program"
+     ],
+     "verified_on": "2026-12-17"
+    }
+   ],
+   "programs_note": "Studios are not named in NY. Preference comes through Production Plus (repeat $100M+ volume, +10%); studios (Level 2) carry the stricter 10% QPF stage rule."
+  },
+  {
+   "code": "NC",
+   "state": "North Carolina",
+   "has_program": true,
+   "headline_pct": null,
+   "max_pct": 25,
+   "type": "Grant / rebate",
+   "min_spend": "$250K–$1.5M",
+   "annual_cap": "$31M",
+   "project_cap": "$20M film / $25M TV",
+   "verified_on": "2026-08-19",
+   "notes": "Funds obligated through FY2027-28, possibly 2028-29. Per-project caps raised without raising the appropriation."
+  },
+  {
+   "code": "ND",
+   "state": "North Dakota",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No active program (provisional)."
+  },
+  {
+   "code": "OH",
+   "state": "Ohio",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Refundable credit",
+   "min_spend": "$300K",
+   "annual_cap": "$50M + rollover",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "$5M reserved for Broadway/theatrical. Applications are now rolling year-round — the two-round system is gone."
+  },
+  {
+   "code": "OK",
+   "state": "Oklahoma",
+   "has_program": true,
+   "headline_pct": 20,
+   "max_pct": 30,
+   "type": "Rebate",
+   "min_spend": "$25K–$50K",
+   "annual_cap": "$30M",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Cap split by your budget: $7.5M for productions under $7.5M spend, $22.5M above. 30% resident labor flat; non-res BTL 20% flat, no uplifts. Apprentice mandate 2–16. [UNRESOLVED]"
+  },
+  {
+   "code": "OR",
+   "state": "Oregon",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 31.2,
+   "type": "Rebate",
+   "min_spend": "$1M",
+   "annual_cap": "$21.2M",
+   "project_cap": "50% of fund",
+   "verified_on": "2026-08-19",
+   "notes": "25% goods/services, 20% payroll, +6.2% Greenlight. Auction-funded. Benefits qualify; payroll taxes do not. DEI + anti-harassment policies required."
+  },
+  {
+   "code": "PA",
+   "state": "Pennsylvania",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": "None — 60% of budget must be PA",
+   "annual_cap": "$100M",
+   "project_cap": "20% of annual cap",
+   "verified_on": "2026-08-19",
+   "notes": "No dollar minimum, it's a ratio test. 70% financing proof required. Quarterly windows. [UNRESOLVED]"
+  },
+  {
+   "code": "PR",
+   "state": "Puerto Rico",
+   "has_program": true,
+   "headline_pct": 40,
+   "max_pct": 40,
+   "type": "Transferable credit",
+   "min_spend": "$50K",
+   "annual_cap": "$38M",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "FY22's $38M went to four projects. 1% filing fee (max $250K), half due 30 days after decree. New readiness framework FY2026-27."
+  },
+  {
+   "code": "RI",
+   "state": "Rhode Island",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": "$100K",
+   "annual_cap": "$20M",
+   "project_cap": "$7M",
+   "verified_on": "2026-08-19",
+   "notes": "Cap shared with the theatrical credit. Sunset unresolved: 2027 vs 2029. RI's own regulations are stale. [UNRESOLVED]"
+  },
+  {
+   "code": "SC",
+   "state": "South Carolina",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Rebate",
+   "min_spend": "$1M",
+   "annual_cap": "~$16M",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "Formula-derived cap: $10M general fund + 26% of admissions taxes. 30% in-state supplier / 25% out-of-state / 25% resident wages / 20% non-res."
+  },
+  {
+   "code": "SD",
+   "state": "South Dakota",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No tax incentive; some grant funding",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No tax incentive; some grant funding (provisional)."
+  },
+  {
+   "code": "TN",
+   "state": "Tennessee",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 25,
+   "type": "Grant",
+   "min_spend": "$500K",
+   "annual_cap": "Set annually",
+   "project_cap": "None",
+   "verified_on": "2026-09-10",
+   "notes": "Discretionary, not first-come. Minimum is $500K: TEC states a 25% grant on $500,000 or more of Qualified Tennessee Spend, per episode or per project, with no per-project cap. The earlier $200K/$500K self-contradiction on the TEC page is gone as of 2026-09-09."
+  },
+  {
+   "code": "TX",
+   "state": "Texas",
+   "has_program": true,
+   "headline_pct": 25,
+   "max_pct": 31,
+   "type": "Grant",
+   "min_spend": "$250K",
+   "annual_cap": "$300M / biennium",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Tiered 5% / 10% / 25% — 25% only above $1.5M spend. Effective 9/1/25."
+  },
+  {
+   "code": "UT",
+   "state": "Utah",
+   "has_program": true,
+   "headline_pct": 20,
+   "max_pct": 25,
+   "type": "Refundable credit / rebate",
+   "min_spend": "$500K",
+   "annual_cap": "$6.79M + $12M rural",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "Under $1M spend requires 75% UT cast/crew just for the base rate. Credits over $2M paid in installments up to three years. [UNRESOLVED]"
+  },
+  {
+   "code": "VT",
+   "state": "Vermont",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No tax incentive; some grant funding",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "No tax incentive; some grant funding (provisional)."
+  },
+  {
+   "code": "VA",
+   "state": "Virginia",
+   "has_program": true,
+   "headline_pct": 15,
+   "max_pct": 40,
+   "type": "Refundable credit / grant",
+   "min_spend": "$250K (credit); none (grant)",
+   "annual_cap": "$6.5M",
+   "project_cap": "None",
+   "verified_on": "2026-09-10",
+   "notes": "Sunset 1/1/2031. Va. Code § 58.1-439.12:03 now reads \"prior to January 1, 2031\"; the statute has been amended to match the bills, resolving the conflict with the former 1/1/2027 reading. Confirmed against law.lis.virginia.gov (rank-0 legislative source) on 2026-09-09 and again on 2026-09-10. Operative terms unchanged: 15% base, 20% in an economically distressed area, $250,000 minimum. Grant fund has no minimum spend.",
+   "pending": [],
+   "rejected": [
+    {
+     "field": "sunset",
+     "value": "$250,000",
+     "locator": "prior to January 1, 2031, any motion picture production company with qualifying expenses of at least $250,000",
+     "locator_hash": "8b45020c2711a22030730b8aace9907d",
+     "rejected_at": "2026-09-10"
+    },
+    {
+     "field": "review",
+     "value": "$250,000",
+     "locator": "prior to January 1, 2031, any motion picture production company with qualifying expenses of at least $250,000",
+     "locator_hash": "c666b12278b36725c33050e6c538bbdb",
+     "rejected_at": "2026-11-08"
+    },
+    {
+     "field": "review",
+     "value": "$250,000",
+     "locator": "prior to January 1, 2031, any motion picture production company with qualifying expenses of at least $250,000",
+     "locator_hash": "bd52bc6fb3e4ddb694155ccf862e8f91",
+     "rejected_at": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "code": "WA",
+   "state": "Washington",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 45,
+   "type": "Rebate",
+   "min_spend": "$150K–$500K",
+   "annual_cap": "$15M",
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "35% for series 6+ episodes; +10% rural or underrepresented story. Minimums exclude non-resident payroll. Requires union-standard health & retirement on CBA-covered positions."
+  },
+  {
+   "code": "WV",
+   "state": "West Virginia",
+   "has_program": true,
+   "headline_pct": 27,
+   "max_pct": 31,
+   "type": "Transferable credit",
+   "min_spend": "$50K cumulative/yr",
+   "annual_cap": "None",
+   "project_cap": "None",
+   "verified_on": "2026-08-19",
+   "notes": "+4% for 10+ WV residents full-time. Transferee protected from clawback — improves sale price."
+  },
+  {
+   "code": "WI",
+   "state": "Wisconsin",
+   "has_program": true,
+   "headline_pct": 30,
+   "max_pct": 30,
+   "type": "Transferable credit",
+   "min_spend": "$50K–$100K",
+   "annual_cap": "$5M",
+   "project_cap": "$1M",
+   "verified_on": "2026-08-19",
+   "notes": "Transferable, refundable and non-refundable components."
+  },
+  {
+   "code": "WY",
+   "state": "Wyoming",
+   "has_program": false,
+   "headline_pct": null,
+   "max_pct": null,
+   "type": "No program",
+   "min_spend": null,
+   "annual_cap": null,
+   "project_cap": null,
+   "verified_on": "2026-08-19",
+   "notes": "Added 2026-08 — was missing from the prior canon entirely."
+  }
+ ]
 }
