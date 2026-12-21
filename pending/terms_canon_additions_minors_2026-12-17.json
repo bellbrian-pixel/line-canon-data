@@ -3815,6 +3815,305 @@
      "notes": "Read 2026-12-21. All 26 sections of ch. 28-3 searched; only 28-3-8 and 28-3-9.1 (no adult entertainment under 18) touch performers. 11-9-1(b) bars sexualized depiction of under 18 in film."
     }
    ]
+  },
+  {
+   "agreement_id": "UT_LC_MINORS_PERFORMERS",
+   "name": "Utah Code 34-23-207 (performer exemption) and 34-23-501 to 504 (employment of minors in entertainment, trust)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "UT",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Utah Code 34-23"
+    }
+   },
+   "sources": [
+    {
+     "file": "C34-23-P2_1800010118000101.pdf",
+     "url": "https://le.utah.gov/xcode/Title34/Chapter23/C34-23-P2_1800010118000101.pdf",
+     "pages": 3,
+     "bytes": 9106,
+     "sha256": "3a56ca3cea641d4908cff8e588eddeab722bce6949af470afa69105ae5c2dec8",
+     "last_modified": "Thu, 02 May 2024 20:10:44 GMT",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Utah Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "C34-23-P5_2025050720250507.pdf",
+     "url": "https://le.utah.gov/xcode/Title34/Chapter23/C34-23-P5_2025050720250507.pdf",
+     "pages": 7,
+     "bytes": 17229,
+     "sha256": "c6bf3212f46cb6fea61901664ad1b4c3f95d09270b81f3011cca851b533d8681",
+     "last_modified": "Fri, 08 May 2026 08:19:04 GMT",
+     "pdf_dated": "Part 5 effective 5/7/2025; 34-23-501 amended by ch. 324, 2026 General Session",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Utah Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "UT_LC_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "with consent of parent, guardian or custodian, no age limits or restrictions, and the 34-23-202 hours limits do not apply, for acting or performing in a motion picture, theatrical production, performing arts production, radio broadcast or TV production (34-23-207(4))",
+      "permits": "none; parent consent only (34-23-207)",
+      "trust": "if a performer (under 18, rendering artistic or creative services in motion picture, theater, radio, TV or social media content under an employment contract) earned $20,000 or more in the prior calendar year, the parent or guardian must set up a UTMA trust by January 30 and notify the employer; the employer must transfer 15% of gross earnings to the trust, within 30 days after employment ends for terms of 30 days or less, or each regular pay date for longer terms; employer has no further duty after transfer; right of action up to 5 years after age 18 (34-23-501(11), 34-23-502)"
+     },
+     "citation": "Utah Code 34-23-207(4), 34-23-501(11), 34-23-502",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "34-23-502 Minors employed as performers",
+      "clause_hash": "sha256:bb6d0986f409e38c52a9c32ebaee9605c153e14c5589abefa429965c64f5329d",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "34-23-207": "sha256:283c95af9d87873f3b2c09a70f3687f9592e8b45e2292fd3254270d9b646efe7",
+      "34-23-501(11)": "sha256:0666e59be25c7120b018e6dd2deca8a9dfaf110714443a36257340aad05cd020",
+      "34-23-502": "sha256:bb6d0986f409e38c52a9c32ebaee9605c153e14c5589abefa429965c64f5329d"
+     },
+     "notes": "Read 2026-12-21. DOL index (2023) predates Part 5. The 15% trust transfer is a payroll item for any Utah-employed minor performer once the parent gives notice; flag to the payroll company."
+    }
+   ]
+  },
+  {
+   "agreement_id": "VA_DOLI_THEATRICAL_PERMIT",
+   "name": "Virginia Code 40.1-78, 40.1-80.1, 40.1-101, 40.1-102 and 16VAC15-40-50, theatrical permits for minors",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "VA",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Va. Code 40.1, ch. 5"
+    }
+   },
+   "sources": [
+    {
+     "file": "section40.1-101",
+     "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter5/section40.1-101/",
+     "bytes": 30050,
+     "sha256": "710b54b9beaf80d1f739f399b567fe3c4df35024098f67810f4fdc4407b75643",
+     "read_with": "built-in browser; page shows today's date, so byte sha will change by day (40.1-80.1 changed between two fetches); clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/Virginia Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "section40.1-102",
+     "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter5/section40.1-102/",
+     "bytes": 30658,
+     "sha256": "310857b6603ff395b4e84ad4f0fd8dcf700a5dbe9f7acfe6d5c201e3214b20ef",
+     "read_with": "built-in browser; page shows today's date, so byte sha will change by day (40.1-80.1 changed between two fetches); clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/Virginia Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "section40.1-78",
+     "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter5/section40.1-78/",
+     "bytes": 30030,
+     "sha256": "93d447ead7ccf65f2916a55f700832e9a3f3b6593e663f85317d2ff72906a85d",
+     "read_with": "built-in browser; page shows today's date, so byte sha will change by day (40.1-80.1 changed between two fetches); clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/Virginia Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "section40.1-80.1",
+     "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter5/section40.1-80.1/",
+     "bytes": 28339,
+     "read_with": "built-in browser; page shows today's date, so byte sha will change by day (40.1-80.1 changed between two fetches); clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/Virginia Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "16VAC15-40-50",
+     "url": "https://law.lis.virginia.gov/admincode/title16/agency15/chapter40/section50/",
+     "bytes": 33607,
+     "sha256": "f6679ae56eadc1bd0e4e2e1409762040b0138600c5439be3c2bde300e95c74b5",
+     "read_with": "built-in browser; page shows today's date, so byte sha will change by day (40.1-80.1 changed between two fetches); clause hashes are the watch; file not yet saved to Prodcution Standard Workspace/Virginia Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "VA_DOLI_THEATRICAL_PERMIT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16 for the theatrical permit; under 18 for hazardous and sexually explicit bans",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items once a theatrical permit is held",
+      "state_rule": "a child under 16, resident or not, may participate in a drama, play, performance, concert or entertainment if the management of the theater or other public place where it is held secures a Commissioner permit (40.1-101); theatrical performers with a permit are exempt from the 16VAC15-40-30 and -40 hours limits (16VAC15-40-50(1)(e)); 40.1-80.1 hours rules except 40.1-102",
+      "meal": "no child may work more than 5 hours continuously without a 30-minute lunch period (40.1-80.1(B)); not listed as excepted for performers",
+      "permits": "theatrical permit from the Commissioner, applied for at least 5 days before the date; names each child (name, age, sex), the dates, the theaters or places, and the production; issued if the environment is proper, conditions not detrimental to health or morals, and education not neglected; revocable (40.1-102). Not required for nonprofit dance or music recitals or station-selected noncommercial broadcasts (40.1-101)",
+      "open_question": "40.1-101 is written for a theater or other public place. Whether a closed film or TV set needs the permit (and so whether the hours exemption reaches it) is not stated. DOL index says child labor provisions do not apply to motion picture actors; that text was not found in Va. Code ch. 5 or 16VAC15. Brian to rule"
+     },
+     "citation": "Va. Code 40.1-78(C), 40.1-80.1, 40.1-101, 40.1-102; 16VAC15-40-50(1)(e)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "§ 40.1-101. Qualifications as to theaters.",
+      "clause_hash": "sha256:2ecde4c679c1994d3a6d4c934715ab6f88be2eb4283a33cfc05a4147833cb3d8",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "40.1-101": "sha256:2ecde4c679c1994d3a6d4c934715ab6f88be2eb4283a33cfc05a4147833cb3d8",
+      "40.1-102": "sha256:3d58651a9c8dd4729800933d1a07ac74f4776c04d5b01aa8b1dd7fdc8c7aed32",
+      "40.1-78": "sha256:07a04f36afb5f8df08ec60ac498ad7afc31f0f4f6adc1e59733c16fb00f5b850",
+      "40.1-80.1": "sha256:ed32865463f84e90abd4e32e892354df18b20b433a3308af6da77af677fc5b22",
+      "16VAC15-40-50": "sha256:5366bf54ecb40388b1400906f85412c86e13ba6ddd5018c460ff66de793e9021"
+     },
+     "notes": "Read 2026-12-21. All 43 sections of Va. Code 40.1 ch. 5 and all of 16VAC15 searched for actor, performer, theatrical, motion picture. 40.1-109.1 and 109.2 (content creators) not covered here."
+    }
+   ]
+  },
+  {
+   "agreement_id": "WA_LNI_THEATRICAL_MINORS",
+   "name": "Washington RCW 49.12.124 and chapter 296-125 WAC (eff. 2026-07-01), actors and performers under 18",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "WA",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "RCW 49.12; ch. 296-125 WAC"
+    }
+   },
+   "sources": [
+    {
+     "file": "RCW 49.12.124",
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=49.12.124",
+     "bytes": 107781,
+     "sha256": "3e7c2325fd800bfec704723914e889a19cec43d47a8ca7b3c7d7a37d6c07f3dc",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Washington Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "WAC 296-125 full chapter",
+     "url": "https://app.leg.wa.gov/wac/default.aspx?cite=296-125&full=true",
+     "bytes": 249572,
+     "sha256": "3220282b208a0d34b8e6cc4531ea95708da53fc1dcc46e4b4be9b0a8a90dbcda",
+     "pdf_dated": "last update 5/19/26; WSR 26-11-048 (Order 25-21), effective 7/1/26",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Washington Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "WA_LNI_THEATRICAL_MINORS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "every minor under 18 employed as an actor or performer in film, video, audio or theatrical productions (RCW 49.12.124)",
+      "earliest_start": "under 16: 07:00; 16-17: 07:00 school weeks, 05:00 non-school weeks (296-125-101), unless the theatrical variance allows earlier",
+      "latest_before_school_day": "under 16: 19:00; 16-17: 22:00 (296-125-101), unless varied",
+      "latest_before_non_school_day": "under 16: 21:00 Fri, Sat and before a school holiday or vacation, and in non-school weeks; 16-17: 24:00 (296-125-101), unless varied",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "school week: 3 on a day before another school day, else 8; 16 a week; 6 days; not during school hours. Non-school week: 8 a day, 40 a week, 6 days (296-125-101(1))"
+       },
+       {
+        "age": "16-17",
+        "work_hours": "school week: 4 on a day before another school day, else 8; 20 a week; 6 days; not during school hours. Non-school week: 8 a day, 48 a week, 6 days (296-125-101(2))"
+       }
+      ],
+      "meal": "under 16: no more than 4 consecutive hours without an uninterrupted 30-minute meal break (296-125-111); 16-17 rules in 296-125-121",
+      "permits": "minor work permit endorsement on the employer's business license for each location; parent/school authorization form; proof of age; file kept 3 years (296-125-031, -041); for actors and performers the department shall issue the permit and a variance on finding the terms protect health, safety and welfare, based on working conditions, planned schedule, adult supervision and planned education (RCW 49.12.124)",
+      "waiver": "theatrical variance (RCW 49.12.124, RCW 49.12.105; WAC 296-125-151): additional hours, earlier or later, or during school hours, on good cause; L&I form F700-186-000",
+      "under_14": "judge's written order needed before hiring under 14 for store, shop, factory, mine or inside employment (WAC 296-125-018, RCW 26.28.060); whether a film set is 'inside employment' is not stated",
+      "teacher_ratio": "none read"
+     },
+     "citation": "RCW 49.12.124; WAC 296-125-018, -031, -041, -101, -111, -151",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "RCW 49.12.124 Actors or performers",
+      "clause_hash": "sha256:2d80969c99801bbc7eaa51c366e67a1e9c52480247325e571bb5222d6d024f47",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "RCW 49.12.124": "sha256:2d80969c99801bbc7eaa51c366e67a1e9c52480247325e571bb5222d6d024f47",
+      "296-125-018": "sha256:2cf7c3f66d362c063c4ebaafed6847a2b570f99dc82f7d3939c83223314cba83",
+      "296-125-041": "sha256:14ea72fa988d8100903bf2cd559b1ae80199afcdd97a9c04a71da2d21b08729e",
+      "296-125-101": "sha256:771d1156f101e31fb643ef76166daa120655dc2a18d0f4033a0f5979e943c4ee",
+      "296-125-111": "sha256:559948a180ce3f334fca98fc1e1b4753114568f21d4b6d0f3e5b1b94ee848a4e",
+      "296-125-151": "sha256:e157a99896d6fcae3ad181414c3410cc8824015c847622a733b2f97008d4a931"
+     },
+     "notes": "Read 2026-12-21. Chapter 296-125 was rewritten effective 2026-07-01 (WSR 26-11-048); the old Q-and-A sections (0200 to 0772) are repealed. No entertainment-specific hours remain in the WAC: the variance carries the theatrical schedule. Ask L&I what terms a theatrical variance normally grants."
+    }
+   ]
   }
  ]
 }
