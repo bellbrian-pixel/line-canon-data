@@ -2318,6 +2318,418 @@
      "notes": "Read 2026-12-21 from Iowa Code 2027. DOL index (2023) describes an older modeling rule (3 hours a day, 12 a month); current 92.17(3) points to 92.7 instead. 92.7 not read."
     }
    ]
+  },
+  {
+   "agreement_id": "KY_DWS_MINORS_PERFORMER_EXEMPT",
+   "name": "Kentucky KRS 339.210(1), actors and performers outside 'gainful occupation'",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "KY",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "KRS 339.210(1)"
+    }
+   },
+   "source": {
+    "file": "KRS339_210(K).pdf",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55023",
+    "pages": 1,
+    "bytes": 10292,
+    "sha256": "2ad08d9642d6a2d423ec9bae043917d6a0975cfc4f12eaceb2d6567eb5cac8cd",
+    "effective": "2024-07-15",
+    "read_on": "2026-12-21",
+    "read_with": "pdf.js 4.0.379 in the built-in browser; sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Kentucky Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "KY_DWS_MINORS_PERFORMER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "'gainful occupation' in KRS 339.210 to 339.450 does not include employment as an actor or performer in motion pictures, theatrical, radio or television productions, so the child labor chapter does not reach performers",
+      "permits": "none"
+     },
+     "citation": "KRS 339.210(1)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(1) \"Gainful occupation\" does not include",
+      "clause_hash": "sha256:daf69856bc2d29ea1969ff987f74af2683d358910174473e82567c761be25847",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "339.210(1)": "sha256:daf69856bc2d29ea1969ff987f74af2683d358910174473e82567c761be25847"
+     },
+     "notes": "Read 2026-12-21."
+    }
+   ]
+  },
+  {
+   "agreement_id": "MT_DLI_MINORS_PERFORMER_EXEMPT",
+   "name": "Montana MCA 41-2-104(5), actors, models and performers exempt",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "MT",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "MCA 41-2-104(5)"
+    }
+   },
+   "source": {
+    "file": "0410-0020-0010-0040.html",
+    "url": "https://mca.legmt.gov/bills/mca/title_0410/chapter_0020/part_0010/section_0040/0410-0020-0010-0040.html",
+    "bytes": 11815,
+    "sha256": "0f17700cb8a148657d2b21cd562ee2cccfc477a381babd9d6cd2eac5d61a214f",
+    "edition": "MCA 2025",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; archive.legmt.gov redirects to mca.legmt.gov; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Montana Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "MT_DLI_MINORS_PERFORMER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "the Child Labor Standards Act (Part 1) does not apply to a minor employed as an actor, model or performer",
+      "permits": "none"
+     },
+     "citation": "MCA 41-2-104(5)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "41-2-104. Exemptions. The provisions",
+      "clause_hash": "sha256:9be411feb4216edcbd374cc1f1feb93e07a6da75b7cbcb931b6a666ba81f2d6d",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "41-2-104": "sha256:9be411feb4216edcbd374cc1f1feb93e07a6da75b7cbcb931b6a666ba81f2d6d"
+     },
+     "notes": "Read 2026-12-21."
+    }
+   ]
+  },
+  {
+   "agreement_id": "SC_LLR_MINORS_PERFORMER_EXEMPT",
+   "name": "South Carolina Code Regs. 71-3105(d), actors and performers exempt",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "SC",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "S.C. Code Regs. 71-3105(d); S.C. Code 41-13-20"
+    }
+   },
+   "source": {
+    "file": "Chapter 71.pdf",
+    "url": "https://www.scstatehouse.gov/coderegs/Chapter%2071.pdf",
+    "pages": 187,
+    "bytes": 813134,
+    "sha256": "0588010434f5e08644520984a8eccb6ca60c1c38cf399e0cddd0fe657892ce8d",
+    "last_modified": "Tue, 23 Sep 2025 15:31:19 GMT",
+    "read_on": "2026-12-21",
+    "read_with": "pdf.js 4.0.379 in the built-in browser; sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/South Carolina Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "SC_LLR_MINORS_PERFORMER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "the child labor regulations do not apply to any employee engaged as an actor or performer in motion pictures, radio or television productions, or theatrical productions",
+      "permits": "none"
+     },
+     "citation": "S.C. Code Regs. 71-3105(d); S.C. Code 41-13-20",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(d) The provisions of this Article do not apply with respect to any employee engaged as an actor",
+      "clause_hash": "sha256:8a2dd8b64f65dcadf7524be1161935ff1f56fc12e8d07734645d37856e35de18",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "71-3105(d)": "sha256:8a2dd8b64f65dcadf7524be1161935ff1f56fc12e8d07734645d37856e35de18"
+     },
+     "notes": "Read 2026-12-21."
+    }
+   ]
+  },
+  {
+   "agreement_id": "WV_DOL_MINORS_PERFORMERS",
+   "name": "West Virginia Code 21-6-1(4), actors and performers under 14 permitted",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "WV",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "W. Va. Code 21-6-1(4)"
+    }
+   },
+   "source": {
+    "file": "21-6-1",
+    "url": "https://code.wvlegislature.gov/21-6-1/",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; clause hash only; file not yet saved to Prodcution Standard Workspace/West Virginia Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "WV_DOL_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "a child under 14 may be employed as an actor or performer in motion pictures, theatrical, radio or television productions (21-6-1(4))",
+      "open_question": "21-6-1 lifts only the under-14 ban. Whether the rest of Article 6 (hours, work certificates) binds performers was not read. DOL index says no permit or certificate is needed. Brian to rule or read 21-6-2 onward",
+      "permits": "not read"
+     },
+     "citation": "W. Va. Code 21-6-1(4)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "§21-6-1. ",
+      "clause_hash": "sha256:18d446484a871e9ad9db93b4243c391499784058b40d3c1bf97b7cc5c03192f1",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "21-6-1": "sha256:18d446484a871e9ad9db93b4243c391499784058b40d3c1bf97b7cc5c03192f1"
+     },
+     "notes": "Read 2026-12-21."
+    }
+   ]
+  },
+  {
+   "agreement_id": "WI_DWD_MINORS_PERFORMERS",
+   "name": "Wisconsin Stat. 103.78, minors in public exhibitions, broadcasts and modeling",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "WI",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Wis. Stat. 103.78"
+    }
+   },
+   "source": {
+    "file": "statutes/103/78",
+    "url": "https://docs.legis.wisconsin.gov/statutes/statutes/103/78",
+    "read_on": "2026-12-21",
+    "read_with": "built-in browser; clause hash only; file not yet saved to Prodcution Standard Workspace/Wisconsin Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "WI_DWD_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "103.64 to 103.82 do not forbid a minor under 18 performing in any studio, circus, theatrical or musical exhibition, concert, festival, radio or TV broadcast, or modeling; no labor permit required",
+      "conditions": "not detrimental to life, health, safety or welfare; no interference with schooling, with education equivalent to full-time school for under 16 and part-time for 16-17 non-graduates; parent or guardian at all rehearsals, appearances and performances for under 16; not in a roadhouse, cabaret, dance hall, night club or tavern (dinner theater allowed)",
+      "permits": "none"
+     },
+     "citation": "Wis. Stat. 103.78",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Nothing contained in",
+      "clause_hash": "sha256:bba5a9a5b9346484447a09e10800318836bfc4d64c31cb37160d22b8e60ee681",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "103.78(1)": "sha256:bba5a9a5b9346484447a09e10800318836bfc4d64c31cb37160d22b8e60ee681"
+     },
+     "notes": "Read 2026-12-21. 'Studio' read as covering film; statute does not name motion pictures. Education equivalent to full-time school is a state condition SAG Sec. 50 may not match."
+    }
+   ]
+  },
+  {
+   "agreement_id": "TN_TDLWD_MINORS_ENTERTAINER",
+   "name": "Tennessee Code 50-5-107(7), musicians and entertainers exempt from the Child Labor Act",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "TN",
+    "follows_minor": {
+     "rule": "not read",
+     "citation": "T.C.A. 50-5-107 (not read)"
+    }
+   },
+   "source": {
+    "url": null,
+    "read_on": null,
+    "note": "official Tennessee Code is not published on a free state site"
+   },
+   "terms": [
+    {
+     "term_id": "TN_TDLWD_MINORS_ENTERTAINER.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "procurement": "need official T.C.A. 50-5-107(7) (musician or entertainer exemption, except 50-5-106(20)) and Part 2 (Tennessee Protection of Minor Performers Act, 50-5-201 et seq., court-approved contracts and set-aside). Brian likely has a Lexis or state source",
+      "hours": []
+     },
+     "citation": "T.C.A. 50-5-107(7) (not read)",
+     "status": "SOURCE_NOT_READ",
+     "watch": null,
+     "clause_hashes": {},
+     "notes": "Do not load until read."
+    }
+   ]
   }
  ]
 }
