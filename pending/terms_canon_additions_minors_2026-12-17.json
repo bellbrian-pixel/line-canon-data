@@ -969,6 +969,137 @@
      "notes": "Read 2026-12-18. Waiver limits are AGO policy under s.60 and s.104, not statute text; Brian to confirm treating the AGO sheet as the governing source. 16-17 time of day is AGO non-enforcement, not a waiver. Open: c.149 ss.86-89 work permit text; c.149 s.65-66 (16-17 hours) not read. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "PA_DLI_MINORS_PERFORMANCE",
+   "name": "Pennsylvania Child Labor Act, Section 5: employment of minors in a performance (Act 151 of 2012, 43 P.S. 40.5)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "PA",
+    "follows_minor": {
+     "rule": "none found: applies to performances in Pennsylvania; foreign nationals in PA 35 days or less a year are exempt from trust and education (5(h))",
+     "citation": "Act 151 of 2012 Sec. 5(h); no extraterritorial clause read"
+    }
+   },
+   "sources": [
+    {
+     "file": "2012 Act 151 (HTML)",
+     "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?11&iFrame=true&txtType=HTM&SessYr=2012&SessInd=0&ActNum=0151.",
+     "bytes": 147244,
+     "sha256": null,
+     "note": "byte sha changes every fetch (243a8320 then 6e5fe897 on 12/21); page text sha 7223e154 recorded; use clause hashes",
+     "page_text_sha256": "7223e15467b313c4f1d55c5c7f3a304704f1ceed9dafa9d51a8ee5ffb92d47f1",
+     "page_text_variant": "html_page_text",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Pennsylvania Minors/"
+    },
+    {
+     "file": "Chronological History, Act 151 of 2012",
+     "url": "https://www.palegis.us/statutes/unconsolidated/chron-history?SESSYR=2012&SESSIND=0&ACTNUM=151",
+     "read_on": "2026-12-21",
+     "note": "later acts amend Secs. 2, 4, 7 and 9 only (2015 No.44; 2020 No.22; 2022 Nos.117 and 155; Oct. 22, 2026 No.78). Sec. 5 unamended, so the 2012 text is current."
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "PA_DLI_MINORS_PERFORMANCE.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 18; not high school graduates or minors exempt from compulsory attendance (5(l))",
+      "earliest_start": "05:00",
+      "latest_before_school_day": "22:00",
+      "latest_before_non_school_day": "00:30",
+      "turnaround": "12 hours from dismissal to next call; if school starts sooner, minor is schooled next day at the employer's place of business (5(d)(11))",
+      "hours": [
+       {
+        "age": "under 6 months",
+        "location_hours": 2
+       },
+       {
+        "age": "6 months-2",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "2-6",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-9",
+        "location_hours": 8,
+        "work_hours": 4
+       },
+       {
+        "age": "9-16",
+        "location_hours": 9,
+        "work_hours": 5
+       },
+       {
+        "age": "16-18",
+        "location_hours": 10,
+        "work_hours": 6
+       }
+      ],
+      "hours_window": "within a 24-hour period; meal of 30 to 60 minutes not counted toward presence or work time (5(d)(8))",
+      "school_day_extension": "14-17 with school permission: up to 8 hours in 24 for up to 2 consecutive days (5(d)(7))",
+      "teacher_trigger": "from day 1 if guaranteed 3+ consecutive days; otherwise from the 3rd day of missed instruction; also during a hiatus when school is in session (5(f)(1)-(3))",
+      "teacher_ratio": "1 per 10 minors; 1 per 20 if all within two grade levels (5(f)(4))",
+      "parent": "parent or guardian permitted within sight or sound at all times (5(b)(5))",
+      "permits": "entertainment permit from L&I for every minor before performing (rehearsal counts); valid up to 6 months; signed by employer and parent; physician certification for infants under 1 month; school verification for performances in school hours (5(b), (c))",
+      "live_limits": "live productions: 3 performances a day, 10 a calendar week (5(b)(3))",
+      "prohibited": "sexual exploitation; boxing or wrestling (except noncontact portrayal); high-danger stunts; hazardous acrobatics; dangerous weapons or pyrotechnics; FLSA hazardous occupations (5(b)(4))",
+      "trust": "if residuals are payable or earnings exceed $2,500: employer transfers at least 15% of gross; within 30 days of last day if 30 days or less, else every payroll period; to State Treasurer if no account notice within 15 days (5(e))",
+      "waiver": "one-day performance: department may waive any requirement except infant physician certification (5(c)(7)). Otherwise written request at least 48 hours ahead with parent written permission (5(g))",
+      "cba": "a CBA or contract with more stringent requirements is not superseded (5(i)(3))"
+     },
+     "citation": "Act 151 of 2012 (Child Labor Act) Sec. 5(b)-(l), 43 P.S. 40.5",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(d) Working hours for child performers",
+      "clause_hash": "sha256:26553efbe7e43fae17766868601858b2e30c3b44ed29e35f3beac9b4dc07151a",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "5(b)": "sha256:db9a2c854a0d705d3b36e89a03bf47ff6bf20062e12796daf8067279dd05ef18",
+      "5(c)": "sha256:01d0ab2cfe6cb6d954ce518f635041431ac097fe3bc083aee44d9f479281df21",
+      "5(d)": "sha256:26553efbe7e43fae17766868601858b2e30c3b44ed29e35f3beac9b4dc07151a",
+      "5(d)(10)": "sha256:22a3c28ab68a2388f08e31f22d100509182e9d2ec2c28a13c817f33bb384bfad",
+      "5(e)": "sha256:341bb875044c0ae0e6296697382ebbcc3ce2c5f5df83ba7bb0490e8e5b42855a",
+      "5(f)": "sha256:433a372e75c0b3edcfa89ff1398e62632cf1069badf9dcb36a00097a6db32246",
+      "5(f)(4)": "sha256:3361dc5af37be94e76ebdd438cbfe9626aea020f173e9e5ff096365b82cc3b51",
+      "5(g)": "sha256:1fd3edd30e654cb30951348c4a6f42dcd02802173e9838f614a66b3a0e8977c8",
+      "5(i)": "sha256:00d353b645d430764aebf53fab49c08569b220ad80828d563fe3b38fc737b54a",
+      "5(l)": "sha256:5b37b8a68e75d899f4ba6b598c261ffb77f4b6f016b83c1200dfff98caa30219",
+      "chron history table": "sha256:7fc2ba9a3050b76623e869ff09985dc52a352195e0fbbd93c0fe4ff0864649d8"
+     },
+     "notes": "Read 2026-12-21 from palegis.us. Same presence/work chart as NY and IL but 16-17 capped at 6 work hours (NY 6 school day / 9 non-school). Open: 34 Pa. Code Ch. 11 Subch. A predates Act 151 and cites the repealed 1915 Child Labor Law; not used. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
