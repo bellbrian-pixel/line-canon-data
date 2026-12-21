@@ -2081,6 +2081,115 @@
      "notes": "Read 2026-12-21. The site asks readers not to scrape; the watcher should fetch this one section page, or use the site's bulk download. Open: 32-202 (hours for minors under 18) interplay with a 32-206 permit. Compare each item with SAG Sec. 50; apply the stricter."
     }
    ]
+  },
+  {
+   "agreement_id": "HI_DLIR_THEATRICAL_EMPLOYMENT",
+   "name": "Hawaii HRS 390-2(d) and HAR 12-25-22 to 12-25-24, theatrical employment of minors",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "HI",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "HAR 12-25-22"
+    }
+   },
+   "sources": [
+    {
+     "file": "12-25.pdf",
+     "url": "https://labor.hawaii.gov/wsd/files/2013/01/12-25.pdf",
+     "pages": 16,
+     "bytes": 72258,
+     "sha256": "47a74a3dbe435d0803a8169311f2c02539b51e16a68a939274e053e9f5793ce1",
+     "last_modified": "Tue, 08 Jan 2013 01:50:09 GMT",
+     "pdf_dated": "Subch. 2 eff. 1981-10-05, am. 1999-12-27",
+     "read_on": "2026-12-21",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; linked from labor.hawaii.gov/wsd/find-a-law; file not yet saved to Prodcution Standard Workspace/Hawaii Minors/"
+    },
+    {
+     "file": "HRS_0390-0002.htm",
+     "url": "https://capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0390/HRS_0390-0002.htm",
+     "bytes": 5609,
+     "sha256": "b4ed96cc50f967c30a40abe29bfe97b76a8872ec3c7a5135273acfe372ae91b8",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; byte sha stable across two fetches"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "HI_DLIR_THEATRICAL_EMPLOYMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "theatrical rules for under 16; under 14 needs the 12-25-22 conditions; every minor under 18 needs a certificate of employment (HRS 390-2)",
+      "earliest_start": "none read",
+      "latest_before_school_day": "under 6: 19:00; 6-13: 20:30; 14-15: 21:30",
+      "latest_before_non_school_day": "under 6: 19:00; 6-13: 22:30; 14-15: 23:30",
+      "turnaround": "none read",
+      "hours": [
+       {
+        "age": "under 6",
+        "work_hours": 2
+       },
+       {
+        "age": "6-9",
+        "work_hours": 3
+       },
+       {
+        "age": "10-13",
+        "work_hours": 4
+       },
+       {
+        "age": "14-15",
+        "work_hours": 8
+       }
+      ],
+      "combined": "work plus school no more than 10 hours a day; no more than 4 nights in a calendar week (12-25-23(a)(3)-(4))",
+      "counts_as_work": "rehearsal and coaching for a public performance, and waiting to appear (12-25-23(b))",
+      "under_14": "written consent of resident parent filed with the director; minor accompanied by that person or their designee; school statement of satisfactory attendance if during the school year; work only when not legally required to attend school or excused (12-25-22)",
+      "permits": "certificate of employment; employer applies on DLIR forms signed by employer, parent and minor (12-25-24; HRS 390-2(d)(3))",
+      "waiver": "director may extend time, hours and days on written application for good cause, with conditions on rest, transport, supervision and tutoring; decided within 60 days of a complete application (12-25-23(c))",
+      "teacher_ratio": "none read"
+     },
+     "citation": "HRS 390-2(d); HAR 12-25-22, 12-25-23, 12-25-24",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "§12-25-23 Hours and conditions of employment.",
+      "clause_hash": "sha256:149a03017aaeb0e1a28b208e0eee919d120471a312b44c1516b95bc156ddbe6b",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "12-25-22": "sha256:f3fc52e919f755a50912d287f2e044493a2c446a9973808f4c671d64a0b55fe8",
+      "12-25-23": "sha256:149a03017aaeb0e1a28b208e0eee919d120471a312b44c1516b95bc156ddbe6b",
+      "12-25-23(c)": "sha256:cc382d25c3df7e5a5f09e2b161677eebfda0d3ea56b0ded9cc4939e9f4b18e8a",
+      "12-25-24": "sha256:c13d603b571e515c421592224147629ebd8fc30a007fd25326a01be2147853c4",
+      "HRS 390-2(d) (html_text)": "sha256:4fa24b4d917d3ce2e4b98a0dc51f76abd7c6001283c056f8c36a5c0226edae87"
+     },
+     "notes": "Read 2026-12-21. Variance can take up to 60 days: plan Hawaii waivers early. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
