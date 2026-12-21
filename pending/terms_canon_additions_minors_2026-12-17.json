@@ -3216,6 +3216,605 @@
      "notes": "Do not load until read from the official source. Same handling as TN."
     }
    ]
+  },
+  {
+   "agreement_id": "NE_DOL_PERFORMING_ARTS_PERMIT",
+   "name": "Nebraska Rev. Stat. 48-302 to 48-313 and 48-310.01, children under 16, performing arts special permit",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NE",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Neb. Rev. Stat. 48-301 to 48-313"
+    }
+   },
+   "sources": [
+    {
+     "file": "statutes.php 48-310.01",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=48-310.01",
+     "bytes": 22527,
+     "read_with": "built-in browser; byte sha changes every fetch; clause hashes only; file not yet saved to Prodcution Standard Workspace/Nebraska Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "statutes.php 48-310",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=48-310",
+     "bytes": 24986,
+     "read_with": "built-in browser; byte sha changes every fetch; clause hashes only; file not yet saved to Prodcution Standard Workspace/Nebraska Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "statutes.php 48-304",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=48-304",
+     "bytes": 25021,
+     "read_with": "built-in browser; byte sha changes every fetch; clause hashes only; file not yet saved to Prodcution Standard Workspace/Nebraska Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "statutes.php 48-302",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=48-302",
+     "bytes": 26044,
+     "read_with": "built-in browser; byte sha changes every fetch; clause hashes only; file not yet saved to Prodcution Standard Workspace/Nebraska Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "NE_DOL_PERFORMING_ARTS_PERMIT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16; no state entertainment rules for 16-17",
+      "earliest_start": "06:00 (48-310(1))",
+      "latest_before_school_day": "under 14: 20:00; 14-15: 22:00 (48-310(1))",
+      "latest_before_non_school_day": "same; after 22:00 only with certificate endorsement, no school next day, 14-15 minor's signed consent, and a Department special permit after inspection, up to 90 days (48-310(1))",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "8 a day; 48 a week (48-310(1))"
+       }
+      ],
+      "permits": "employment certificate on file for every child under 16, approved by the school principal or, for a child residing outside Nebraska, the Department of Labor (48-302(1), 48-303); under 14 a certificate issues only for a school-sponsored employment program (48-304)",
+      "waiver": "Department of Labor special permit for a performer in the performing arts (musical and theatrical presentations, including motion picture, theatre, radio and TV) waiving any requirement or restriction of 48-302 to 48-313, in the child's best interests, on conditions the Department sets; written parent consent required; fee by rule (48-310.01)",
+      "under_14": "without a 48-310.01 special permit, a child under 14 cannot get an employment certificate outside a school program (48-304)",
+      "coverage_note": "'employment' in 48-301 excludes work for which the employer is not liable for Nebraska unemployment combined tax (48-301(1))",
+      "teacher_ratio": "none read",
+      "procurement": "Commissioner of Labor rule setting the 48-310.01 fee and any permit conditions; not read"
+     },
+     "citation": "Neb. Rev. Stat. 48-301, 48-302, 48-303, 48-304, 48-310, 48-310.01",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "48-310.01. Performing arts",
+      "clause_hash": "sha256:32a58ab3726d87478ab709fd73ae71726c4348200ac461fb8034d8f8fcac1339",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "48-310.01": "sha256:32a58ab3726d87478ab709fd73ae71726c4348200ac461fb8034d8f8fcac1339",
+      "48-310(1)": "sha256:78929019f4b00b907af82a472529ce7252a49084eff79259940e9284302e0a44",
+      "48-304": "sha256:1e9a79900ed53cb7f10defd4af37d7c376ec511863352be48ddfaea47e46c31c",
+      "48-302(1)": "sha256:5c2dec96ba57bcafce717f93910e90832838505edc02205f52f3e8019b39d53a"
+     },
+     "notes": "Read 2026-12-21. 48-302 and 48-303 amended by LB847 eff. 2026-07-18; 48-307 repealed by LB847. Plan on the 48-310.01 special permit for any minor performer under 16."
+    }
+   ]
+  },
+  {
+   "agreement_id": "NV_LC_MINORS_PERFORMER_EXEMPT",
+   "name": "Nevada NRS 609.185, 609.240, 609.245, 609.250, motion picture performers",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "NV",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "NRS ch. 609"
+    }
+   },
+   "sources": [
+    {
+     "file": "NRS-609.html",
+     "url": "https://www.leg.state.nv.us/NRS/NRS-609.html",
+     "bytes": 65643,
+     "sha256": "3f9717544db25f5f243fe2f300e50a242bede88e7d8cd01d9df7751775cd18ea",
+     "pdf_dated": "Rev. 9/9/2026 (2026R1)",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Nevada Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "NV_LC_MINORS_PERFORMER_EXEMPT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "a performer in the production of a motion picture (film for theater or TV, videodisc or videotape, industrial, training or educational film, TV commercial) is excluded from the under-16 8-hour day and 40-hour week (609.240(1)), from the 11 PM to 6 AM school-night limit for high school students 16-18 (609.240(2), which also excludes stage or theatrical performers), from the judge's written permission for under 14 (609.245), and from the under-14 school-hours ban (609.250)",
+      "permits": "none for motion picture performers",
+      "other": "minor contracts for artistic or creative services can be court approved with earnings set aside (609.400 to 609.570); casino entertainment rules (609.210(6), ch. 392) not covered here"
+     },
+     "citation": "NRS 609.185, 609.240, 609.245, 609.250",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "1. No child under the age of 16 years may be employed, permitted or suffered to work at any gainful",
+      "clause_hash": "sha256:f118245b8564d311d6446bf81a54eb6e7e5dbe1511cb40f6d1188fe1254df7a0",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "609.185": "sha256:6ea45d93d0157b5f45a85eb04d6a8eb632bf1313d77ac6e0b3a3bd82d031b875",
+      "609.240": "sha256:f118245b8564d311d6446bf81a54eb6e7e5dbe1511cb40f6d1188fe1254df7a0",
+      "609.245": "sha256:3f5218c81c19181584060774a87f84544498db1813b47ec1f21d8c97345d97ec",
+      "609.250": "sha256:5004712522f17c1cde47cb80952932d640182c60a96d526f19646bfdabca0616"
+     },
+     "notes": "Read 2026-12-21 from the whole-chapter page (rev. 9/9/2026). Anchors are body text, not the table of contents. Hazardous-occupation bans in 609.190 and 609.210 still apply to all minors."
+    }
+   ]
+  },
+  {
+   "agreement_id": "OK_ODOL_MINORS_PERFORMERS",
+   "name": "Oklahoma 40 O.S. 71, 75, 76, 77, employment of children under 16",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "OK",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "40 O.S. 71 to 89"
+    }
+   },
+   "sources": [
+    {
+     "file": "DeliverDocument 77429 (40 O.S. 71)",
+     "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=77429",
+     "bytes": 18087,
+     "sha256": "269ab77c946529028abd755be24e06bc9dbda8465521964a934d7fabd316e5e7",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Oklahoma Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "DeliverDocument 77434 (40 O.S. 75)",
+     "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=77434",
+     "bytes": 16894,
+     "sha256": "2cd320d70dfce34ebc2bc4e48436ff05af2f8365f04ab6482e0785e3b9984043",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Oklahoma Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "DeliverDocument 77435 (40 O.S. 76)",
+     "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=77435",
+     "bytes": 15726,
+     "sha256": "19f03025e33111db39ef77b7fc9eb92057abc65826122323e1eb83eb14d9571d",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Oklahoma Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "DeliverDocument 77436 (40 O.S. 77)",
+     "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=77436",
+     "bytes": 2304,
+     "sha256": "05e5de3c45c60049d458b141df1894a0ca8956c2001972cd88220f629ff71068",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Oklahoma Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "OK_ODOL_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16",
+      "earliest_start": "07:00 for occupations in 71 (76)",
+      "latest_before_school_day": "19:00 (76)",
+      "latest_before_non_school_day": "21:00 June 1 to Labor Day; other non-school nights 21:00 only if the employer is not FLSA-covered (76)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "under 16",
+        "work_hours": "3 on a school day; 8 on a non-school day; 18 in a school week; 40 in a non-school week; any gainful occupation other than agriculture or domestic service (75(A))"
+       }
+      ],
+      "meal": "no more than 5 consecutive hours without a 30-minute rest; 1 hour cumulative rest per 8 consecutive hours (75(C))",
+      "state_rule": "under 16 may work only in occupations the FLSA permits (71); FLSA 29 U.S.C. 213(c)(3) exempts actors and performers in motion pictures, theatrical, radio or TV productions, so acting is a permitted occupation",
+      "permits": "age and schooling certificate furnished by parent and kept by employer for under 16; does not apply to children who are not Oklahoma residents performing in a licensed theatre, motion picture theatre or other place of public amusement (77)",
+      "open_question": "DOL index says minor entertainers are exempt from all Oklahoma law as independent contractors. As written, 75 applies to any gainful occupation, with no performer exception, and 77's nonresident exception names theatres and places of public amusement, not film sets. Brian to rule whether 75 and 76 bind minor actors on Oklahoma film sets",
+      "teacher_ratio": "none read",
+      "procurement": "OAC 380:15 (Department of Labor child labor rules); not read"
+     },
+     "citation": "40 O.S. 71, 75, 76, 77",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "A. No child under the age of sixteen (16) years shall be employed",
+      "clause_hash": "sha256:a8e8c819eadd781c08762594993be7210e57738c88c4a6fa3c813d29a2722044",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "71": "sha256:461e62223238c8ac978840bb8d736b1dd5283b4581b813854dfbb5fd68d2d755",
+      "75": "sha256:a8e8c819eadd781c08762594993be7210e57738c88c4a6fa3c813d29a2722044",
+      "76": "sha256:0a0965cb8ab512a32665e148f67a787bf33addc94a86760484b60d4769950896",
+      "77": "sha256:2405c2ba6bf0572b363836029b304b742cb9f208a51c5a6d0d9af6168a279cd0"
+     },
+     "notes": "Read 2026-12-21 on oscn.net (Oklahoma State Courts Network). 72.1 read (occupation bans; no performer item). 75(B): 'in session' is first Tuesday after Labor Day through May 31."
+    }
+   ]
+  },
+  {
+   "agreement_id": "OR_BOLI_MINORS_ENTERTAINMENT",
+   "name": "Oregon OAR 839-021-0300 to 839-021-0380, employment of minors in the entertainment industry",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "OR",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "OAR 839-021-0300 to 0380"
+    }
+   },
+   "sources": [
+    {
+     "file": "displayDivisionRules 3846 (OAR 839-021)",
+     "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3846",
+     "bytes": 173223,
+     "read_with": "built-in browser, Oregon Secretary of State OARD; byte sha changes every fetch; clause hashes only; file not yet saved to Prodcution Standard Workspace/Oregon Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "OR_BOLI_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 18; entertainment rules prevail over the general minors rules where they conflict (0305)",
+      "earliest_start": "over 6 months to 13: 07:00; 14-17: 05:30; infants 15 days to 6 months: 09:00 to 16:30 only (0335(8)-(9))",
+      "latest_before_school_day": "over 6 months-5: 18:30; 6-8: 19:30; 9-10: 21:00; 11-14: 21:30; 15-17: 22:00 (0335(7))",
+      "latest_before_non_school_day": "same, except 15-17: 00:30 (0335(7)(e))",
+      "turnaround": "12 hours after the working day before the next day of work or school (0335(10))",
+      "hours": [
+       {
+        "age": "14-17",
+        "work_hours": "11 at place of employment incl. rest, meals and instruction"
+       },
+       {
+        "age": "10-13",
+        "work_hours": "10"
+       },
+       {
+        "age": "6-9",
+        "work_hours": "9"
+       },
+       {
+        "age": "4-5",
+        "work_hours": "7, or 8 if transported"
+       },
+       {
+        "age": "2-3",
+        "work_hours": "6 incl. 3 rest, recreation and meals (school not in session)"
+       },
+       {
+        "age": "1-2",
+        "work_hours": "5 incl. 2.5 rest"
+       },
+       {
+        "age": "over 6 months-1",
+        "work_hours": "4 incl. 2 rest"
+       },
+       {
+        "age": "15 days-6 months",
+        "work_hours": "2, no more than 20 minutes work"
+       }
+      ],
+      "counts_as_work": "time at the place of employment includes transport between studio or location HQ and location, makeup, hair, wardrobe and rehearsal (0335(4)); no more than 6 consecutive days, counting travel days over 4 hours and school days (0335(1)-(2))",
+      "school": "release from the school superintendent when absence exceeds 5 days; under 16: at least 3 hours instruction a weekday by an Oregon-certified teacher (or home-state certified for traveling minors) when school is in session and absence exceeds 5 days (0325)",
+      "teacher_ratio": "supervisors: 1 per 9 or fewer minors, 1 per each 10 or part (0330); teacher ratio not stated",
+      "infants": "no minors under 15 days; under 1 year only on demonstrated need with letter application, parent statement, physician statement, and a registered nurse present (0355(2)-(4)); under 6 months not under lights over 100 foot-candles more than 30 seconds (0350(3))",
+      "permits": "long term (over 5 working days): employment certificate under 0220 to 0248 (0310(1)); short term (5 or fewer): special permit under 0255 or certificate, or employer registration with 24-hour notice to the Child Labor Unit (0310(2)-(3), 0320); under 14: Bureau employment permit, joint application (0246)",
+      "waiver": "special hours variance by letter (0315); waiver of 0335(1)-(9) by letter, or by phone in an emergency (0335(11)); school release and instruction waiver (0325(4))",
+      "other": "parent access at all times; safe rest and play place; workers' comp; emergency transport available; no undue emotional stress (0350)"
+     },
+     "citation": "OAR 839-021-0246, 0300, 0305, 0310, 0315, 0320, 0325, 0330, 0335, 0350, 0355",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(1) No minor may be employed to work more than six consecutive days.",
+      "clause_hash": "sha256:363222f31120957395ddd738aa6f69625bcc1286c79482b8ff92b9503cd5f9c4",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "0246": "sha256:3be2f86e60edaacdca59fc7a16febe58d9041aae654af4525f4887109caf40e6",
+      "0300": "sha256:65e1834bce77ab4ed233e3960850c62d98f73722aa8349e25eb3cc10b192ab95",
+      "0310": "sha256:759108cfef43055b0abc9f8095d38c4893f615a17d38f540fb3bb3da39942820",
+      "0315": "sha256:ef09ae4a449dae345e299ee3bc900a0fb40c915057767d48e91963a71a3d6370",
+      "0325": "sha256:c05ed50e694adaf6b73700f6b9c10e65d1585e06550ea779589f486511d8ab24",
+      "0330": "sha256:41a2da0f00bf4c671c88f509b91c7cc102011ce139e6c938529d490b3883232e",
+      "0335": "sha256:363222f31120957395ddd738aa6f69625bcc1286c79482b8ff92b9503cd5f9c4",
+      "0355": "sha256:10318e7b760089ad0aa4182922acb729fa2555d78c41fca0fa0e64cd610377c6"
+     },
+     "notes": "Read 2026-12-21 from the full Division 21 page. Anchors are body text (first sentence of each rule), not titles. Open point: 0246(4)(c) bars under 14 from 'any theater'; 0305 says the entertainment rules prevail on conflict. 0335 hours are time at the place of employment, not work hours."
+    }
+   ]
+  },
+  {
+   "agreement_id": "PR_DTRH_MINORS_ARTISTIC",
+   "name": "Puerto Rico Ley 230-1942 (Ley de Empleo de Menores) Arts. 2 to 5 and Ley 112-1985 (menores de 14 en actividades artisticas)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "PR",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Ley 230-1942; Ley 112-1985"
+    }
+   },
+   "sources": [
+    {
+     "file": "Ley 230-1942, Ley de Empleo de Menores.pdf",
+     "url": "https://trabajo.pr.gov/docs/Libreria_Laboral/Leyes/Ley 230-1942, Ley de Empleo de Menores.pdf",
+     "pages": 17,
+     "bytes": 826618,
+     "sha256": "f02e5b3110b04af1b10b0d84462ea38350bc2f5cab6d242313d80d1093d70922",
+     "last_modified": "Fri, 25 Oct 2024 20:44:31 GMT",
+     "pdf_dated": "Revisado el 10 de julio de 2019",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; byte sha stable across two fetches; DTRH compilation, which states it is not an official compilation; file not yet saved to Prodcution Standard Workspace/Puerto Rico Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "Ley 112-1985, Ley de Empleo de Menores de 14 Anos o Menos en Actividades Artisticas.pdf",
+     "url": "https://trabajo.pr.gov/docs/Libreria_Laboral/Leyes/Ley 112-1985, Ley de Empleo de Menores de 14 Años o Menos en Actividades Artísticas.pdf",
+     "pages": 3,
+     "bytes": 486264,
+     "sha256": "4b4eaf3be0f02ef86e1ed780f01892e8babe2155caf2097afdec2ae6a1f69e47",
+     "last_modified": "Fri, 25 Oct 2024 20:44:30 GMT",
+     "pdf_dated": "Revisado el 27 de enero de 2021",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; byte sha stable across two fetches; DTRH compilation, which states it is not an official compilation; file not yet saved to Prodcution Standard Workspace/Puerto Rico Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "PR_DTRH_MINORS_ARTISTIC.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 18; under 14 artistic work only with Secretary's authorization under Ley 112",
+      "earliest_start": "14-15: 08:00; 16-17: 06:00 (Ley 230 Art. 3)",
+      "latest_before_school_day": "14-15: 18:00; 16-17: 22:00; 14-17 may work in concerts or theatrical shows until 24:00 with prior authorization of the Secretary (Art. 3)",
+      "latest_before_non_school_day": "same (Art. 3)",
+      "turnaround": null,
+      "hours": [
+       {
+        "age": "14-17",
+        "work_hours": "8 a day; 40 a week; 6 consecutive days; if attending school, school plus work no more than 8 (Art. 3)"
+       },
+       {
+        "age": "under 14",
+        "work_hours": "terms set by the Secretary in the authorization (Ley 112 Sec. 1)"
+       }
+      ],
+      "meal": "no more than 4 consecutive hours without at least 1 hour for lunch, 14-17 (Art. 4)",
+      "school": "under 16 may not work any gainful occupation while public schools are open, except by Secretary's permit when Education finds attendance not possible (Art. 2)",
+      "permits": "14-17: employment certificate or special permit kept on file by the employer (Art. 5); under 14: prior authorization of the Secretary of Labor and Human Resources for artistic or show activity (actors, models, singers, dancers, presenters), on the Secretary's terms (Ley 112 Sec. 1); Reglamento 3479 (1987) defines terms and sets health, schooling and hours rules (Sec. 2)",
+      "teacher_ratio": "none read",
+      "open_question": "Art. 3's midnight exception names concerts and theatrical shows, not film or TV. Whether film sets fall under it, and whether the under-16 school-day ban (Art. 2) bars daytime shooting for 14-15 without a permit, is Brian's call",
+      "procurement": "Reglamento Num. 3479 (12 March 1987) for under-14 artistic work: hours, health, schooling; not read"
+     },
+     "citation": "Ley 230-1942 Arts. 2, 3, 4, 5 (29 LPRA 432 to 435); Ley 112-1985 Secs. 1, 2 (29 LPRA 475, 475a)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "Artículo 3 . — Horas de trabajo",
+      "clause_hash": "sha256:ff8bfdceeb643d2ebfb72a6a0e8f9475742ae72e836f91ed236f919d65b1df70",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "Ley 230 Art. 2": "sha256:185383e118202f8a9175da3226b77491631fab7451c3eaf8ed4e32e3a53ab0a5",
+      "Ley 230 Art. 3": "sha256:ff8bfdceeb643d2ebfb72a6a0e8f9475742ae72e836f91ed236f919d65b1df70",
+      "Ley 230 Art. 4": "sha256:00446eea8f140b21b6e01b6c3509808490023a24b8c769d76389790cea4b0e27",
+      "Ley 230 Art. 5": "sha256:b84d7efe4a72986fa57af3043bf1ac1b9c47e57d3732af3b9c78bc7a4a30a872",
+      "Ley 112 Sec. 1": "sha256:b073c07eb9b6671e90e838cb59c7ca3c2c7d5b1c11b9c2cf71c4fd4b11c9ac1a",
+      "Ley 112 Sec. 2": "sha256:ce92ddab62283fcedb5f64b6c657777944af2e43d3455a9c54fbc87c5cbf2c08"
+     },
+     "notes": "Read 2026-12-21. Spanish text. Source is the DTRH (Departamento del Trabajo) compilation; the OGP compilation at bvirtualogp.pr.gov would not load in the built-in browser. Terms summarized in English, not translated verbatim."
+    }
+   ]
+  },
+  {
+   "agreement_id": "RI_DLT_MINORS_THEATRICAL",
+   "name": "Rhode Island Gen. Laws 28-3-8 and 11-9-1, children in theatrical exhibitions",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "RI",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "R.I. Gen. Laws 28-3, 11-9"
+    }
+   },
+   "sources": [
+    {
+     "file": "11-9-1.htm",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-9/11-9-1.htm",
+     "bytes": 8910,
+     "sha256": "cf360ddfa4845bc6fceb5c9db9405a024f6ae254dbd97c4546d8a72784e4faa2",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Rhode Island Minors/",
+     "read_on": "2026-12-21"
+    },
+    {
+     "file": "28-3-8.htm",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE28/28-3/28-3-8.htm",
+     "bytes": 4874,
+     "sha256": "bb4d0cbb5757d143ce1c3fbfdec9e856f93ab39ad8e067fe09f301965b335e86",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Rhode Island Minors/",
+     "read_on": "2026-12-21"
+    }
+   ],
+   "terms": [
+    {
+     "term_id": "RI_DLT_MINORS_THEATRICAL.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16 (11-9-1(a)); child labor chapter 28-3 does not apply to theatrical exhibitions (28-3-8)",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "28-3-1 to 28-3-20 do not apply to children in any dancing, theatrical or musical exhibition; that employment is governed by 11-9-1 to 11-9-8 (28-3-8). 11-9-1(a) makes it a misdemeanor to employ a child under 16 in any theatrical exhibition, except: (1) a nonresident child accompanied by parent, guardian or tutor, with a permit from the mayor or town council president where the performance is given; (2) a resident child on a day public schools are not in session there, not Sunday, accompanied, with the same municipal permit",
+      "permits": "municipal permit (mayor of the city or president of the town council where the performance is given) for each appearance under 11-9-1(a)",
+      "open_question": "11-9-1 does not name motion pictures. If a film or TV shoot is a 'theatrical exhibition', resident children under 16 may work only on non-school days, never Sunday, with a municipal permit. If it is not, 28-3 child labor rules may apply instead. DOL index says the state does not regulate. Brian to rule"
+     },
+     "citation": "R.I. Gen. Laws 28-3-8, 11-9-1(a)",
+     "status": "NEEDS_RULING",
+     "watch": {
+      "anchor": "§ 11-9-1. Exploitation for commercial or immoral purposes.",
+      "clause_hash": "sha256:41d54db4630e6a75d991993aa77ce84254fbeb327ed2c4268e88db75c73df16b",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "11-9-1(a)": "sha256:41d54db4630e6a75d991993aa77ce84254fbeb327ed2c4268e88db75c73df16b",
+      "11-9-1(a) provisos": "sha256:604f038768c9c85c42bb0f163f1880e155db75cefada91bcc54dbcdb4dfe4131",
+      "28-3-8": "sha256:c2449a633bbd08443f5a9bde19066ccc93dfbc052d825be1765923a9ed794efd"
+     },
+     "notes": "Read 2026-12-21. All 26 sections of ch. 28-3 searched; only 28-3-8 and 28-3-9.1 (no adult entertainment under 18) touch performers. 11-9-1(b) bars sexualized depiction of under 18 in film."
+    }
+   ]
   }
  ]
 }
