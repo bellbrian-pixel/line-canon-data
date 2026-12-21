@@ -1705,6 +1705,123 @@
      "notes": "Do not load until read from the official source."
     }
    ]
+  },
+  {
+   "agreement_id": "AR_DOL_MINORS_ENTERTAINMENT",
+   "name": "Arkansas 11 CAR Part 12 Subpart 4, children in the entertainment industry (Ark. Code 11-12-101 to -105)",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "AR",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "11 CAR 12-401 to 12-406"
+    }
+   },
+   "source": {
+    "file": "11CARpt.12.Child-Labor.pdf",
+    "url": "https://labor.arkansas.gov/wp-content/uploads/11CARpt.12.Child-Labor.pdf",
+    "pages": 33,
+    "bytes": 215828,
+    "sha256": "5511139b2ac38372e6357c21e05a2a60262f5fdff3d53b7db85113e730f8aa48",
+    "last_modified": "Fri, 03 Apr 2026 13:07:36 GMT",
+    "pdf_dated": "page footer 08/26/2025",
+    "read_on": "2026-12-21",
+    "read_with": "pdf.js 4.0.379 in the built-in browser; sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Arkansas Minors/",
+    "authority": "Ark. Code 11-12-101 to 11-12-105 (statute text not read; official Arkansas Code is not on a free state site)"
+   },
+   "terms": [
+    {
+     "term_id": "AR_DOL_MINORS_ENTERTAINMENT.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "covers_ages": "under 16 (12-401(1)); none under 15 days (12-402(c))",
+      "earliest_start": "05:00 (12-403(b)(1)); infants 15 days-6 months only 9:00 AM to 4:30 PM",
+      "latest_before_school_day": "22:00",
+      "latest_before_non_school_day": "00:30",
+      "turnaround": "12 hours between workdays for the same employment; 10 hours by director approval for one-time performances, filed 2 working days ahead (12-403(d))",
+      "hours": [
+       {
+        "age": "15 days-6 months",
+        "location_hours": 2,
+        "work_minutes": 20,
+        "note": "bright lights no more than 30 seconds at a time; nurse per 3 under 6 weeks, per 10 from 6 weeks to 6 months"
+       },
+       {
+        "age": "6 months-2",
+        "location_hours": 4,
+        "work_hours": 2
+       },
+       {
+        "age": "2-6",
+        "location_hours": 6,
+        "work_hours": 3
+       },
+       {
+        "age": "6-9",
+        "location_hours": 8,
+        "work_hours": 4,
+        "note": "+2 work hours on non-school days"
+       },
+       {
+        "age": "9-16",
+        "location_hours": 9,
+        "work_hours": 5,
+        "note": "+2 work hours on non-school days"
+       }
+      ],
+      "meals": "presence hours exclude meals of 30 to 60 minutes; meal at least every 6 hours (12-403(c))",
+      "school": "at least 1 hour of school each day regular school is in session; up to 2 hours may be banked with a studio teacher; at least 1 hour rest and recreation daily (12-403(a)(9)-(11))",
+      "rehearsal": "rehearsal and coaching for a particular show count as work (12-403(e))",
+      "permits": "Entertainment Work Permit from the Director for every child under 16; proof of age, parent consent, school statement (unless not working during school time), employer statement of dates, hours and pay, doctor's statement under age 6, workers' comp proof; valid up to 6 months (12-402)",
+      "insurance": "workers' comp or accident insurance; if not WC: $50,000 death and $25,000 excess medical (12-404)",
+      "parent": "parent or guardian present at all times and accompanies to wardrobe, makeup, hair and dressing rooms; written designee allowed (not an employer agent), copy mailed to the Division (12-405(a))",
+      "set_welfare": "employer names one person per set to coordinate child welfare (12-405(b))",
+      "safety": "stunt coordinator for any stunt; parent written consent for stunts, special effects or unusual physical activity; emergency medical person and transport available; qualified animal handler for dangerous animals; vehicles are not rest areas except equipped RVs and trailers (12-405(c)-(i))",
+      "waiver": "other hours by director approval for night exteriors, live TV, musical or theatrical performances; written request 2 working days ahead (12-403(b)(2)(C))",
+      "teacher_ratio": "none read"
+     },
+     "citation": "11 CAR 12-401, 12-402, 12-403, 12-404, 12-405, 12-406",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "11 CAR § 12 - 403. Hours and rest time.",
+      "clause_hash": "sha256:ec09fe57be009eb935db93de90c55ce10c008bb63af84abb935317ef68471b29",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "12-402": "sha256:6d0c93135f0e4a796d8360f5cfa395a0617a04feb584d52acd13a25749e3215a",
+      "12-403": "sha256:ec09fe57be009eb935db93de90c55ce10c008bb63af84abb935317ef68471b29",
+      "12-403(b)": "sha256:c6f6b164f6aa9e84dcad596045f426f29fff6e6d9773fbabd08a0fafda4c862f",
+      "12-403(d)": "sha256:bacd47c91ba6c9672e859e0dc89193d66c03d7c82c7cf087b69f53fcb8239834",
+      "12-405": "sha256:07550296b624c434244d697e41263aff830fbd3b30223ed6ff33fa3f7ac981e7",
+      "12-406": "sha256:baff63304656b90470d92942868ddae363d1fbb57109682c0a8f6d44215a3315"
+     },
+     "notes": "Read 2026-12-21. pdf.js renders section numbers as '12 - 401'; anchors use that spacing. Page footers ('08/26/2025 09:50:46 AM') fall inside clause text. Procurement: Ark. Code 11-12-104 statute text. Compare each item with SAG Sec. 50; apply the stricter."
+    }
+   ]
   }
  ]
 }
