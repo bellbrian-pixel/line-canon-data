@@ -2244,6 +2244,80 @@
      "notes": "Do not load until read from the official source."
     }
    ]
+  },
+  {
+   "agreement_id": "IA_DIAL_MINORS_PERFORMERS",
+   "name": "Iowa Code 92.17(3)-(4), models and performers under 16",
+   "family": "STATE_LAW",
+   "term": {
+    "from": null,
+    "to": null
+   },
+   "geography": {
+    "kind": "state",
+    "state": "IA",
+    "follows_minor": {
+     "rule": "none found",
+     "citation": "Iowa Code 92.17(3), (4)"
+    }
+   },
+   "source": {
+    "file": "92.17.pdf",
+    "url": "https://www.legis.iowa.gov/docs/code/92.17.pdf",
+    "pages": 1,
+    "bytes": 36654,
+    "sha256": "5b2add8663e8aad9797b0e94cd57ca77a6ff7d621a09086fb878c9a3cf5934fc",
+    "last_modified": "Tue, 24 Nov 2026 02:16:24 GMT",
+    "pdf_dated": "Iowa Code 2027",
+    "read_on": "2026-12-21",
+    "read_with": "pdf.js 4.0.379 in the built-in browser; sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Iowa Minors/"
+   },
+   "terms": [
+    {
+     "term_id": "IA_DIAL_MINORS_PERFORMERS.minors.rules",
+     "topic": "minors",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "minors_rules",
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "chapter 92 does not prohibit a child under 16 performing in motion pictures, theatrical productions or musical performances, paid or not, with the parent's written permission obtained before work starts (92.17(4)). Models under 16 also need written permission and must follow the 92.7 hours (92.17(3))",
+      "permits": "written parent, guardian or custodian permission before work begins; no state permit"
+     },
+     "citation": "Iowa Code 92.17(3), (4)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "4. A child under sixteen years of age from being employed or permitted to work, with or without compensation, performing",
+      "clause_hash": "sha256:785d362176a5e14a68b47d0ce8d67ce518a8a17d0f377de60b304c5becb82427",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-21",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "92.17(4)": "sha256:785d362176a5e14a68b47d0ce8d67ce518a8a17d0f377de60b304c5becb82427"
+     },
+     "notes": "Read 2026-12-21 from Iowa Code 2027. DOL index (2023) describes an older modeling rule (3 hours a day, 12 a month); current 92.17(3) points to 92.7 instead. 92.7 not read."
+    }
+   ]
   }
  ]
 }
