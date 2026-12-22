@@ -1665,14 +1665,27 @@
     "state": "AL",
     "follows_minor": {
      "rule": "none found",
-     "citation": "Ala. Code 25-8-60 (not read)"
+     "citation": "Ala. Code 25-8-60"
     }
    },
-   "source": {
-    "url": "https://alison.legislature.state.al.us/code-of-alabama?section=25-8-60",
-    "read_on": null,
-    "note": "unreachable 2026-12-21"
-   },
+   "sources": [
+    {
+     "file": "25-8-60",
+     "url": "https://alaleg.gov/code-of-alabama?section=25-8-60",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser; page text renders by script (graphql), so no byte hash; file not yet saved to Prodcution Standard Workspace/Alabama Minors/"
+    },
+    {
+     "file": "25-8-33",
+     "url": "https://alaleg.gov/code-of-alabama?section=25-8-33",
+     "read_on": "2026-12-22"
+    },
+    {
+     "file": "25-8-36",
+     "url": "https://alaleg.gov/code-of-alabama?section=25-8-36",
+     "read_on": "2026-12-22"
+    }
+   ],
    "terms": [
     {
      "term_id": "AL_DOW_MINORS_ACTORS.minors.rules",
@@ -1695,15 +1708,28 @@
      "effective": [],
      "value": {
       "kind": "minors_rules",
-      "procurement": "official text on alison.legislature.state.al.us did not load in the built-in browser on 12/21 (page load failed twice). Need the official 25-8-60 and 25-8-61 text. Do not use DOL index or secondary sites.",
-      "index_says": "written consent of the Alabama Film Office, the Department and the parent; production approved and coordinated by the Film Office (map only, unverified)",
-      "hours": []
+      "hours": [],
+      "permit": "written consent of the Alabama Film Office, the Department of Workforce and the parent, guardian or responsible adult; production approved and coordinated by the Film Office under Department supervision (25-8-60(a),(b))",
+      "conditions": "not detrimental to life, health, safety, welfare or morals; no interference with schooling; education equivalent to full-time public school for under 16; parent, guardian or designated adult with each minor under 16 at all rehearsals, appearances and performances (25-8-60(b)(1)-(3))",
+      "hours_rule": "time and hour restrictions for minors in a production are set by the Department (25-8-60(a)); general limits in 25-8-36 are for 14-15 (3 hrs school day, 18 hrs school week, 7 AM to 7 PM in session) and 16-18 enrolled (not 10 PM to 5 AM before a school day)",
+      "fallback": "SAG Sec. 50 until the Department's production hours are in hand",
+      "procurement": "the Department's time and hour restrictions for productions under 25-8-60(a). Not in Ala. Admin. Code 480-3-1. Likely issued with the Child Actor Release or by the Child Labor Division; Brian to point to it"
      },
-     "citation": "Ala. Code 25-8-60 (not read)",
-     "status": "SOURCE_NOT_READ",
-     "watch": null,
-     "clause_hashes": {},
-     "notes": "Do not load until read from the official source."
+     "citation": "Ala. Code 25-8-60; 25-8-33; 25-8-36",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Section 25-8-60 Minors Employed as Actors or Performers. (a)",
+      "clause_hash": "sha256:0cc975a207b1056ec2541a2b47af03ac113f7d2ffa03d6aef4adcccedcfc11a2",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-22",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "25-8-60": "sha256:0cc975a207b1056ec2541a2b47af03ac113f7d2ffa03d6aef4adcccedcfc11a2",
+      "25-8-33": "sha256:bf66a0dd91c0884e8bc381b8a41b514b78cec33a982d0f8cdc5bca61df52f8da",
+      "25-8-36": "sha256:cd32a821d16af2afcce5aa471c00411d406f159640e4cb49f0e376c8222c3f8e"
+     },
+     "notes": "Read 2026-12-22 on alaleg.gov (alison.legislature.state.al.us now redirects there). 25-8-61 (models) read, not loaded. Statute read; production hours are a procurement item."
     }
    ]
   },
@@ -2194,7 +2220,7 @@
   },
   {
    "agreement_id": "IN_DOL_MINORS_ACTORS",
-   "name": "Indiana IC 22-2-18.1 (employment of minors), actors and performers",
+   "name": "Indiana Code 22-2-18.1-2(3), actors and performers exempt from the child labor chapter",
    "family": "STATE_LAW",
    "term": {
     "from": null,
@@ -2204,15 +2230,22 @@
     "kind": "state",
     "state": "IN",
     "follows_minor": {
-     "rule": "not read",
-     "citation": "IC 22-2-18.1 (not read)"
+     "rule": "none found",
+     "citation": "IC 22-2-18.1"
     }
    },
-   "source": {
-    "url": "https://iga.in.gov/laws/2025/ic/titles/22",
-    "read_on": null,
-    "note": "iga.in.gov is a JavaScript app; section text did not render for reading on 2026-12-21"
-   },
+   "sources": [
+    {
+     "file": "Title_22.html",
+     "url": "https://iga.in.gov/ic/2026/Title_22.html",
+     "bytes": 4701866,
+     "sha256": "cc83b6f48e7e962950d7cc52dcae04bcfc1c7018ef8af110537e4958d2b014f4",
+     "last_modified": "Tue, 30 Jun 2026 05:49:52 GMT",
+     "pdf_dated": "2026 Indiana Code, Title 22 (whole title)",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Indiana Minors/",
+     "read_on": "2026-12-22"
+    }
+   ],
    "terms": [
     {
      "term_id": "IN_DOL_MINORS_ACTORS.minors.rules",
@@ -2235,14 +2268,29 @@
      "effective": [],
      "value": {
       "kind": "minors_rules",
-      "procurement": "need official text of IC 22-2-18.1-2, -14 and -16 as in force now. A secondary site labels 22-2-18.1-14 'repealed effective 1/1/2025'; the DOL index (2023) still cites 14 and 16. Verify the current performer exemption and its conditions (education equivalent to full-time school for under 16, not in cabarets, etc.)",
-      "hours": []
+      "earliest_start": null,
+      "latest_before_school_day": null,
+      "latest_before_non_school_day": null,
+      "turnaround": null,
+      "hours": [],
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "IC 22-2-18.1 (employment of minors, under 18) does not apply to a minor employed as an actor or performer in motion pictures or theatrical, radio or TV productions (22-2-18.1-2(3)); so the under-14 ban (-12(a)), the school-hours ban (-12(b)) and the 14-15 hours limits (-17) do not reach performers",
+      "permits": "none"
      },
-     "citation": "IC 22-2-18.1 (not read)",
-     "status": "SOURCE_NOT_READ",
-     "watch": null,
-     "clause_hashes": {},
-     "notes": "Do not load until read from the official source."
+     "citation": "IC 22-2-18.1-2(3), 22-2-18.1-3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "IC 22-2-18.1-2 Entities to which the chapter does not apply Sec. 2.",
+      "clause_hash": "sha256:61e33c0aab26afdaa7f5b49708319c9f737f9ad5104e14ffe0ca1b4314b5c120",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-22",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "22-2-18.1-2": "sha256:61e33c0aab26afdaa7f5b49708319c9f737f9ad5104e14ffe0ca1b4314b5c120",
+      "22-2-18.1-3": "sha256:b671a5e29cf7ad40e23f5b0709f6721c908012176b13f5b6487dbc29e7603db3"
+     },
+     "notes": "Read 2026-12-22. Was SOURCE_NOT_READ (iga.in.gov app); the official whole-title HTML at iga.in.gov/ic/2026/Title_22.html reads in the browser. 22-2-18.1-2 amended by P.L.75-2024 and P.L.133-2024."
     }
    ]
   },
@@ -2721,8 +2769,9 @@
      "effective": [],
      "value": {
       "kind": "minors_rules",
-      "procurement": "need official T.C.A. 50-5-107(7) (musician or entertainer exemption, except 50-5-106(20)) and Part 2 (Tennessee Protection of Minor Performers Act, 50-5-201 et seq., court-approved contracts and set-aside). Brian likely has a Lexis or state source",
-      "hours": []
+      "procurement": "official T.C.A. 50-5-107 and Part 2 (50-5-201 et seq., minor performer contracts and set-aside) as a saved copy Brian can drop in the Tennessee Minors folder",
+      "hours": [],
+      "lead": "2026-12-22: Lexis free public access (Tennessee's official code site) search result for 50-5-107 lists (7) 'Is a musician or entertainer, except in cases covered by 50-5-106(20)'. Full document page is behind a reCAPTCHA that re-appeared after it was passed, so no hash was taken"
      },
      "citation": "T.C.A. 50-5-107(7) (not read)",
      "status": "SOURCE_NOT_READ",
@@ -3208,7 +3257,7 @@
       "hours": [],
       "fallback": "SAG Sec. 50 governs if no state entertainment rule is confirmed",
       "lead": "DOL index (2023): no entertainment permit, no rule. Secondary copies show 71-1-17, -19, -21 apply only to mills, canneries, workshops, factories and manufacturing establishments",
-      "procurement": "official text of Miss. Code 71-1-17 to 71-1-31 from the state's official code publisher"
+      "procurement": "official Miss. Code 71-1-17 to 71-1-31. Official publisher is Lexis free public access, which gates documents behind a reCAPTCHA the built-in browser could not clear on 2026-12-22. Need a saved copy"
      },
      "citation": "Miss. Code 71-1-17 to 71-1-31 (not read)",
      "status": "SOURCE_NOT_READ",
