@@ -31413,6 +31413,20 @@
      "url": "https://advance.lexis.com/ (Tennessee Code Unannotated)",
      "read_on": "2026-12-22",
      "note": "search snippet only; document page behind reCAPTCHA; not hashed"
+    },
+    {
+     "file": "Wage_Poster.pdf",
+     "url": "https://www.tn.gov/content/dam/tn/workforce/documents/majorpublications/requiredposters/Wage_Poster.pdf",
+     "bytes": 181268,
+     "sha256": "bcbdf8ee424d7599d5839eca9a8044568451e198933f5103d877dad6eae18799",
+     "last_modified": "Tue, 23 Dec 2025 17:55:57 GMT",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser, pdf.js; file not yet saved to Prodcution Standard Workspace/Tennessee Minors/"
+    },
+    {
+     "file": "child-labor.html",
+     "url": "https://www.tn.gov/workforce/employees/labor-laws/labor-laws-redirect/child-labor.html",
+     "read_on": "2026-12-22"
     }
    ],
    "terms": [
@@ -31443,7 +31457,9 @@
       "permits": "none",
       "contracts": "a minor's contract for artistic or creative services (actor, extra, model, etc.) may be court approved in probate court; approval binds the minor (50-5-207, -212); for extras or background through an agency, the agency is the employer (50-5-213); Part 2 applies to any minor performing in Tennessee, resident or not (50-5-206)",
       "trust": "in an order approving a minor's contract, the court requires the employer to set aside 15% of the minor's gross earnings under the contract in trust, paid to the court-appointed trustee, until majority; court may require more (50-5-222). Applies only to court-approved contracts",
-      "procurement": "current codified text of 50-5-107 and 50-5-106(20), and any amendments to Part 2 after 2003 (Lexis document pages blocked). PC 68 of 2023 deleted 106(18) and added 106(b); not read"
+      "procurement": "current codified text of 50-5-107 (exemption seen on the official publisher's search result, not hashed). Lexis document pages blocked",
+      "exemption_carve_out": "50-5-106(20) is the bar on minors posing or modeling in sexual conduct for film or photographs (TDLWD Wage Regulation / Child Labor poster lists it as item 19 after the 2023 deletion of old item 18; the code cross-reference in 107 still reads 106(20)). So the entertainer exemption covers all ordinary acting work",
+      "agency_note": "TDLWD Labor Standards says it has no jurisdiction over the Protection of Minor Performers Act (Part 2) or Part 3 online content; Part 2 runs through probate court contract approval"
      },
      "citation": "T.C.A. 50-5-107(a)(7); 50-5-203, -205, -206, -213, -222 (Acts 2003, ch. 168)",
      "status": "READ_FROM_BYTES",
@@ -31458,9 +31474,10 @@
       "50-5-205": "sha256:63c5f422e79445b0f79fd43e3d22973c72a55af6a4bb4dce2eca0b32886c3387",
       "50-5-206": "sha256:b14773183e1478cd7692cfcd50ce5c52df144be125a69874e6a8e8675335d3b9",
       "50-5-213": "sha256:29b4a797419ef6fb2a2beccc41c54988536b49f29b5f3642e785c7cc746a5812",
-      "50-5-222": "sha256:290a465c2cb168578d655fad18648d408c543df51b8b0e12ff2dfc4807a3fc17"
+      "50-5-222": "sha256:290a465c2cb168578d655fad18648d408c543df51b8b0e12ff2dfc4807a3fc17",
+      "poster_106": "sha256:878bf063461d26edcc0fc6824849eec5bcd6b095a91d9b986556ac0d4eeb62a4"
      },
-     "notes": "Read 2026-12-22. Part 2 read from the act as enacted (pdfjs_text, last occurrence of anchor). Lexis 2026 contents list shows the same section set through 50-5-222. 50-5-107 was split into (a) and (b) by a 2021 act (SB 752/HB 771). The exemption itself is not hashed: procurement."
+     "notes": "Read 2026-12-22. Part 2 read from the act as enacted (pdfjs_text, last occurrence of anchor). Lexis 2026 contents list shows the same section set through 50-5-222. 50-5-107 was split into (a) and (b) by a 2021 act (SB 752/HB 771). The exemption itself is not hashed: procurement. 2026-12-22: 106 list read from the TDLWD poster (rev. 12/2025)."
     }
    ]
   },
@@ -33901,6 +33918,15 @@
    "replaced_agreements": [],
    "branch": "canon-review-minors-2026-12-17",
    "note": "Minors law for every state but GA, plus DC and PR (51 agreements). 50 READ_FROM_BYTES, MS SOURCE_NOT_READ (falls back to SAG). 15 rulings carried as value.ruling and value.app_flag (claude/minors-rulings-decision-sheet-2026-12-22.md). NJ, CA, NY replaced with the reviewed versions. Source files not yet saved to the drive."
+  },
+  {
+   "date": "2026-12-22",
+   "approved_by": "Brian (12/22 7:29 AM ET: 'keep going' on the offer to merge the TN note)",
+   "replaced_agreements": [
+    "TN_TDLWD_MINORS_ENTERTAINER"
+   ],
+   "branch": "canon-review-minors-2026-12-17",
+   "note": "TN 50-5-106(20) carve-out read from the TDLWD poster (rev. 12/2025); TDLWD has no jurisdiction over Part 2. No value change to hours or permits."
   }
  ]
 }
