@@ -1684,6 +1684,23 @@
      "file": "25-8-36",
      "url": "https://alaleg.gov/code-of-alabama?section=25-8-36",
      "read_on": "2026-12-22"
+    },
+    {
+     "file": "child-labor-child-actor-release-form.pdf",
+     "url": "https://workforce.alabama.gov/documents/child-labor-child-actor-release-form/",
+     "bytes": 114720,
+     "sha256": "6339983bf8e2e96fc0a91528587ae59b69f4d9f8f759cf065019bc3d0d95c873",
+     "pdf_dated": "Alabama Child Labor Law Release for Child Actors, Revised 2026, Department of Workforce",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser, pdf.js; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Alabama Minors/"
+    },
+    {
+     "file": "child-labor-law-pamphlet.pdf",
+     "url": "https://workforce.alabama.gov/documents/child-labor-law-pamphlet/",
+     "bytes": 1350362,
+     "sha256": "a093b46d7048a3d271cbdd778b2cedf3941c4274548a16187c006c2e2a50329c",
+     "read_on": "2026-12-22",
+     "note": "no actor or production hours; adult-establishment ban only"
     }
    ],
    "terms": [
@@ -1711,11 +1728,12 @@
       "hours": [],
       "permit": "written consent of the Alabama Film Office, the Department of Workforce and the parent, guardian or responsible adult; production approved and coordinated by the Film Office under Department supervision (25-8-60(a),(b))",
       "conditions": "not detrimental to life, health, safety, welfare or morals; no interference with schooling; education equivalent to full-time public school for under 16; parent, guardian or designated adult with each minor under 16 at all rehearsals, appearances and performances (25-8-60(b)(1)-(3))",
-      "hours_rule": "time and hour restrictions for minors in a production are set by the Department (25-8-60(a)); general limits in 25-8-36 are for 14-15 (3 hrs school day, 18 hrs school week, 7 AM to 7 PM in session) and 16-18 enrolled (not 10 PM to 5 AM before a school day)",
-      "fallback": "SAG Sec. 50 until the Department's production hours are in hand",
-      "procurement": "the Department's time and hour restrictions for productions under 25-8-60(a). Not in Ala. Admin. Code 480-3-1. Likely issued with the Child Actor Release or by the Child Labor Division; Brian to point to it"
+      "hours_rule": "25-8-60(a) lets the Department set time and hour restrictions; its Child Actor Release (rev. 2026) sets none and states actors are exempt. The Child Labor Law Pamphlet has no production hours. 25-8-36 does not reach exempt actors",
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "state_rule": "actors under 18 are exempt from the Alabama Child Labor Law if: the studio or set is approved by the Alabama Film Office and inspected by the Department of Workforce; the work is not detrimental to life, health, safety, welfare or morals; it does not interfere with education (equivalent to full-time public school for under 16); and under-16 actors are accompanied at all rehearsals, appearances and performances (Department of Workforce Child Actor Release, rev. 2026, under 25-8-60)",
+      "permits": "Child Actor Release signed by parent or guardian (consent and designated adult with dates), Department of Workforce Child Labor Enforcement and the Alabama Film Office, for each minor and production (25-8-60(b))"
      },
-     "citation": "Ala. Code 25-8-60; 25-8-33; 25-8-36",
+     "citation": "Ala. Code 25-8-60; Dept. of Workforce Child Actor Release (rev. 2026)",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Section 25-8-60 Minors Employed as Actors or Performers. (a)",
@@ -1727,9 +1745,10 @@
      "clause_hashes": {
       "25-8-60": "sha256:0cc975a207b1056ec2541a2b47af03ac113f7d2ffa03d6aef4adcccedcfc11a2",
       "25-8-33": "sha256:bf66a0dd91c0884e8bc381b8a41b514b78cec33a982d0f8cdc5bca61df52f8da",
-      "25-8-36": "sha256:cd32a821d16af2afcce5aa471c00411d406f159640e4cb49f0e376c8222c3f8e"
+      "25-8-36": "sha256:cd32a821d16af2afcce5aa471c00411d406f159640e4cb49f0e376c8222c3f8e",
+      "release_form": "sha256:dc85832390020736411b2c2d3842fcb86cedb12fdc6b7e8e79441b81622cd78c"
      },
-     "notes": "Read 2026-12-22 on alaleg.gov (alison.legislature.state.al.us now redirects there). 25-8-61 (models) read, not loaded. Statute read; production hours are a procurement item."
+     "notes": "Read 2026-12-22 on alaleg.gov (alison.legislature.state.al.us now redirects there). 25-8-61 (models) read, not loaded. Release form anchor 'Persons under 18 years of age who are employed as actors are exempt' (pdfjs_text)."
     }
    ]
   },
