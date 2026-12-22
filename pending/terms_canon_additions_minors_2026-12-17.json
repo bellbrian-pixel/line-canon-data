@@ -1146,15 +1146,6 @@
      "citation": "C.G.S. 31-23"
     }
    },
-   "source": {
-    "file": "chap_557.htm",
-    "url": "https://www.cga.ct.gov/current/pub/chap_557.htm",
-    "bytes": 629262,
-    "sha256": "245d85c566adb58e24a3a39a2fef446f3094e1ddf159727ba2c6c90f2fc8e395",
-    "last_modified": "Mon, 16 Mar 2026 17:40:28 GMT",
-    "read_on": "2026-12-21",
-    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Connecticut Minors/"
-   },
    "terms": [
     {
      "term_id": "CT_DOL_MINORS_THEATRICAL.minors.rules",
@@ -1186,10 +1177,12 @@
       "latest_before_non_school_day": null,
       "turnaround": null,
       "hours": [],
-      "fallback": "no state hours rule for performers read; 31-12 to 31-18 hours rules are for named establishment types. SAG Sec. 50 governs hours"
+      "fallback": "no state hours rule for performers read; 31-12 to 31-18 hours rules are for named establishment types. SAG Sec. 50 governs hours",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): as written: 31-23(a) bars minors under 16 from the theatrical industry; no performer exception",
+      "app_flag": "flag under-16 roles: not allowed under Connecticut law; confirm with CT DOL before casting. 16-17: certificate of age on file (31-23(d))"
      },
      "citation": "C.G.S. 31-23(a), (c), (d)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(a) No minor under sixteen years of age shall be employed or permitted to work in any manufacturing",
       "clause_hash": "sha256:ca7f830afa13bde03b3ee832eb8651ec663fee30e6a49d3b9f593e1b8530945e",
@@ -1202,7 +1195,18 @@
       "31-23(c)": "sha256:fecde45ece756b2bdd587801de3b28157d61663b7b610e2e3e4d51b44bf79c3c",
       "31-23(d)": "sha256:6cee1492762dfa26743f3092d9a1ac1ab9d49ad6835f60babba1f4e171d30e69"
      },
-     "notes": "Read 2026-12-21 from cga.ct.gov current chapter 557 (rev. 2026-03-16). Anchors searched from the last 'Sec. 31-23.' heading (skips the table of contents). Do not load this term into the app until Brian rules on the discrepancy."
+     "notes": "Read 2026-12-21 from cga.ct.gov current chapter 557 (rev. 2026-03-16). Anchors searched from the last 'Sec. 31-23.' heading (skips the table of contents). Do not load this term into the app until Brian rules on the discrepancy. Ruled by Brian 2026-12-22."
+    }
+   ],
+   "sources": [
+    {
+     "file": "chap_557.htm",
+     "url": "https://www.cga.ct.gov/current/pub/chap_557.htm",
+     "bytes": 629262,
+     "sha256": "245d85c566adb58e24a3a39a2fef446f3094e1ddf159727ba2c6c90f2fc8e395",
+     "last_modified": "Mon, 16 Mar 2026 17:40:28 GMT",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Connecticut Minors/"
     }
    ]
   },
@@ -1408,16 +1412,6 @@
      "citation": "R.C. 4109.06"
     }
    },
-   "source": {
-    "file": "section-4109.06",
-    "url": "https://codes.ohio.gov/ohio-revised-code/section-4109.06",
-    "bytes": 24029,
-    "sha256": "ff863092dd62aeb8808020352c2934ff6ca5f3b55cb0f62df85d43c0eef3b4d5",
-    "effective": "2023-10-03 (HB 33, 135th GA)",
-    "authenticated_pdf": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/41/4109/4109.06/10-3-2023/4109.06-10-3-2023.pdf",
-    "read_on": "2026-12-21",
-    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Ohio Minors/"
-   },
    "terms": [
     {
      "term_id": "OH_DOC_MINORS_PERFORMER_EXEMPT.minors.rules",
@@ -1448,10 +1442,12 @@
       "turnaround": null,
       "hours": [],
       "permits": "none: certificate requirement in 4109.02 does not apply (chapter exemption)",
-      "fallback": "SAG Sec. 50 governs all hour, time, rest, teacher and permit items"
+      "fallback": "SAG Sec. 50 governs all hour, time, rest, teacher and permit items",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): performers exempt under 4109.06(A)(3); hazardous-occupation rules OAC 4101:9-2 still apply",
+      "app_flag": "Ohio exempt; SAG governs; no Ohio permit"
      },
      "citation": "R.C. 4109.06(A)(3); OAC 4101:9-2 (hazardous occupations, not read in full)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(3) A minor participating in a play, pageant",
       "clause_hash": "sha256:088e56f1a013d60e1b581b05339bd07f253ef29a5a770712b4602fb1d93d7308",
@@ -1462,7 +1458,19 @@
      "clause_hashes": {
       "4109.06(A)(3)": "sha256:088e56f1a013d60e1b581b05339bd07f253ef29a5a770712b4602fb1d93d7308"
      },
-     "notes": "Read 2026-12-21. DOL index row for Ohio describes 4109.06(A)(4) (unpaid charity performances), not the paid-performer exemption in (A)(3)."
+     "notes": "Read 2026-12-21. DOL index row for Ohio describes 4109.06(A)(4) (unpaid charity performances), not the paid-performer exemption in (A)(3). Ruled by Brian 2026-12-22."
+    }
+   ],
+   "sources": [
+    {
+     "file": "section-4109.06",
+     "url": "https://codes.ohio.gov/ohio-revised-code/section-4109.06",
+     "bytes": 24029,
+     "sha256": "ff863092dd62aeb8808020352c2934ff6ca5f3b55cb0f62df85d43c0eef3b4d5",
+     "effective": "2023-10-03 (HB 33, 135th GA)",
+     "authenticated_pdf": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/41/4109/4109.06/10-3-2023/4109.06-10-3-2023.pdf",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Ohio Minors/"
     }
    ]
   },
@@ -1581,10 +1589,12 @@
       "all_ages": "adult supervision at all times; 30-minute meal or rest after no more than 5 continuous hours; 6 days a week max; 48 hours a week max (items 1-4, 12)",
       "permits": "approved Performing Arts Authorization for every minor 15 days to 17 years before any rehearsal or performance; written parent permission; workers' comp certificates from company, payroll company and production company; filed at least 10 days ahead (LEO page) or 10 business days (form); kept on site with posting requirements",
       "gaps": "form lists 6 months-1 year then 2-5 years: no limits stated for ages 1 to 2. Form is Rev. 3/24, before 2024 PA 196 (eff. 2025-04-02). LEO page says 10 days, form says 10 business days. Brian to rule on all three",
-      "teacher_ratio": "none read"
+      "teacher_ratio": "none read",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): apply the WHD-9407 chart; age 1 uses the 6 months-1 row (4 hrs at location, 2 work, 19:00 end); file 10 business days ahead",
+      "app_flag": "MI Performing Arts Authorization required 10 business days ahead; chart values where stricter than SAG"
      },
      "citation": "MCL 409.114; LEO WHD-9407 Restrictions items 1-12 (Rev. 3/24)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "RESTRICTIONS FOR EMPLOYMENT OF MINORS BY PERFORMING ARTS",
       "clause_hash": "sha256:9dd261bfa23c59c26a790b79f2868a225431d6bb4ca7d8173ce291b45d3e3b94",
@@ -1602,7 +1612,7 @@
       "MCL 409.114 Sec. 14 (pdfjs_text)": "sha256:6b30372203377319119b5b739344827a803db271b3cf6e131645cf8bb0e78122",
       "LEO page (html_text)": "sha256:8687ceed77d13f7c013c0cfbb733d9d62345fcaa6468d5bad696086a3e2c1314"
      },
-     "notes": "Read 2026-12-21. Hour limits are Department conditions on the 409.114 approval, not statute text. Compare each item with SAG Sec. 50; apply the stricter."
+     "notes": "Read 2026-12-21. Hour limits are Department conditions on the 409.114 approval, not statute text. Compare each item with SAG Sec. 50; apply the stricter. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -1913,18 +1923,6 @@
      "citation": "C.R.S. 8-12"
     }
    },
-   "source": {
-    "file": "colorado_youth_employment_opportunity_act_crs_8-12-101_et_seq_2025.pdf",
-    "url": "https://cdle.colorado.gov/sites/cdle/files/colorado_youth_employment_opportunity_act_crs_8-12-101_et_seq_2025.pdf",
-    "pages": 10,
-    "bytes": 283788,
-    "sha256": "d75ec8241564f577b0d87a805100f088bd63a6fd4e7440d635f9a89ad8fa0be4",
-    "last_modified": "Wed, 29 Oct 2025 20:38:27 GMT",
-    "pdf_dated": "as effective January 1, 2025",
-    "issuer": "CDLE Division of Labor Standards and Statistics (agency publication of the statute; official C.R.S. Title 8 PDF on leg.colorado.gov not read)",
-    "read_on": "2026-12-21",
-    "read_with": "pdf.js 4.0.379 in the built-in browser; file not yet saved to Prodcution Standard Workspace/Colorado Minors/"
-   },
    "terms": [
     {
      "term_id": "CO_CDLE_MINORS_PERFORMERS.minors.rules",
@@ -1968,10 +1966,11 @@
       ],
       "permits": "no work permit under Colorado law (CDLE)",
       "director_exemption": "director may exempt an individual minor from any provision except 8-12-113 and 8-12-114 if in the minor's best interest; any employer, minor, parent or school official may request (8-12-104(3)-(4))",
-      "open_question": "8-12-105(3) bars under-16 work 9:30 PM to 5 AM 'except as authorized by section 8-12-104(2)', but 104(2) exempts performers only from 105(1). Does the curfew apply to performers? Brian to rule"
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): 8-12-105(3) curfew (21:30 to 05:00) binds performers under 16 (stricter reading)",
+      "app_flag": "under 16: CO 21:30 end where stricter than SAG"
      },
      "citation": "C.R.S. 8-12-104(2)-(4), 8-12-105(1)-(4)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(2) Any minor employed as an actor, model, or performer",
       "clause_hash": "sha256:b7ee1da4a3e52a9d83c705fda61ec053a4e5157e56a93ec2f0f2005f7dd92325",
@@ -1984,7 +1983,21 @@
       "8-12-105": "sha256:b595071eaa68f3788d62eb4481f92485c028ca79a1e8fa146a96d30df10983d6",
       "8-12-105(3)": "sha256:312f23a151606ded8f0dcfbea9848ed58bea9c74348a6bad0c8c2dc0457478a6"
      },
-     "notes": "Read 2026-12-21. CDLE INFO #22 and fact sheet not used. Compare each item with SAG Sec. 50; apply the stricter."
+     "notes": "Read 2026-12-21. CDLE INFO #22 and fact sheet not used. Compare each item with SAG Sec. 50; apply the stricter. Ruled by Brian 2026-12-22."
+    }
+   ],
+   "sources": [
+    {
+     "file": "colorado_youth_employment_opportunity_act_crs_8-12-101_et_seq_2025.pdf",
+     "url": "https://cdle.colorado.gov/sites/cdle/files/colorado_youth_employment_opportunity_act_crs_8-12-101_et_seq_2025.pdf",
+     "pages": 10,
+     "bytes": 283788,
+     "sha256": "d75ec8241564f577b0d87a805100f088bd63a6fd4e7440d635f9a89ad8fa0be4",
+     "last_modified": "Wed, 29 Oct 2025 20:38:27 GMT",
+     "pdf_dated": "as effective January 1, 2025",
+     "issuer": "CDLE Division of Labor Standards and Statistics (agency publication of the statute; official C.R.S. Title 8 PDF on leg.colorado.gov not read)",
+     "read_on": "2026-12-21",
+     "read_with": "pdf.js 4.0.379 in the built-in browser; file not yet saved to Prodcution Standard Workspace/Colorado Minors/"
     }
    ]
   },
@@ -2003,14 +2016,6 @@
      "rule": "none found",
      "citation": "19 Del. C. ch. 5"
     }
-   },
-   "source": {
-    "file": "title19/c005/index.html",
-    "url": "https://delcode.delaware.gov/title19/c005/index.html",
-    "bytes": 31615,
-    "sha256": "9ab7183915c13195f100f0c1f5d57a7725509b598bc2724bee0d4077059246a3",
-    "read_on": "2026-12-21",
-    "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Delaware Minors/"
    },
    "terms": [
     {
@@ -2042,10 +2047,11 @@
       "latest_before_non_school_day": null,
       "turnaround": null,
       "hours": [],
-      "open_question": "whether 506(d)-(e) hours apply to a child working under a 508 permit; whether 508 covers film and TV ('theatrical performance or other exhibition or show')"
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): 508 permit covers film and TV; get it for any under-16 on a set; 506 hours apply unless the permit says otherwise",
+      "app_flag": "DE permit required; DE hours where stricter than SAG"
      },
      "citation": "19 Del. C. 506(d)-(e), 508",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "§ 508. Special permit for model, performer",
       "clause_hash": "sha256:4db00749794582f797eeb90ffff4b821b456f593f9c804af463fd7266f7fe0d3",
@@ -2057,7 +2063,17 @@
       "508": "sha256:4db00749794582f797eeb90ffff4b821b456f593f9c804af463fd7266f7fe0d3",
       "506(d)": "sha256:2951f4ab157675b77e6509d16c5ae97dd217510abe0e6a5585d0934f4e722ecd"
      },
-     "notes": "Read 2026-12-21. Procurement: Delaware DOL permit conditions (form or regulation) for 508."
+     "notes": "Read 2026-12-21. Procurement: Delaware DOL permit conditions (form or regulation) for 508. Ruled by Brian 2026-12-22."
+    }
+   ],
+   "sources": [
+    {
+     "file": "title19/c005/index.html",
+     "url": "https://delcode.delaware.gov/title19/c005/index.html",
+     "bytes": 31615,
+     "sha256": "9ab7183915c13195f100f0c1f5d57a7725509b598bc2724bee0d4077059246a3",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Delaware Minors/"
     }
    ]
   },
@@ -3066,10 +3082,11 @@
       "permits": "under 16: work permit signed by the superintendent of schools where the minor resides and issued by the Bureau of Labor Standards; valid only for the employer and positions listed (775(1), (3-A)); no actor exception in 775(6)",
       "under_14": "771 bars a minor under 14 from all nonagricultural employment; no actor exception found in 771 to 785",
       "under_16_other": "773-A(1) bars under 16 from any commercial place of amusement including a traveling show; 773-A(2) bars 14-15 from work that keeps the minor away from home overnight",
-      "open_question": "773 (the old actor provision) was repealed by PL 2017 c. 286. As written, 771 bars actors under 14 and 773-A(2) bars 14-15 from overnight distant locations. DOL index (2023) still cites 773 to 775. Brian to rule"
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): as written: 771 bars all work under 14 (773 repealed 2017); 14-15 may act with superintendent excuse and work permit, exempt from 774 hours; no overnight distant locations for 14-15 (773-A(2))",
+      "app_flag": "flag under-14 roles: not allowed in Maine; 14-15 need superintendent excuse and work permit; SAG hours"
      },
      "citation": "26 M.R.S. 771, 773-A, 774(4), 775",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "4. Exemptions.",
       "clause_hash": "sha256:d8783332cd16eb8a2b76feb056f05fdc5ef1fc6c1d6949a2de6210d10dc7de5e",
@@ -3086,7 +3103,7 @@
       "775(1)": "sha256:c6128c104c33644bda9cada24ac097a057e657f0e3e1dbc4add6c2ec3b2e8fe4",
       "775(6)": "sha256:e41dfa6ae3b009fe948590aa02ace0860f3a802666b40acfaf2f48cb2f01a8c2"
      },
-     "notes": "Read 2026-12-21. Sections searched for actor/performer/theatrical/film: 771 to 785. Only 773-A(3)(B) and 774(4) name actors."
+     "notes": "Read 2026-12-21. Sections searched for actor/performer/theatrical/film: 771 to 785. Only 773-A(3)(B) and 774(4) name actors. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -3648,12 +3665,13 @@
       "meal": "no more than 5 consecutive hours without a 30-minute rest; 1 hour cumulative rest per 8 consecutive hours (75(C))",
       "state_rule": "under 16 may work only in occupations the FLSA permits (71); FLSA 29 U.S.C. 213(c)(3) exempts actors and performers in motion pictures, theatrical, radio or TV productions, so acting is a permitted occupation",
       "permits": "age and schooling certificate furnished by parent and kept by employer for under 16; does not apply to children who are not Oklahoma residents performing in a licensed theatre, motion picture theatre or other place of public amusement (77)",
-      "open_question": "DOL index says minor entertainers are exempt from all Oklahoma law as independent contractors. As written, 75 applies to any gainful occupation, with no performer exception, and 77's nonresident exception names theatres and places of public amusement, not film sets. Brian to rule whether 75 and 76 bind minor actors on Oklahoma film sets",
       "teacher_ratio": "none read",
-      "procurement": "OAC 380:15 (Department of Labor child labor rules); not read"
+      "procurement": "OAC 380:15 (Department of Labor child labor rules); not read",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): as written: 75 and 76 bind under-16 actors on film sets; 77 nonresident exception covers theaters and places of public amusement only",
+      "app_flag": "under 16: OK hours and 19:00 end where stricter than SAG; age and schooling certificate on file"
      },
      "citation": "40 O.S. 71, 75, 76, 77",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "A. No child under the age of sixteen (16) years shall be employed",
       "clause_hash": "sha256:a8e8c819eadd781c08762594993be7210e57738c88c4a6fa3c813d29a2722044",
@@ -3667,7 +3685,7 @@
       "76": "sha256:0a0965cb8ab512a32665e148f67a787bf33addc94a86760484b60d4769950896",
       "77": "sha256:2405c2ba6bf0572b363836029b304b742cb9f208a51c5a6d0d9af6168a279cd0"
      },
-     "notes": "Read 2026-12-21 on oscn.net (Oklahoma State Courts Network). 72.1 read (occupation bans; no performer item). 75(B): 'in session' is first Tuesday after Labor Day through May 31."
+     "notes": "Read 2026-12-21 on oscn.net (Oklahoma State Courts Network). 72.1 read (occupation bans; no performer item). 75(B): 'in session' is first Tuesday after Labor Day through May 31. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -3869,11 +3887,12 @@
       "school": "under 16 may not work any gainful occupation while public schools are open, except by Secretary's permit when Education finds attendance not possible (Art. 2)",
       "permits": "14-17: employment certificate or special permit kept on file by the employer (Art. 5); under 14: prior authorization of the Secretary of Labor and Human Resources for artistic or show activity (actors, models, singers, dancers, presenters), on the Secretary's terms (Ley 112 Sec. 1); Reglamento 3479 (1987) defines terms and sets health, schooling and hours rules (Sec. 2)",
       "teacher_ratio": "none read",
-      "open_question": "Art. 3's midnight exception names concerts and theatrical shows, not film or TV. Whether film sets fall under it, and whether the under-16 school-day ban (Art. 2) bars daytime shooting for 14-15 without a permit, is Brian's call",
-      "procurement": "Reglamento Num. 3479 (12 March 1987) for under-14 artistic work: hours, health, schooling; not read"
+      "procurement": "Reglamento Num. 3479 (12 March 1987) for under-14 artistic work: hours, health, schooling; not read",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): Art. 3 midnight exception does not cover film: 14-15 end 18:00, 16-17 end 22:00; 14-15 not during school hours without a Secretary permit; under 14 needs Ley 112 authorization",
+      "app_flag": "PR end times where stricter than SAG; permit flags"
      },
      "citation": "Ley 230-1942 Arts. 2, 3, 4, 5 (29 LPRA 432 to 435); Ley 112-1985 Secs. 1, 2 (29 LPRA 475, 475a)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Artículo 3 . — Horas de trabajo",
       "clause_hash": "sha256:ff8bfdceeb643d2ebfb72a6a0e8f9475742ae72e836f91ed236f919d65b1df70",
@@ -3889,7 +3908,7 @@
       "Ley 112 Sec. 1": "sha256:b073c07eb9b6671e90e838cb59c7ca3c2c7d5b1c11b9c2cf71c4fd4b11c9ac1a",
       "Ley 112 Sec. 2": "sha256:ce92ddab62283fcedb5f64b6c657777944af2e43d3455a9c54fbc87c5cbf2c08"
      },
-     "notes": "Read 2026-12-21. Spanish text. Source is the DTRH (Departamento del Trabajo) compilation; the OGP compilation at bvirtualogp.pr.gov would not load in the built-in browser. Terms summarized in English, not translated verbatim."
+     "notes": "Read 2026-12-21. Spanish text. Source is the DTRH (Departamento del Trabajo) compilation; the OGP compilation at bvirtualogp.pr.gov would not load in the built-in browser. Terms summarized in English, not translated verbatim. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -3958,10 +3977,11 @@
       "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
       "state_rule": "28-3-1 to 28-3-20 do not apply to children in any dancing, theatrical or musical exhibition; that employment is governed by 11-9-1 to 11-9-8 (28-3-8). 11-9-1(a) makes it a misdemeanor to employ a child under 16 in any theatrical exhibition, except: (1) a nonresident child accompanied by parent, guardian or tutor, with a permit from the mayor or town council president where the performance is given; (2) a resident child on a day public schools are not in session there, not Sunday, accompanied, with the same municipal permit",
       "permits": "municipal permit (mayor of the city or president of the town council where the performance is given) for each appearance under 11-9-1(a)",
-      "open_question": "11-9-1 does not name motion pictures. If a film or TV shoot is a 'theatrical exhibition', resident children under 16 may work only on non-school days, never Sunday, with a municipal permit. If it is not, 28-3 child labor rules may apply instead. DOL index says the state does not regulate. Brian to rule"
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): a film or TV shoot is a theatrical exhibition under 11-9-1 (stricter reading)",
+      "app_flag": "RI municipal permit for every under-16; resident under-16 flagged on school days and Sundays"
      },
      "citation": "R.I. Gen. Laws 28-3-8, 11-9-1(a)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "§ 11-9-1. Exploitation for commercial or immoral purposes.",
       "clause_hash": "sha256:41d54db4630e6a75d991993aa77ce84254fbeb327ed2c4268e88db75c73df16b",
@@ -3974,7 +3994,7 @@
       "11-9-1(a) provisos": "sha256:604f038768c9c85c42bb0f163f1880e155db75cefada91bcc54dbcdb4dfe4131",
       "28-3-8": "sha256:c2449a633bbd08443f5a9bde19066ccc93dfbc052d825be1765923a9ed794efd"
      },
-     "notes": "Read 2026-12-21. All 26 sections of ch. 28-3 searched; only 28-3-8 and 28-3-9.1 (no adult entertainment under 18) touch performers. 11-9-1(b) bars sexualized depiction of under 18 in film."
+     "notes": "Read 2026-12-21. All 26 sections of ch. 28-3 searched; only 28-3-8 and 28-3-9.1 (no adult entertainment under 18) touch performers. 11-9-1(b) bars sexualized depiction of under 18 in film. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -4156,10 +4176,11 @@
       "state_rule": "a child under 16, resident or not, may participate in a drama, play, performance, concert or entertainment if the management of the theater or other public place where it is held secures a Commissioner permit (40.1-101); theatrical performers with a permit are exempt from the 16VAC15-40-30 and -40 hours limits (16VAC15-40-50(1)(e)); 40.1-80.1 hours rules except 40.1-102",
       "meal": "no child may work more than 5 hours continuously without a 30-minute lunch period (40.1-80.1(B)); not listed as excepted for performers",
       "permits": "theatrical permit from the Commissioner, applied for at least 5 days before the date; names each child (name, age, sex), the dates, the theaters or places, and the production; issued if the environment is proper, conditions not detrimental to health or morals, and education not neglected; revocable (40.1-102). Not required for nonprofit dance or music recitals or station-selected noncommercial broadcasts (40.1-101)",
-      "open_question": "40.1-101 is written for a theater or other public place. Whether a closed film or TV set needs the permit (and so whether the hours exemption reaches it) is not stated. DOL index says child labor provisions do not apply to motion picture actors; that text was not found in Va. Code ch. 5 or 16VAC15. Brian to rule"
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): as written, and get the Commissioner's theatrical permit for any under-16 on a set; with it the 16VAC15-40-50(1)(e) hours exemption applies",
+      "app_flag": "VA permit required 5 days ahead for under 16; with it, SAG hours"
      },
      "citation": "Va. Code 40.1-78(C), 40.1-80.1, 40.1-101, 40.1-102; 16VAC15-40-50(1)(e)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "§ 40.1-101. Qualifications as to theaters.",
       "clause_hash": "sha256:2ecde4c679c1994d3a6d4c934715ab6f88be2eb4283a33cfc05a4147833cb3d8",
@@ -4174,7 +4195,7 @@
       "40.1-80.1": "sha256:ed32865463f84e90abd4e32e892354df18b20b433a3308af6da77af677fc5b22",
       "16VAC15-40-50": "sha256:5366bf54ecb40388b1400906f85412c86e13ba6ddd5018c460ff66de793e9021"
      },
-     "notes": "Read 2026-12-21. All 43 sections of Va. Code 40.1 ch. 5 and all of 16VAC15 searched for actor, performer, theatrical, motion picture. 40.1-109.1 and 109.2 (content creators) not covered here."
+     "notes": "Read 2026-12-21. All 43 sections of Va. Code 40.1 ch. 5 and all of 16VAC15 searched for actor, performer, theatrical, motion picture. 40.1-109.1 and 109.2 (content creators) not covered here. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -4578,11 +4599,12 @@
       "school": "under 14 may not work in any business or service during public school hours where the child resides (44-1301); under 16 working during school hours must meet basic literacy requirements (44-1302)",
       "state_rule": "misdemeanor to employ a child under 16 in singing, playing musical instruments, dancing, rope or wire walking, as a gymnast, acrobat, contortionist or rider, or any business or exhibition injurious to health or dangerous to life or limb; exception only for church, school or academy music (44-1306). Acting is not named",
       "permits": "none; employers in listed establishments keep a record of names, ages and residences of 14-15 (44-1303)",
-      "open_question": "44-1306 (1907) bars under-16 singing and dancing in any place, with no film exception. A scripted song or dance by an under-16 actor may fall within it. DOL index says the section 'prohibits children under 16 from certain entertainment activities'. Brian to rule how the app should flag singing or dancing roles",
-      "teacher_ratio": "none"
+      "teacher_ratio": "none",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): flag under-16 singing or dancing roles under 44-1306; acting alone not flagged",
+      "app_flag": "flag on roles marked singing or dancing: Idaho 44-1306 may bar singing or dancing by under 16; confirm with counsel. State hours (9 a day, 21:00) where stricter than SAG"
      },
      "citation": "Idaho Code 44-1301, 44-1302, 44-1304, 44-1306",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "44-1306. PROHIBITION AGAINST THEATRICAL EMPLOYMENT OF CHILDREN",
       "clause_hash": "sha256:b0e65526e62063cf0600f7a2dc316e059799e5005020c9d1f3cca31f000b6612",
@@ -4595,7 +4617,7 @@
       "44-1304": "sha256:20b98b09a5d3b19ad95b28471e9e8491833a0c0729e273dfa76cad29c21d90b9",
       "44-1306": "sha256:b0e65526e62063cf0600f7a2dc316e059799e5005020c9d1f3cca31f000b6612"
      },
-     "notes": "Read 2026-12-21. Sections 44-1301 to 44-1308 read. Hours limits in 44-1304 bind performers as written (SAG Sec. 50 is likely stricter on daily hours; Idaho's 21:00 limit may be stricter on time of day)."
+     "notes": "Read 2026-12-21. Sections 44-1301 to 44-1308 read. Hours limits in 44-1304 bind performers as written (SAG Sec. 50 is likely stricter on daily hours; Idaho's 21:00 limit may be stricter on time of day). Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -4768,11 +4790,12 @@
       ],
       "permits": "under 16: youth employment certificate unless working for parents or guardian, casual work, or farm labor (276-A:4 II); certificate from school principal or parent after satisfactory academic performance (276-A:5); 16-17: signed parent permission on file (276-A:4 VIII)",
       "under_12": "no youth under 12 may be employed except for parents, grandparents or guardian, casual work, or newspaper delivery (276-A:4 V); 'casual work' is infrequent or brief, sporadic income, or not commonly an employer-employee relationship (276-A:3 VII)",
-      "open_question": "No performer exemption in RSA 276-A. As written, a child under 12 can act only as 'casual work', and the under-16 hours and 21:00 limit bind film work. DOL index says New Hampshire has no entertainment rule. Brian to rule whether a short film engagement is 'casual work' and how the app treats under-12 roles",
-      "teacher_ratio": "none"
+      "teacher_ratio": "none",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): as written: no performer exemption; a film booking is employment, not casual work",
+      "app_flag": "flag under-12 roles; under 16: state hours and 21:00 limit where stricter than SAG; youth employment certificate"
      },
      "citation": "RSA 276-A:3, 276-A:4, 276-A:5",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "276-A:4 Prohibitions. –",
       "clause_hash": "sha256:52eb8164f486d24e71f64a46b250883ac851e94e6fd5c956a0e7a48dde891d2d",
@@ -4785,7 +4808,7 @@
       "276-A:4": "sha256:52eb8164f486d24e71f64a46b250883ac851e94e6fd5c956a0e7a48dde891d2d",
       "276-A:4 IV": "sha256:ceabfae3a96fe439abf0119100b37dc654193fde2146fc82ca5848a8dc2e38e5"
      },
-     "notes": "Read 2026-12-21. Whole chapter searched for actor, performer, theatrical, entertainment, motion picture, model: no hits. Lab administrative rules (Lab 1000) not read."
+     "notes": "Read 2026-12-21. Whole chapter searched for actor, performer, theatrical, entertainment, motion picture, model: no hits. Lab administrative rules (Lab 1000) not read. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -4852,11 +4875,12 @@
       ],
       "permits": "under 16 may act or perform in a theater or place of amusement with a permit from the parent or guardian and the labor commissioner, if the appearance will not be detrimental to morals, health, safety, welfare or education (34-07-17); 14-15 also need an employment certificate signed by parent or guardian (34-07-02, -05)",
       "under_14": "34-07-01 bars under 14 from any occupation except farm labor, domestic service or work for a parent, guardian or grandparent, and from any work during public school hours",
-      "open_question": "34-07-17 names a theater or place of amusement, not a film set, and does not say it overrides the under-14 ban in 34-07-01 or the hours in 34-07-15. Brian to rule whether a commissioner permit lets an under-14 actor work on a North Dakota film set and whether 34-07-15 hours still bind",
-      "teacher_ratio": "none"
+      "teacher_ratio": "none",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): get the 34-07-17 commissioner permit for every under-16; under 14 only with that permit, flagged; 14-15 hours in 34-07-15 still apply",
+      "app_flag": "ND permit required; flag under 14: confirm with ND DOL; 14-15 hours where stricter than SAG"
      },
      "citation": "N.D.C.C. 34-07-01, 34-07-02, 34-07-05, 34-07-15, 34-07-17",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "34 - 07 - 17. Permit to work in theater",
       "clause_hash": "sha256:3b67941d450fd4a44531443b1cf50497065a9bef949d51cde62adbb1d4fbf882",
@@ -4869,7 +4893,7 @@
       "34-07-15": "sha256:4ff8f2e9fa54011ddb9b458b193310507bd0965a6b569d12c48388fb7cb5cc0c",
       "34-07-17": "sha256:3b67941d450fd4a44531443b1cf50497065a9bef949d51cde62adbb1d4fbf882"
      },
-     "notes": "Read 2026-12-21. Anchors use pdf.js spacing, e.g. '34 - 07 - 17. Permit to work in theater'. Whole chapter read."
+     "notes": "Read 2026-12-21. Anchors use pdf.js spacing, e.g. '34 - 07 - 17. Permit to work in theater'. Whole chapter read. Ruled by Brian 2026-12-22."
     }
    ]
   },
@@ -5007,11 +5031,12 @@
        }
       ],
       "permits": "under 16: Commissioner certificate of eligibility deposited with the employer, except for work during vacations or before or after school (431); for actors and performers the physician certificate may be waived, and the Secretary of Education must approve the educational program during the employment, for no more than 90 days in the school year (432(a)(3)-(4)); under-14 ban does not apply to actors or performers (436(3))",
-      "open_question": "434(c) lifts 434(a) and (b) for actors with written consent but says only that they may work 'until midnight or after midnight'. Whether it also lifts the 8-hour day and 3-hour school-day caps, and whether the 40-hour cap in 437(b) still binds, is Brian's call",
-      "teacher_ratio": "none read"
+      "teacher_ratio": "none read",
+      "ruling": "Brian 2026-12-22 (decision sheet claude/minors-rulings-decision-sheet-2026-12-22.md): 434(c) lifts only the time of day; the 8-hour day, 3-hour school day and 40-hour week (437(b)) still apply",
+      "app_flag": "VT hours where stricter than SAG; midnight end only with written parent and Commissioner consent"
      },
      "citation": "21 V.S.A. 431, 432(a)(3)-(4), 434, 436(3), 437(b)",
-     "status": "NEEDS_RULING",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "§ 434. Employment of children under 16 years of age (a)",
       "clause_hash": "sha256:d47ec0275e2f5c3079838f7ab8d5240b3a0de73dba843b260acd0a1c70822bca",
@@ -5026,7 +5051,7 @@
       "436": "sha256:c473c2426b7b16b97a95515bf1c67587fb3305854f79616d77c28c43b2f507c0",
       "437": "sha256:d0700c6b89520e7ccd70a13ae2730866ed3dd8270e70fcdd10576ef67183ea6a"
      },
-     "notes": "Read 2026-12-21. Anchors begin '§ 431. Age limit', '§ 432. Restrictions (a)', '§ 434. Employment of children under 16 years of age (a)'."
+     "notes": "Read 2026-12-21. Anchors begin '§ 431. Age limit', '§ 432. Restrictions (a)', '§ 434. Employment of children under 16 years of age (a)'. Ruled by Brian 2026-12-22."
     }
    ]
   },
