@@ -2607,7 +2607,7 @@
   },
   {
    "agreement_id": "WV_DOL_MINORS_PERFORMERS",
-   "name": "West Virginia Code 21-6-1(4), actors and performers under 14 permitted",
+   "name": "West Virginia Code 21-6-1(4), 21-6-3, 21-6-7(b), actors and performers",
    "family": "STATE_LAW",
    "term": {
     "from": null,
@@ -2620,12 +2620,6 @@
      "rule": "none found",
      "citation": "W. Va. Code 21-6-1(4)"
     }
-   },
-   "source": {
-    "file": "21-6-1",
-    "url": "https://code.wvlegislature.gov/21-6-1/",
-    "read_on": "2026-12-21",
-    "read_with": "built-in browser; clause hash only; file not yet saved to Prodcution Standard Workspace/West Virginia Minors/"
    },
    "terms": [
     {
@@ -2656,11 +2650,11 @@
       "hours": [],
       "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
       "state_rule": "a child under 14 may be employed as an actor or performer in motion pictures, theatrical, radio or television productions (21-6-1(4))",
-      "open_question": "21-6-1 lifts only the under-14 ban. Whether the rest of Article 6 (hours, work certificates) binds performers was not read. DOL index says no permit or certificate is needed. Brian to rule or read 21-6-2 onward",
-      "permits": "not read"
+      "permits": "14-15: employer keeps the written consent of the parent, guardian or custodian on file (21-6-3). Under 14 actors: nothing beyond 21-6-1(4). 21-6-4 (work permit contents) is repealed",
+      "hours_rule": "the under-16 limits in 21-6-7(a) (no school hours; 7 AM to 7 PM, 9 PM June 1 to Labor Day; 3 hrs school day, 18 school week, 8 non-school day, 40 non-school week; 30-minute meal after 5 hours) do not apply to children under 16 doing the jobs in 21-6-1, which includes actors and performers (21-6-7(b))"
      },
-     "citation": "W. Va. Code 21-6-1(4)",
-     "status": "NEEDS_RULING",
+     "citation": "W. Va. Code 21-6-1(4), 21-6-3, 21-6-7(b)",
+     "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "§21-6-1. ",
       "clause_hash": "sha256:18d446484a871e9ad9db93b4243c391499784058b40d3c1bf97b7cc5c03192f1",
@@ -2669,9 +2663,31 @@
       "cadence": "6 months"
      },
      "clause_hashes": {
-      "21-6-1": "sha256:18d446484a871e9ad9db93b4243c391499784058b40d3c1bf97b7cc5c03192f1"
+      "21-6-1": "sha256:18d446484a871e9ad9db93b4243c391499784058b40d3c1bf97b7cc5c03192f1",
+      "21-6-7": "sha256:148f3247aad43c7c296e42cc4c61bbc341221f04b0cb4a83252d827c991dbb5d",
+      "21-6-3": "sha256:35fb1b37f1fba8f62ddd61b5bba5db885dc9155403c2486b459e319b742ba4be"
      },
-     "notes": "Read 2026-12-21."
+     "notes": "Read 2026-12-21. 2026-12-22: read 21-6-2 to 21-6-11 on code.wvlegislature.gov; 21-6-7(b) answers the open question, so no ruling needed."
+    }
+   ],
+   "sources": [
+    {
+     "file": "21-6-1",
+     "url": "https://code.wvlegislature.gov/21-6-1/",
+     "read_on": "2026-12-21",
+     "read_with": "built-in browser; clause hash only; file not yet saved to Prodcution Standard Workspace/West Virginia Minors/"
+    },
+    {
+     "file": "21-6-3",
+     "url": "https://code.wvlegislature.gov/21-6-3/",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser; html_text; file not yet saved to Prodcution Standard Workspace/West Virginia Minors/"
+    },
+    {
+     "file": "21-6-7",
+     "url": "https://code.wvlegislature.gov/21-6-7/",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser; html_text; file not yet saved to Prodcution Standard Workspace/West Virginia Minors/"
     }
    ]
   },
