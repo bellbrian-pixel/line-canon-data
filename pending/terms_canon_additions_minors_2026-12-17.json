@@ -2728,7 +2728,7 @@
   },
   {
    "agreement_id": "TN_TDLWD_MINORS_ENTERTAINER",
-   "name": "Tennessee Code 50-5-107(7), musicians and entertainers exempt from the Child Labor Act",
+   "name": "Tennessee Code 50-5-107(a)(7) entertainer exemption; Tennessee Protection of Minor Performers Act (50-5-201 to 50-5-222)",
    "family": "STATE_LAW",
    "term": {
     "from": null,
@@ -2738,15 +2738,27 @@
     "kind": "state",
     "state": "TN",
     "follows_minor": {
-     "rule": "not read",
-     "citation": "T.C.A. 50-5-107 (not read)"
+     "rule": "none found",
+     "citation": "T.C.A. 50-5-206 (applies to services in Tennessee, any residence)"
     }
    },
-   "source": {
-    "url": null,
-    "read_on": null,
-    "note": "official Tennessee Code is not published on a free state site"
-   },
+   "sources": [
+    {
+     "file": "pc0168.pdf",
+     "url": "https://publications.tnsosfiles.com/acts/103/pub/pc0168.pdf",
+     "bytes": 35899,
+     "sha256": "dd927a3f407d7c72c1b664cb0264ac1d1d7169eae3b3e8c3109da2b671a1b1be",
+     "pdf_dated": "Public Acts 2003, ch. 168 (approved 2003-05-20), Secretary of State",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser, pdf.js; file not yet saved to Prodcution Standard Workspace/Tennessee Minors/"
+    },
+    {
+     "file": "Lexis free public access (official TN code publisher), search result for 50-5-107",
+     "url": "https://advance.lexis.com/ (Tennessee Code Unannotated)",
+     "read_on": "2026-12-22",
+     "note": "search snippet only; document page behind reCAPTCHA; not hashed"
+    }
+   ],
    "terms": [
     {
      "term_id": "TN_TDLWD_MINORS_ENTERTAINER.minors.rules",
@@ -2769,15 +2781,30 @@
      "effective": [],
      "value": {
       "kind": "minors_rules",
-      "procurement": "official T.C.A. 50-5-107 and Part 2 (50-5-201 et seq., minor performer contracts and set-aside) as a saved copy Brian can drop in the Tennessee Minors folder",
       "hours": [],
-      "lead": "2026-12-22: Lexis free public access (Tennessee's official code site) search result for 50-5-107 lists (7) 'Is a musician or entertainer, except in cases covered by 50-5-106(20)'. Full document page is behind a reCAPTCHA that re-appeared after it was passed, so no hash was taken"
+      "state_rule": "the Child Labor Act (Part 1) does not apply to a minor who is a musician or entertainer, except in cases covered by 50-5-106(20) (50-5-107(a)(7), as shown on the official publisher's search result 2026-12-22; not hashed)",
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "permits": "none",
+      "contracts": "a minor's contract for artistic or creative services (actor, extra, model, etc.) may be court approved in probate court; approval binds the minor (50-5-207, -212); for extras or background through an agency, the agency is the employer (50-5-213); Part 2 applies to any minor performing in Tennessee, resident or not (50-5-206)",
+      "trust": "in an order approving a minor's contract, the court requires the employer to set aside 15% of the minor's gross earnings under the contract in trust, paid to the court-appointed trustee, until majority; court may require more (50-5-222). Applies only to court-approved contracts",
+      "procurement": "current codified text of 50-5-107 and 50-5-106(20), and any amendments to Part 2 after 2003 (Lexis document pages blocked). PC 68 of 2023 deleted 106(18) and added 106(b); not read"
      },
-     "citation": "T.C.A. 50-5-107(7) (not read)",
-     "status": "SOURCE_NOT_READ",
-     "watch": null,
-     "clause_hashes": {},
-     "notes": "Do not load until read."
+     "citation": "T.C.A. 50-5-107(a)(7); 50-5-203, -205, -206, -213, -222 (Acts 2003, ch. 168)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "50-5-222. Notwithstanding",
+      "clause_hash": "sha256:290a465c2cb168578d655fad18648d408c543df51b8b0e12ff2dfc4807a3fc17",
+      "hash_variant": "pdfjs_text",
+      "last_checked": "2026-12-22",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "50-5-205": "sha256:63c5f422e79445b0f79fd43e3d22973c72a55af6a4bb4dce2eca0b32886c3387",
+      "50-5-206": "sha256:b14773183e1478cd7692cfcd50ce5c52df144be125a69874e6a8e8675335d3b9",
+      "50-5-213": "sha256:29b4a797419ef6fb2a2beccc41c54988536b49f29b5f3642e785c7cc746a5812",
+      "50-5-222": "sha256:290a465c2cb168578d655fad18648d408c543df51b8b0e12ff2dfc4807a3fc17"
+     },
+     "notes": "Read 2026-12-22. Part 2 read from the act as enacted (pdfjs_text, last occurrence of anchor). Lexis 2026 contents list shows the same section set through 50-5-222. 50-5-107 was split into (a) and (b) by a 2021 act (SB 752/HB 771). The exemption itself is not hashed: procurement."
     }
    ]
   },
