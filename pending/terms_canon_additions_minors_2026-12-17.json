@@ -2290,7 +2290,7 @@
       "22-2-18.1-2": "sha256:61e33c0aab26afdaa7f5b49708319c9f737f9ad5104e14ffe0ca1b4314b5c120",
       "22-2-18.1-3": "sha256:b671a5e29cf7ad40e23f5b0709f6721c908012176b13f5b6487dbc29e7603db3"
      },
-     "notes": "Read 2026-12-22. Was SOURCE_NOT_READ (iga.in.gov app); the official whole-title HTML at iga.in.gov/ic/2026/Title_22.html reads in the browser. 22-2-18.1-2 amended by P.L.75-2024 and P.L.133-2024."
+     "notes": "Read 2026-12-22. Was SOURCE_NOT_READ (iga.in.gov app); the official whole-title HTML at iga.in.gov/ic/2026/Title_22.html reads in the browser. 22-2-18.1-2 amended by P.L.75-2024 and P.L.133-2024. 22-2-18.1-14 is repealed (P.L.133-2024, SEC.3), so the DOL index's conditions (school equivalent, no cabarets) are gone; the 2-(3) exemption has no conditions in the 2026 text."
     }
    ]
   },
@@ -3257,7 +3257,7 @@
       "hours": [],
       "fallback": "SAG Sec. 50 governs if no state entertainment rule is confirmed",
       "lead": "DOL index (2023): no entertainment permit, no rule. Secondary copies show 71-1-17, -19, -21 apply only to mills, canneries, workshops, factories and manufacturing establishments",
-      "procurement": "official Miss. Code 71-1-17 to 71-1-31. Official publisher is Lexis free public access, which gates documents behind a reCAPTCHA the built-in browser could not clear on 2026-12-22. Need a saved copy"
+      "procurement": "official text of Miss. Code 71-1-17 to 71-1-31 from the state's official code publisher"
      },
      "citation": "Miss. Code 71-1-17 to 71-1-31 (not read)",
      "status": "SOURCE_NOT_READ",
