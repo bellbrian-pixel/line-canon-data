@@ -802,9 +802,9 @@
        "staffing": "RN on set with infants: 1 per 3 infants 15 days-6 months, 1 per 10 infants 7 months-1 year; studio teacher 1 per 10 ages 5-8, 1 per 20 ages 9-15; EMT or nurse on site when child performers present",
        "other": "no child sent to wardrobe, hair or make-up without a chaperone or studio teacher"
       },
-      "open_question": "56 Ill. Adm. Code 250.302 (amended eff. 11/1/2021) was adopted under Sec. 8.1(a) of the repealed Child Labor Law (820 ILCS 205). The 2024 Act (820 ILCS 206) replaced it 1/1/2025. IDOL's FAQ still cites 56 Ill. Adm. Code 250 for performers. Brian to rule whether 250.302 hours, teacher and nurse ratios apply now; if yes they are the Illinois values for the app"
+      "rule_250_302_status": "applies: Brian 2026-12-22 ruled to use the most current published rules. 56 Ill. Adm. Code 250.302 (amended eff. 11/1/2021) is the current published rule"
      },
-     "citation": "820 ILCS 206/10, 206/25, 206/30(c), 206/35(a)-(d), (f), 206/50",
+     "citation": "820 ILCS 206/10, 206/25, 206/30(c), 206/35(a)-(d), (f), 206/50; 56 Ill. Adm. Code 250.302",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "(b) A child performer who works in a television",
@@ -828,7 +828,7 @@
       "250.302": "sha256:c01d4174a9910cb22c79cae13723ba8cf4cecc3f51a29cebe369993384c8b6ff",
       "250.302(c)": "sha256:0f2bbdd42f5c37f6a92d097f8ffbd62da7b1313f966c5f8acfda6328cf51a930"
      },
-     "notes": "Read 2026-12-18 from ilga.gov section pages. Live theater is 206/45 (until 11 PM on performance nights per 30(b)), not read. Open: IDOL rules under 50(a); trust account rule for performers not read. Compare each item with SAG Sec. 50; apply the stricter. 2026-12-22: 56 Ill. Adm. Code 250.302 read (the IDOL rules the 12/18 procurement asked for); whether it survives the 2024 Act is a ruling."
+     "notes": "Read 2026-12-18 from ilga.gov section pages. Live theater is 206/45 (until 11 PM on performance nights per 30(b)), not read. Open: IDOL rules under 50(a); trust account rule for performers not read. Compare each item with SAG Sec. 50; apply the stricter. 2026-12-22: 56 Ill. Adm. Code 250.302 read (the IDOL rules the 12/18 procurement asked for); whether it survives the 2024 Act is a ruling. Brian 2026-12-22: use the most current published rules; 250.302 applies."
     }
    ]
   },
