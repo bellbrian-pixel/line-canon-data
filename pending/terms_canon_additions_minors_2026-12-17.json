@@ -720,6 +720,12 @@
      "page_text_variant": "html_page_text",
      "read_on": "2026-12-18",
      "read_with": "built-in browser; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
+    },
+    {
+     "file": "056002500C03020R.html",
+     "url": "https://www.ilga.gov/ftp/JCAR/AdminCode/056/056002500C03020R.html",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser; html_text; file not yet saved to Prodcution Standard Workspace/Illinois Minors/"
     }
    ],
    "terms": [
@@ -789,7 +795,14 @@
       "studio_teacher": "206/50(b)(4)-(5) refer to a studio teacher ensuring rest; no ratio read",
       "permits": "employment certificate from the school issuing officer, on the employer's notice of intention to employ; kept on site and for 3 years (206/35(a), (b), (f))",
       "waiver": "10 PM-12:30 AM or 5-7 AM: granted if health, supervision, education and hour limits are met. 12:30-5 AM: also needs critical night exterior, best school day, schooling and rest schedule for the day before, of and after, and filing at least 72 hours ahead. Application on Department form signed by parent, employer and the union rep if a CBA covers the minor (206/50(c)-(d))",
-      "rules_by_department": "206/50(a): conditions may be imposed by IDOL rule; rules not yet read (procurement)"
+      "rules_by_department": "206/50(a): conditions may be imposed by IDOL rule; rules not yet read (procurement)",
+      "rule_250_302": {
+       "on_set_and_work": "15 days-6 months: 2 hrs on set, 20 min work; 7 months-2: 4 on set, 2 work; 3-5: 5 on set, 3 work, 1 hr school on school days; 6-8: 7 on set school days (8 non-school), 4 work school days (6 non-school), 3 hrs school; 9-15: 9 on set, 5 work school days (7 non-school), 3 hrs school",
+       "school": "studio teacher provided by employer on school days; school only 7 AM to 4 PM; at least 1 hr a school day; make-up within a week, studio teacher approves, max 2 make-up hrs a day, not past 6 days a week",
+       "staffing": "RN on set with infants: 1 per 3 infants 15 days-6 months, 1 per 10 infants 7 months-1 year; studio teacher 1 per 10 ages 5-8, 1 per 20 ages 9-15; EMT or nurse on site when child performers present",
+       "other": "no child sent to wardrobe, hair or make-up without a chaperone or studio teacher"
+      },
+      "open_question": "56 Ill. Adm. Code 250.302 (amended eff. 11/1/2021) was adopted under Sec. 8.1(a) of the repealed Child Labor Law (820 ILCS 205). The 2024 Act (820 ILCS 206) replaced it 1/1/2025. IDOL's FAQ still cites 56 Ill. Adm. Code 250 for performers. Brian to rule whether 250.302 hours, teacher and nurse ratios apply now; if yes they are the Illinois values for the app"
      },
      "citation": "820 ILCS 206/10, 206/25, 206/30(c), 206/35(a)-(d), (f), 206/50",
      "status": "READ_FROM_BYTES",
@@ -811,9 +824,11 @@
       "206/35(d)": "sha256:b05976b9d9e909052d1e854135ec87b5ba0dbacb883dce75e2799b6e4f1808e1",
       "206/30(c)": "sha256:91fe42bd2407ee3de70a782c4ee269f511f8d118753eed9c675c10bdf1d39d72",
       "206/25": "sha256:4b7a2319a6bd16aa217cdbb4573063399b0ba32918aec77a80601ed595637d80",
-      "206/10 Minor": "sha256:dc1895873f98c0eac06e56a8e72f073ecebe0cfa3ea4fcd24ca2805a5c91a04f"
+      "206/10 Minor": "sha256:dc1895873f98c0eac06e56a8e72f073ecebe0cfa3ea4fcd24ca2805a5c91a04f",
+      "250.302": "sha256:c01d4174a9910cb22c79cae13723ba8cf4cecc3f51a29cebe369993384c8b6ff",
+      "250.302(c)": "sha256:0f2bbdd42f5c37f6a92d097f8ffbd62da7b1313f966c5f8acfda6328cf51a930"
      },
-     "notes": "Read 2026-12-18 from ilga.gov section pages. Live theater is 206/45 (until 11 PM on performance nights per 30(b)), not read. Open: IDOL rules under 50(a); trust account rule for performers not read. Compare each item with SAG Sec. 50; apply the stricter."
+     "notes": "Read 2026-12-18 from ilga.gov section pages. Live theater is 206/45 (until 11 PM on performance nights per 30(b)), not read. Open: IDOL rules under 50(a); trust account rule for performers not read. Compare each item with SAG Sec. 50; apply the stricter. 2026-12-22: 56 Ill. Adm. Code 250.302 read (the IDOL rules the 12/18 procurement asked for); whether it survives the 2024 Act is a ruling."
     }
    ]
   },
@@ -870,6 +885,17 @@
      "note": "agency how-to page; clause hash only",
      "read_on": "2026-12-18",
      "read_with": "built-in browser"
+    },
+    {
+     "file": "c149 s86",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section86",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser; html_text (byte sha unstable on this site); file not yet saved to Prodcution Standard Workspace/Massachusetts Minors/"
+    },
+    {
+     "file": "c149 s87",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section87",
+     "read_on": "2026-12-22"
     }
    ],
    "terms": [
@@ -946,10 +972,10 @@
       "shift_definition": "full shift includes studio to location travel and meal and rest breaks",
       "infant_ratio": "1 nurse per 3 or fewer babies 15 days-6 months",
       "teacher_ratio": "none read",
-      "permits": "youth employment work permit for all minors 14-17 (c.149 ss.86-89, cited by the AGO sheet; statute not yet read); AG waiver for under 16",
+      "permits": "14-17: employment permit from the superintendent of schools (or authorized person) where the child lives or attends school, or where employed if from out of state; employer keeps it on file with a list of names and ages, returns it within 2 days of termination (c.149 ss.86, 87); 17-year-olds with a diploma may be permitted without the superintendent's signature (s.87). Under 16: AG entertainment industry waiver",
       "penalty": "s.104: fine up to $200 or up to 6 months"
      },
-     "citation": "M.G.L. c.149 s.60, s.104; AGO Permitted Times and Requirements with an Approved Entertainment Industry Waiver (11/2024)",
+     "citation": "M.G.L. c.149 s.60, s.104, s.86, s.87; AGO Permitted Times and Requirements with an Approved Entertainment Industry Waiver (11/2024)",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "6 years to 8 years",
@@ -965,9 +991,11 @@
       "c.149 s.60 hours (html_text)": "sha256:00782448a643f5dfab30cd3dcafecc16541c139e81411a2610c0de4ef5f4c09e",
       "c.149 s.60 stage (html_text)": "sha256:216a9b31f3961dddca636154895fc153c2079122e27820196437e8109b392278",
       "c.149 s.104 (html_text)": "sha256:1fdbb5f6467d0597bd2b39db1d0279b81b5bd2f5e55c062e8e23be150859cdff",
-      "AGO how-to: 1 week (html_text)": "sha256:1e2eaba5e70665f919d404e8e28cf127d6ca893de78f35d2fc7fa4d2f18860b9"
+      "AGO how-to: 1 week (html_text)": "sha256:1e2eaba5e70665f919d404e8e28cf127d6ca893de78f35d2fc7fa4d2f18860b9",
+      "c149s86": "sha256:9a9689c7385cf108bef936c2de8f47f8ecc0fd7fec7853c752d7bb15634e3af4",
+      "c149s87": "sha256:4dff256024a86247f8c41e3683a181e759be1fe054d305d5e5900d89e911b9ed"
      },
-     "notes": "Read 2026-12-18. Waiver limits are AGO policy under s.60 and s.104, not statute text; Brian to confirm treating the AGO sheet as the governing source. 16-17 time of day is AGO non-enforcement, not a waiver. Open: c.149 ss.86-89 work permit text; c.149 s.65-66 (16-17 hours) not read. Compare each item with SAG Sec. 50; apply the stricter."
+     "notes": "Read 2026-12-18. Waiver limits are AGO policy under s.60 and s.104, not statute text; Brian to confirm treating the AGO sheet as the governing source. 16-17 time of day is AGO non-enforcement, not a waiver. Open: c.149 ss.86-89 work permit text; c.149 s.65-66 (16-17 hours) not read. Compare each item with SAG Sec. 50; apply the stricter. 2026-12-22: c.149 ss.86-87 read; work permit no longer cited secondhand."
     }
    ]
   },
@@ -3102,6 +3130,17 @@
      "sha256": "52f2078400fe02b7a7b5a5c471313a2b14ca27fbe5d27f06715d25a17477e2b5",
      "read_with": "built-in browser; byte sha stable across two fetches; file not yet saved to Prodcution Standard Workspace/Minnesota Minors/",
      "read_on": "2026-12-21"
+    },
+    {
+     "file": "5200.0940",
+     "url": "https://www.revisor.mn.gov/rules/5200.0940/",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser; html_text; file not yet saved to Prodcution Standard Workspace/Minnesota Minors/"
+    },
+    {
+     "file": "5200.0950",
+     "url": "https://www.revisor.mn.gov/rules/5200.0950/",
+     "read_on": "2026-12-22"
     }
    ],
    "terms": [
@@ -3141,10 +3180,9 @@
       "permits": "age certificate or proof of age kept by employer (181A.06); employment certificate for 14-15 during school hours (181A.05)",
       "waiver": "commissioner may exempt an individual minor from any provision of 181A.01 to 181A.12 in the minor's best interest, under department rules; request by parent, school official or youth employment specialist (181A.07 subd 5, 6)",
       "teacher_ratio": "none read",
-      "open_question": "no path in the statute for an actor under 14 to work during school hours except a commissioner exemption under subd 5",
-      "procurement": "Minnesota Rules ch. 5200 (child labor) provisions on commissioner exemptions; not read"
+      "exemption_permit": "commissioner special exemption permit from any provision of the act for an individual minor, if the minor has a special talent, unique qualifications or special need for the employment, and health, education and welfare are not harmed (Minn. R. 5200.0940); application names the minor, addresses, the employment, dates, and the sections to be exempted (5200.0950). This is the path for an actor under 14 during school hours or for longer hours"
      },
-     "citation": "Minn. Stat. 181A.04, 181A.05, 181A.06, 181A.07 subd 2 and 5",
+     "citation": "Minn. Stat. 181A.04, 181A.05, 181A.06, 181A.07 subd 2 and 5; Minn. R. 5200.0940, 5200.0950",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "Subd. 2.Entertainers and models.",
@@ -3158,9 +3196,11 @@
       "181A.04 subd 6": "sha256:e175f3d271329e6078e74f69f0a3307848e0181bb3622d9a7772004b635df78e",
       "181A.05": "sha256:3eace21d0e7d1cbfedbf2b8d3f9c7442f17938344abfe9d634d99f34a64ffbc0",
       "181A.07 subd 2": "sha256:98eb12a4fa26163476cbbbb7af40e10eed6bd40860a44e2f40abee3d4211664b",
-      "181A.07 subd 5": "sha256:ebd645d246de22aa87998da64746cc3a9f1827aba2079647e7a99a2a18f5e334"
+      "181A.07 subd 5": "sha256:ebd645d246de22aa87998da64746cc3a9f1827aba2079647e7a99a2a18f5e334",
+      "5200.0940": "sha256:a4ab134bdbf3c455276779b657ed1313d14a8875b79e6a598dba8507c05ab930",
+      "5200.0950": "sha256:b2ec28929776c66b03cd8052f63cc859fe7e77e3ac7c3ddbf2b3d66745db5e1b"
      },
-     "notes": "Read 2026-12-21. 181A.06 read, not hashed. The DOL index says the commissioner may waive hours; the statute route is subd 5 individual exemptions."
+     "notes": "Read 2026-12-21. 181A.06 read, not hashed. The DOL index says the commissioner may waive hours; the statute route is subd 5 individual exemptions. 2026-12-22: Minn. R. 5200.0940-.0950 read; procurement and open question closed."
     }
    ]
   },
@@ -3373,6 +3413,15 @@
      "bytes": 26044,
      "read_with": "built-in browser; byte sha changes every fetch; clause hashes only; file not yet saved to Prodcution Standard Workspace/Nebraska Minors/",
      "read_on": "2026-12-21"
+    },
+    {
+     "file": "Performing Arts Permit Application.pdf",
+     "url": "https://dol.nebraska.gov/webdocs/getfile/3e0f1893-893c-4e8c-9de5-576e71babe75",
+     "bytes": 129734,
+     "sha256": "73b3cc327018403d4312c8ca095b996ba5e3f813d5e9a00193da1df05a0d5572",
+     "pdf_dated": "Revised 9/28/2022",
+     "read_on": "2026-12-22",
+     "read_with": "built-in browser, pdf.js; byte sha stable; file not yet saved to Prodcution Standard Workspace/Nebraska Minors/"
     }
    ],
    "terms": [
@@ -3413,7 +3462,7 @@
       "under_14": "without a 48-310.01 special permit, a child under 14 cannot get an employment certificate outside a school program (48-304)",
       "coverage_note": "'employment' in 48-301 excludes work for which the employer is not liable for Nebraska unemployment combined tax (48-301(1))",
       "teacher_ratio": "none read",
-      "procurement": "Commissioner of Labor rule setting the 48-310.01 fee and any permit conditions; not read"
+      "permit_practice": "NDOL Performing Arts Permit Application (rev. 9/28/2022): employer and parent sign; parent gets written school approval for absences; permit up to 90 days, renewable; $10 per permit or renewal; submitted to NDOL Labor Standards by email or mail"
      },
      "citation": "Neb. Rev. Stat. 48-301, 48-302, 48-303, 48-304, 48-310, 48-310.01",
      "status": "READ_FROM_BYTES",
@@ -3428,9 +3477,10 @@
       "48-310.01": "sha256:32a58ab3726d87478ab709fd73ae71726c4348200ac461fb8034d8f8fcac1339",
       "48-310(1)": "sha256:78929019f4b00b907af82a472529ce7252a49084eff79259940e9284302e0a44",
       "48-304": "sha256:1e9a79900ed53cb7f10defd4af37d7c376ec511863352be48ddfaea47e46c31c",
-      "48-302(1)": "sha256:5c2dec96ba57bcafce717f93910e90832838505edc02205f52f3e8019b39d53a"
+      "48-302(1)": "sha256:5c2dec96ba57bcafce717f93910e90832838505edc02205f52f3e8019b39d53a",
+      "pa_permit_form": "sha256:66452071f1bf42ac041dc09ae10e271007bfd44cbf9ad7465dbb036f5281c247"
      },
-     "notes": "Read 2026-12-21. 48-302 and 48-303 amended by LB847 eff. 2026-07-18; 48-307 repealed by LB847. Plan on the 48-310.01 special permit for any minor performer under 16."
+     "notes": "Read 2026-12-21. 48-302 and 48-303 amended by LB847 eff. 2026-07-18; 48-307 repealed by LB847. Plan on the 48-310.01 special permit for any minor performer under 16. 2026-12-22: fee and term read from the NDOL permit form; the Commissioner's fee regulation itself (48-310.02) was not found or read."
     }
    ]
   },
