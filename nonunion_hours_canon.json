@@ -7,7 +7,8 @@
   "The work state of each day (the Schedule Read's day allocation, through the place resolver) chooses the record.",
   "Overtime is never pyramided: an hour paid at a daily premium is not counted again toward the weekly threshold.",
   "Weekly overtime counts the hours the person actually works in that workweek: a weekly hire works the show's days per week; a day player only the days they work that week.",
-  "Where a state has no rule of its own, the FLSA weekly 40 at 1.5x governs."
+  "Where a state has no rule of its own, the FLSA weekly 40 at 1.5x governs.",
+  "Premiums never pyramid: where a 7th-day (or rest-day) band and a daily or weekly band cover the same hour, the higher factor pays, not both."
  ],
  "pay_hours_method": {
   "daily_player": "Pay hours for one day of H worked hours = straight hours up to the first daily threshold, then each daily band at its factor; weekly overtime adds only if the person's hours that workweek pass 40.",
@@ -145,7 +146,23 @@
     }
    ],
    "seventh_day": {
-    "rule": "7th consecutive day worked in the workweek: first 8 hours 1.5x, hours over 8 at 2x"
+    "rule": "7th consecutive day worked in the workweek: first 8 hours 1.5x, hours over 8 at 2x",
+    "applies_on": [
+     7
+    ],
+    "bands": [
+     {
+      "after": 0,
+      "factor": 1.5
+     },
+     {
+      "after": 8,
+      "factor": 2.0
+     }
+    ],
+    "condition": {
+     "consecutive_days_in_workweek": 7
+    }
    },
    "other": [
     "Motion picture employees fall under IWC Order 12-2001 (Motion Picture Industry), which carries the same daily, weekly and 7th-day overtime.",
@@ -423,7 +440,20 @@
    "daily": [],
    "seventh_day": {
     "rule": "Employee permitted to work 7 days in one workweek: 1.5x for all hours on the 7th day, unless the employee does not work more than 40 hours that week; overtime paid for the same hours under another law or contract is credited.",
-    "source": "KRS 337.050"
+    "source": "KRS 337.050",
+    "applies_on": [
+     7
+    ],
+    "bands": [
+     {
+      "after": 0,
+      "factor": 1.5
+     }
+    ],
+    "condition": {
+     "week_hours_over": 40,
+     "credit_overtime_already_paid": true
+    }
    },
    "other": [
     "Supervisors whose duties are principally directing other employees are excluded from the 7th-day rule."
@@ -878,7 +908,19 @@
    ],
    "seventh_day": {
     "rule": "Hours worked on the statutory weekly day of rest (1 in every 6 working days): 1.5x",
-    "source": "Act 289-1946 One Day of Rest Act; Act 379 Sec. 4(d)"
+    "source": "Act 289-1946 One Day of Rest Act; Act 379 Sec. 4(d)",
+    "applies_on": [
+     7
+    ],
+    "bands": [
+     {
+      "after": 0,
+      "factor": 1.5
+     }
+    ],
+    "condition": {
+     "statutory_rest_day": true
+    }
    },
    "other": [
     "Employees hired before Jan 26 2017 keep double time; production hires are new hires, so 1.5x.",
@@ -1036,7 +1078,20 @@
     }
    ],
    "seventh_day": {
-    "rule": "Any hours on the 6th or 7th consecutive day: 1.5x"
+    "rule": "Any hours on the 6th or 7th consecutive day: 1.5x",
+    "applies_on": [
+     6,
+     7
+    ],
+    "bands": [
+     {
+      "after": 0,
+      "factor": 1.5
+     }
+    ],
+    "condition": {
+     "consecutive_days": true
+    }
    },
    "other": [],
    "state_law": "1.5x after 8 a day, 40 a week, and on the 6th or 7th consecutive day",
