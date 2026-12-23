@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-11",
   "last_changed_at": "2026-12-11",
   "sources_modified_at": {
     "DGA": "2026-11-06T14:40:12Z",
@@ -3438,16 +3438,17 @@
     {
       "global": "CWALPPA",
       "guild": "CWA",
-      "description": "Lead Parking Production Assistant, theatrical, hourly.",
+      "description": "Lead Parking Production Assistant (Assistant Parking Coordinator), theatrical, hourly: PPA rate + $1.00 (Art. 16 Sec. 1).",
       "group": "NYC / 30 mi Columbus Circle",
       "class": "Hourly",
-      "value": 22.59,
+      "value": 23.59,
       "value_effective": "11/30/25-11/28/26",
       "type": "INPUT",
-      "next": 23.38,
+      "next": 24.38,
       "next_effective": "11/29/26-12/04/27",
-      "steps": [{"from":"2025-11-30","to":"2026-11-28","value":22.59,"basis":"published","source":"CWA_ratecanon_v1.xlsx / Value 11/30/25-11/28/26 (current)"},{"from":"2026-11-29","to":"2027-12-04","value":23.38,"basis":"published","source":"CWA_ratecanon_v1.xlsx / 11/29/26-12/04/27"}],
-      "terms_agreement_id": "CWA_PPA_2024"
+      "steps": [{"from":"2025-11-30","to":"2026-11-28","value":23.59,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 1 ($22.59 + $1.00)"},{"from":"2026-11-29","to":"2027-12-04","value":24.38,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 1 ($23.38 + $1.00)"}],
+      "terms_agreement_id": "CWA_PPA_2024",
+      "correction": "was 22.59/23.38 (the PPA rate, missing the $1.00 Lead differential)"
     },
     {
       "global": "CWAPPA8",
@@ -3480,15 +3481,30 @@
     {
       "global": "CWAPCO",
       "guild": "CWA",
-      "description": "Parking Coordinator.",
+      "description": "Parking Coordinator, daily engagement, hourly with a 12-hour guarantee (Art. 16 Sec. 2).",
       "group": "NYC / 30 mi Columbus Circle",
-      "class": "Daily / weekly",
-      "value": null,
+      "class": "Hourly (12-hr guarantee)",
+      "value": 29.52,
       "value_effective": "11/30/25-11/28/26",
-      "type": "NEGOTIATED",
-      "next": null,
-      "next_effective": "",
-      "steps": [],
+      "type": "INPUT",
+      "next": 30.55,
+      "next_effective": "11/29/26-12/04/27",
+      "steps": [{"from":"2025-11-30","to":"2026-11-28","value":29.52,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"},{"from":"2026-11-29","to":"2027-12-04","value":30.55,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"}],
+      "terms_agreement_id": "CWA_PPA_2024",
+      "correction": "was NEGOTIATED with no figure; the 2024 Agreement states the rate"
+    },
+    {
+      "global": "CWAPCOWK",
+      "guild": "CWA",
+      "description": "Parking Coordinator, weekly on-call, 5-day guarantee (Art. 16 Sec. 2).",
+      "group": "NYC / 30 mi Columbus Circle",
+      "class": "Weekly (on call)",
+      "value": 2066.0,
+      "value_effective": "11/30/25-11/28/26",
+      "type": "INPUT",
+      "next": 2138.0,
+      "next_effective": "11/29/26-12/04/27",
+      "steps": [{"from":"2025-11-30","to":"2026-11-28","value":2066.0,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"},{"from":"2026-11-29","to":"2027-12-04","value":2138.0,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"}],
       "terms_agreement_id": "CWA_PPA_2024"
     },
     {
