@@ -31427,6 +31427,19 @@
      "file": "child-labor.html",
      "url": "https://www.tn.gov/workforce/employees/labor-laws/labor-laws-redirect/child-labor.html",
      "read_on": "2026-12-22"
+    },
+    {
+     "file": "TCA_50-5-107_lexis_rendered.html",
+     "url": "https://advance.lexis.com/ (Tennessee Code Unannotated, free public access)",
+     "read_on": "2026-12-23",
+     "read_with": "Claude in Chrome on Brian's Chrome; html_text; saved to Prodcution Standard Workspace/Tennessee Minors/",
+     "note": "current through the 2026 Regular Session and 2026 2nd Extraordinary Session"
+    },
+    {
+     "file": "TCA_50-5-106 (Lexis)",
+     "url": "https://advance.lexis.com/ (Tennessee Code Unannotated)",
+     "read_on": "2026-12-23",
+     "note": "106(18) shows '[Deleted by 2023 amendment.]'; (20)(A) is the sexual-conduct posing bar"
     }
    ],
    "terms": [
@@ -31452,16 +31465,15 @@
      "value": {
       "kind": "minors_rules",
       "hours": [],
-      "state_rule": "the Child Labor Act (Part 1) does not apply to a minor who is a musician or entertainer, except in cases covered by 50-5-106(20) (50-5-107(a)(7), as shown on the official publisher's search result 2026-12-22; not hashed)",
+      "state_rule": "the Child Labor Act (Part 1) does not apply to a minor who is a musician or entertainer, except in cases covered by 50-5-106(20) (50-5-107(7)); 106(20) bars minors from posing or modeling in sexual conduct for film or photographs. Lexis text current through the 2026 Regular Session",
       "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
       "permits": "none",
       "contracts": "a minor's contract for artistic or creative services (actor, extra, model, etc.) may be court approved in probate court; approval binds the minor (50-5-207, -212); for extras or background through an agency, the agency is the employer (50-5-213); Part 2 applies to any minor performing in Tennessee, resident or not (50-5-206)",
       "trust": "in an order approving a minor's contract, the court requires the employer to set aside 15% of the minor's gross earnings under the contract in trust, paid to the court-appointed trustee, until majority; court may require more (50-5-222). Applies only to court-approved contracts",
-      "procurement": "current codified text of 50-5-107 (exemption seen on the official publisher's search result, not hashed). Lexis document pages blocked",
       "exemption_carve_out": "50-5-106(20) is the bar on minors posing or modeling in sexual conduct for film or photographs (TDLWD Wage Regulation / Child Labor poster lists it as item 19 after the 2023 deletion of old item 18; the code cross-reference in 107 still reads 106(20)). So the entertainer exemption covers all ordinary acting work",
       "agency_note": "TDLWD Labor Standards says it has no jurisdiction over the Protection of Minor Performers Act (Part 2) or Part 3 online content; Part 2 runs through probate court contract approval"
      },
-     "citation": "T.C.A. 50-5-107(a)(7); 50-5-203, -205, -206, -213, -222 (Acts 2003, ch. 168)",
+     "citation": "T.C.A. 50-5-106(20), 50-5-107(7); 50-5-203, -205, -206, -213, -222 (Acts 2003, ch. 168)",
      "status": "READ_FROM_BYTES",
      "watch": {
       "anchor": "50-5-222. Notwithstanding",
@@ -31475,9 +31487,11 @@
       "50-5-206": "sha256:b14773183e1478cd7692cfcd50ce5c52df144be125a69874e6a8e8675335d3b9",
       "50-5-213": "sha256:29b4a797419ef6fb2a2beccc41c54988536b49f29b5f3642e785c7cc746a5812",
       "50-5-222": "sha256:290a465c2cb168578d655fad18648d408c543df51b8b0e12ff2dfc4807a3fc17",
-      "poster_106": "sha256:878bf063461d26edcc0fc6824849eec5bcd6b095a91d9b986556ac0d4eeb62a4"
+      "poster_106": "sha256:878bf063461d26edcc0fc6824849eec5bcd6b095a91d9b986556ac0d4eeb62a4",
+      "50-5-107": "sha256:d38829a15ad1a44f8f5dc44281e9a9f57ad5f253ed1002a1a322bfdc03f8dee0",
+      "50-5-106(20)": "sha256:0e7734699fc85c0de1959afd6757c22f2087594b31eadcaefad38b48fb68db62"
      },
-     "notes": "Read 2026-12-22. Part 2 read from the act as enacted (pdfjs_text, last occurrence of anchor). Lexis 2026 contents list shows the same section set through 50-5-222. 50-5-107 was split into (a) and (b) by a 2021 act (SB 752/HB 771). The exemption itself is not hashed: procurement. 2026-12-22: 106 list read from the TDLWD poster (rev. 12/2025)."
+     "notes": "Read 2026-12-22. Part 2 read from the act as enacted (pdfjs_text, last occurrence of anchor). Lexis 2026 contents list shows the same section set through 50-5-222. 50-5-107 was split into (a) and (b) by a 2021 act (SB 752/HB 771). The exemption itself is not hashed: procurement. 2026-12-22: 106 list read from the TDLWD poster (rev. 12/2025). 2026-12-23: 50-5-107 and 50-5-106 read and hashed on Lexis in Brian's Chrome; procurement closed. Lexis shows 107 without the (a)/(b) split."
     }
    ]
   },
@@ -31924,7 +31938,7 @@
   },
   {
    "agreement_id": "MS_MDES_MINORS_NO_ENTERTAINMENT_RULE",
-   "name": "Mississippi Code 71-1-17 to 71-1-31, child labor (mills, canneries, workshops, factories)",
+   "name": "Mississippi Code 71-1-17 to 71-1-31: child labor limited to mills, canneries, workshops, factories and manufacturing; no entertainment rule",
    "family": "STATE_LAW",
    "term": {
     "from": null,
@@ -31934,15 +31948,16 @@
     "kind": "state",
     "state": "MS",
     "follows_minor": {
-     "rule": "not read",
-     "citation": "Miss. Code 71-1-17 (not read)"
+     "rule": "none found",
+     "citation": "Miss. Code 71-1-17 to 71-1-31"
     }
    },
    "sources": [
     {
-     "url": "https://law.justia.com/codes/mississippi/title-71/chapter-1/",
-     "read_on": null,
-     "note": "Justia is not a source. The official Mississippi Code is published through LexisNexis public access; not opened in the built-in browser on 2026-12-21"
+     "file": "Miss. Code 71-1-17 to 71-1-31 (Lexis document pages)",
+     "url": "https://advance.lexis.com/ (Mississippi Code 1972 Annotated, free public access via legislature.ms.gov)",
+     "read_on": "2026-12-23",
+     "read_with": "Claude in Chrome on Brian's Chrome (Lexis blocks the built-in browser); html_text; text current through Lexis's 2026 update; files saved as rendered pages where Chrome allowed"
     }
    ],
    "terms": [
@@ -31968,15 +31983,25 @@
      "value": {
       "kind": "minors_rules",
       "hours": [],
-      "fallback": "SAG Sec. 50 governs if no state entertainment rule is confirmed",
-      "lead": "DOL index (2023): no entertainment permit, no rule. Secondary copies show 71-1-17, -19, -21 apply only to mills, canneries, workshops, factories and manufacturing establishments",
-      "procurement": "official text of Miss. Code 71-1-17 to 71-1-31 from the state's official code publisher"
+      "state_rule": "Mississippi's child labor sections reach only mills, canneries, workshops, factories and manufacturing establishments: under 14 may not work there (71-1-17); 14-15 there need school-attendance compliance and an affidavit plus school certificate (71-1-19) and are limited to 8 hours a day, 44 a week, not 7 PM to 6 AM (71-1-21); fruit and vegetable canneries excepted (71-1-31). No section covers film, TV or other entertainment work",
+      "fallback": "SAG Sec. 50 governs hours, time of day, rest and teacher items",
+      "permits": "none for performers"
      },
-     "citation": "Miss. Code 71-1-17 to 71-1-31 (not read)",
-     "status": "SOURCE_NOT_READ",
-     "watch": null,
-     "clause_hashes": {},
-     "notes": "Do not load until read from the official source. Same handling as TN."
+     "citation": "Miss. Code 71-1-17, 71-1-19, 71-1-21, 71-1-31",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "71-1-17. Children under fourteen not to work in mills or factories.",
+      "clause_hash": "sha256:b7d278752198124e3e8d5c40ff9c23c01bc04478efd9c890e8b0c1e2542f355c",
+      "hash_variant": "html_text",
+      "last_checked": "2026-12-23",
+      "cadence": "6 months"
+     },
+     "clause_hashes": {
+      "71-1-17": "sha256:b7d278752198124e3e8d5c40ff9c23c01bc04478efd9c890e8b0c1e2542f355c",
+      "71-1-19": "sha256:cb4beac0ab48317e1592e65ce842f4bb3f7ab49689a3731677a1cffcb4aa218b",
+      "71-1-21": "sha256:aa224ca17dfc8f4163fcb13229613c7a2594a7d4972f41408d8f9f3eec55eeeb"
+     },
+     "notes": "Read 2026-12-23 on Lexis free public access in Brian's Chrome. 71-1-23 to 71-1-29 (enforcement by sheriff and county health officer, misdemeanor) read, not loaded. Lexis blocks scripts and the built-in browser, so the watcher can only flag this for a browser re-read."
     }
    ]
   },
@@ -33927,6 +33952,16 @@
    ],
    "branch": "canon-review-minors-2026-12-17",
    "note": "TN 50-5-106(20) carve-out read from the TDLWD poster (rev. 12/2025); TDLWD has no jurisdiction over Part 2. No value change to hours or permits."
+  },
+  {
+   "date": "2026-12-23",
+   "approved_by": "Brian (Rule 15, 12/23 9:17 AM ET: 'yes')",
+   "replaced_agreements": [
+    "MS_MDES_MINORS_NO_ENTERTAINMENT_RULE",
+    "TN_TDLWD_MINORS_ENTERTAINER"
+   ],
+   "branch": "canon-review-minors-2026-12-17",
+   "note": "MS read from Lexis (Miss. Code 71-1-17 to -31: mills, canneries, workshops, factories only; no entertainment rule; SAG governs). TN 50-5-107(7) and 50-5-106(20) read and hashed from Lexis. All 51 minors agreements READ_FROM_BYTES."
   }
  ]
 }
