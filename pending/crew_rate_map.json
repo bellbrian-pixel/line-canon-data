@@ -1,0 +1,2794 @@
+{
+  "_meta": {
+    "reference": "Crew position -> canon agreement + rate resolution (position->global map).",
+    "resolution": "jurisdiction picks the agreement; position picks the line. IATSE crew price off the ASA zone tier (Key/Second/Third/Utility) for Area-Standards/Local hires, or the NY IATSE local global for NY hires. DGA/WGA map to a direct global. Non-union = negotiated (no canon scale).",
+    "asa_tiers": "Key / Second / Third / Utility \u2014 DEFAULT tiering by title seniority; producer-adjustable.",
+    "note": "asa_tier applies when the role is IATSE-covered and hired under ASA/Local. dga_global is a direct scale global. Non-union rows carry no canon rate."
+  },
+  "positions": [
+    {
+      "department": "Director",
+      "position": "Director",
+      "guild": "DGA",
+      "global": "DGADIRHIWK"
+    },
+    {
+      "department": "Director",
+      "position": "Director / Producer / Writer",
+      "guild": "DGA",
+      "global": "DGADIRHIWK"
+    },
+    {
+      "department": "Director",
+      "position": "Second Unit Director",
+      "guild": "DGA",
+      "global": "DGADIRHIWK"
+    },
+    {
+      "department": "Producers",
+      "position": "Executive Producer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Producers",
+      "position": "Producer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Producers",
+      "position": "Producer / Writer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Producers",
+      "position": "Co - Producer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Producers",
+      "position": "Executive Producer / Unit Production Manager",
+      "guild": "DGA",
+      "global": "DGAUPMHIWKST"
+    },
+    {
+      "department": "Producers",
+      "position": "Associate Producer / Production Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Writers",
+      "position": "Writer",
+      "guild": "WGA",
+      "global": "WGAHSI"
+    },
+    {
+      "department": "Writers",
+      "position": "Screenwriter",
+      "guild": "WGA",
+      "global": "WGAHSI"
+    },
+    {
+      "department": "Writers",
+      "position": "Story Editor",
+      "guild": "WGA",
+      "global": "WGAHRW"
+    },
+    {
+      "department": "Production",
+      "position": "Production Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Production",
+      "position": "Assistant Production Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Production",
+      "position": "Production Secretary",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Office PA",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Production Office Trainee",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "First Assistant Director",
+      "guild": "DGA",
+      "global": "DGA1ADHIWKST"
+    },
+    {
+      "department": "Production",
+      "position": "Key 2nd Assistant Director",
+      "guild": "DGA",
+      "global": "DGAK2ADHIWKST"
+    },
+    {
+      "department": "Production",
+      "position": "Set PA",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Additional Set PA",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Script Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Production",
+      "position": "Special Operations Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Stage Manager",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Travel Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Travel PA",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Production",
+      "position": "Script Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Production",
+      "position": "Additional Production Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Financial Controller",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Production Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "AP Clerk",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Accountant Trainee",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Payroll Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "SAG Payroll Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Assistant Payroll Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Payroll Clerk",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Production Controller",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Key Production Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Construction Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Payroll Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "Payroll Onboarder",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "ESN Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Accounting",
+      "position": "2nd 2nd Assistant Accountant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Director (NY)",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Associate (NY)",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Assistant (NY)",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Director (ATL)",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Associate (ATL)",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Assistant (ATL)",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Local Casting",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Local Casting Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Background Casting Director",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Background Casting Associate",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Local Casting Director",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Local Casting Associate",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Atlanta Casting Director",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Casting",
+      "position": "Casting Managing Director",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Extras Casting Director",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Extras Casting Associate",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Extras Casting Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Background Casting Director",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Background Casting Associate",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Extras Casting Fittings",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Extras Casting",
+      "position": "Extras Casting PA",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Camera",
+      "position": "Director of Photography",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Camera",
+      "position": "A Camera / Steadicam Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "A Camera 1st AC",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Camera",
+      "position": "A Camera 2nd AC",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Camera",
+      "position": "Digital Utility",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Camera",
+      "position": "DIT",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "Camera Loader",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "Still Photographer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "C Camera Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "C Camera 1st AC",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Camera",
+      "position": "C Camera 2nd AC",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Camera",
+      "position": "Technocrane Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "Technodolly Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "Underwater Camera Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "Camera Car Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "Camera PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Camera",
+      "position": "Camera Trainee",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Camera",
+      "position": "B Camera Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Camera",
+      "position": "B Camera 1st AC",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Camera",
+      "position": "B Camera 2nd AC",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Camera",
+      "position": "Additional Camera Operator",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Camera",
+      "position": "Additional 1st AC",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Camera",
+      "position": "Additional 2nd AC",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Camera",
+      "position": "Additional Camera PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Aerial Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Aerial Pilot",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Aerial Director of Photography",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Aerial Camera Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Aerial Ground Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Drone Pilot",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Drone Camera Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Aerial / Drone",
+      "position": "Drone Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Marine",
+      "position": "Marine Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Marine",
+      "position": "Assistant Marine Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Marine",
+      "position": "Marine Prop Boat Driver",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Marine",
+      "position": "Marine Safety Boat Driver",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Marine",
+      "position": "Marine Safety Swimmer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Marine",
+      "position": "Water Safety",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Video",
+      "position": "Video Playback Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Video",
+      "position": "Video Utility",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Video",
+      "position": "Video Playback Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Video",
+      "position": "24 Frame Playback",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Video",
+      "position": "Video Assist Utility",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Key Grip",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Best Boy Grip",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Set Grip",
+      "position": "A Dolly Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "B Dolly Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "C Dolly Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Additional Grip",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Grip Trainee",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Company Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Standby Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Crane Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Crane Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Libra Head Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Grip",
+      "position": "Scorpio Head Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Grip",
+      "position": "Key Rigging Grip",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Rigging Grip",
+      "position": "Best Boy Rigging Grip",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Rigging Grip",
+      "position": "Rigging Grip",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Grip",
+      "position": "Rigging Grip Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Grip",
+      "position": "Rigging Grip Gangboss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Gaffer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Best Boy Electric",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Lighting Programmer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Dimmer Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Set Lighting",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Additional Set Lighting",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Set Lighting Trainee",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Specialty Lighting",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Creative Lighting Designer / Consultant",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Lighting Director",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Project Manager / Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Chief Lighting Technician",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Assistant Chief Lighting Technician",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Set Lighting Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Genny Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Board Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Lamp Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Dimmer Board Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "DMX Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Lighting Console Programmer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Basecamp Genny Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Fixtures Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Electric",
+      "position": "Fixtures Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Gaffer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Best Boy Rigging Electric",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Fixture Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Lighting Programmer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Electrician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Additional Rigging Electrician",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Electric Gangboss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Electric Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Console Programmer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging DMX Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Rigging Set Lighting Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Stage Rigging Gaffer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Rigging Electric",
+      "position": "Stage Rigging Best Boy Electric",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Sound",
+      "position": "Sound Mixer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Sound",
+      "position": "Boom Operator / Music Playback Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Sound",
+      "position": "Boom Operator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Sound",
+      "position": "Utility Sound Technician",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Sound",
+      "position": "Sub Mixer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Sound",
+      "position": "Additional Boom Operator",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Sound",
+      "position": "Comms Mixer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Sound",
+      "position": "Audio Playback",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Sound",
+      "position": "Sound Utility",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Production Designer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Art Director",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Assistant Art Director",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Draftsperson",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Graphic Designer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Additional Graphic Artist",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Art Department Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Art Assistant",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Concept Artist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Concept Illustrator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Storyboard Artist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Set Designer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Art Researcher",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Digital Asset Manager",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Model Maker",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Character Fabrication",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Lead Graphic Designer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Art Dept",
+      "position": "Assistant Graphic Designer",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Set Decorator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Assistant Set Decorator",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Leadman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Gangboss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Set Dec Buyer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "On Set Dresser",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Set Dresser",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Set Dec Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Set Dec PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Draper",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Upholstery Specialist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Key Fabricator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Assistant Fabricator",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Warehouse Manager",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Shop Manager",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Shop Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Set Dec",
+      "position": "Greensperson",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Greens",
+      "position": "Greens Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Greens",
+      "position": "Greens Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Greens",
+      "position": "Greens Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Greens",
+      "position": "Greensperson",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Greens",
+      "position": "Standby Greens",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Greens",
+      "position": "Greens Gangboss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Charge Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Scenic Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Camera Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Lead Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Paint Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Scenic",
+      "position": "Paint Gangboss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Lead Painter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "On-Set Painter",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Scenic",
+      "position": "Painter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Scenic",
+      "position": "Journeyman Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Props",
+      "position": "Prop Master",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Props",
+      "position": "Assistant Prop Master",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Props",
+      "position": "Prop Assistant",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Props",
+      "position": "Master Armorer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Props",
+      "position": "Prop Trainee",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Props",
+      "position": "Props Buyer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Props",
+      "position": "Props Trainee",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Props",
+      "position": "Assistant Armorer",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Props",
+      "position": "Weapons Handler",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Construction Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Construction",
+      "position": "General Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Mill Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Location Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Floorcover Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Gang Boss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Tool Man",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Buyer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Propmaker",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Construction PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Construction",
+      "position": "Key Greens",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Construction",
+      "position": "Greens",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Key Greens (ATL)",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Construction",
+      "position": "Greens Foreman (ATL)",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Construction",
+      "position": "Key Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Construction",
+      "position": "Scenic Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Scenic",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Painter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "On-Set Painter",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Construction",
+      "position": "Key Carpenter",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Construction",
+      "position": "Carpenter Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Carpenter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Standby Carpenter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Stage Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Welding Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Welder",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Propmaker Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Propmaker Gangboss",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Sculpting Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Sculptor",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Plaster Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Plasterer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Labor Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Laborer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Toolman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Shop Electric",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Construction",
+      "position": "Standby Painter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SPFX Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SPFX Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "Pyro Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SPFX Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX On-Set Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Shop Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Labor Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Lead Fabricator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Engineer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "Pyro Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX Buyer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "SFX PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Special Effects (SFX)",
+      "position": "Hydraulic Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Costume Designer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Assistant Costume Designer",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Costume",
+      "position": "Costume Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Set Costume Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Key Costumer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Set Costumer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Costumer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Seamstress",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Additional Seamstress",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Costume",
+      "position": "Buyer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Costume Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Costumes PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Costume",
+      "position": "Associate Costume Designer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Wardrobe Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Background Costume Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Truck Costumer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Key Set Costumer",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Shopper",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Key Shopper",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Costume",
+      "position": "Stitcher",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Cutter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Women's Fitter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Men's Fitter",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Ager / Dyer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Head Tailor",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Tailor",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Costume Illustrator",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Costume",
+      "position": "Background Costumer",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Hair Department Head",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Key Hair Stylist",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Hair Stylist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Makeup Department Head",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Key Makeup Artist",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Makeup Artist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Background Hair Stylist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Background Makeup Artist",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Prosthetic Makeup",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Special Makeup Effects",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Hair / Makeup",
+      "position": "Additional Makeup Artist",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Locations",
+      "position": "Supervising Location Manager",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Locations",
+      "position": "Location Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Locations",
+      "position": "Assistant Location Manager",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Locations",
+      "position": "Assistant Location Manager (macon)",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Locations",
+      "position": "Location Assistant",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Locations",
+      "position": "Key Assistant Location Manager",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Locations",
+      "position": "Location Scout",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Locations",
+      "position": "Locations Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Locations",
+      "position": "Parking Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Locations",
+      "position": "Unit Production Assistant",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Locations",
+      "position": "Locations PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Transportation",
+      "position": "Transportation Coordinator",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Transportation Captain/ Office",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Transportation Captain (GA)",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Transportation Captain (LA)",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Transportation Co-Captain",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Picture Car Captain",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Dispatcher",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "DOT Admin",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Picture Car Hauler",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Picture Car Mechanic",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Basecamp Electrician",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Construction Forklift Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Transportation Dispatcher",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "DOT Administrator",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Car Hauler",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Honeywagon Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Water Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Fuel Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Camera Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Grip Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Electric Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Props Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Set Dec Van Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Wardrobe Trailer Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "HMU Trailer Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Shuttle Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Van Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Construction Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Set Dressing Truck Driver",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Grip Truck Driver Helper",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Electric Truck Driver Helper",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Construction Truck Driver Helper",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Transportation",
+      "position": "Set Dressing Truck Driver Helper",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Picture Car Coordinator",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Picture Car Captain",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Picture Car Mechanic",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Picture Car Dispatcher",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Car Hauler",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Picture Car Fabricator",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "Picture Cars",
+      "position": "Picture Car PA",
+      "guild": "Teamsters",
+      "rate_source": "Teamsters (local/817)"
+    },
+    {
+      "department": "VFX",
+      "position": "Visual Effects Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "Data Wrangler",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "VFX Production Manager",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "VFX Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "VFX Data Wrangler",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "On-Set VFX Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "Witness Camera Operator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "VFX Plate Unit Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "VFX Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "Previs Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "VFX",
+      "position": "Previs Artist",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Editorial",
+      "position": "Post Supervisor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Editorial",
+      "position": "Editor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Editorial",
+      "position": "Post PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Editorial",
+      "position": "1st Assistant Editor",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Editorial",
+      "position": "2nd Assistant Editor",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Editorial",
+      "position": "3rd Assistant Editor",
+      "guild": "IATSE",
+      "asa_tier": "Second"
+    },
+    {
+      "department": "Editorial",
+      "position": "Apprentice Editor",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Editorial",
+      "position": "VFX Editor",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Editorial",
+      "position": "Post Coordinator",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "Editorial",
+      "position": "Editorial PA",
+      "guild": "IATSE",
+      "asa_tier": "Utility"
+    },
+    {
+      "department": "Editorial",
+      "position": "Archive Researcher",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Post Production",
+      "position": "Post Production Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Post Production Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Supervising Sound Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Dialogue Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Sound FX Designer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Sound FX Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Re-Recording Mixer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Music Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "Stereographer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "3D DI Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Post Production",
+      "position": "3D DI Technician",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Storyboard",
+      "position": "Story Board Artist",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Choreography",
+      "position": "Choreographer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Choreography",
+      "position": "Assistant Choreographer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Music",
+      "position": "Music Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Music",
+      "position": "Music Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Music",
+      "position": "Music Editor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Music",
+      "position": "Music Clearance",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Music",
+      "position": "Music Consultant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Publicity",
+      "position": "Unit Publicist",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Publicity",
+      "position": "EPK / BTS Producer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Publicity",
+      "position": "BTS / EPK Producer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Publicity",
+      "position": "Videographer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Publicity",
+      "position": "Unit Photographer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "Production Safety Advisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "Health & Safety Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "Health & Safety Manager",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "Health & Safety Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "Safety Officer",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "COVID Compliance Supervisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Safety",
+      "position": "COVID Compliance Monitor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Studio Teacher",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Set Tutor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Dialect Coach",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Cast Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Stand-In",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "ASL Interpreter",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Tech Advisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Cast Support",
+      "position": "Intimacy Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Sustainability",
+      "position": "Eco Advisor",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Sustainability",
+      "position": "Sustainability Eco Lead",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Sustainability",
+      "position": "Sustainability PA",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Sustainability",
+      "position": "Sustainability Trainee",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Animal",
+      "position": "Animal Wrangler",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Asset",
+      "position": "Asset Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Clearances / Product Placement",
+      "position": "Clearances Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Clearances / Product Placement",
+      "position": "Clearances Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Clearances / Product Placement",
+      "position": "Product Placement Coordinator",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Clearances / Product Placement",
+      "position": "Product Placement Consultant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Catering",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Driver",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Chef Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Key Craft Service",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Craft Service Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Additional Craft Service Assistant",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Medic",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Set Medic",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Construction Medic",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Stunt Medic",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "SFX Medic",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Location Medic",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Sous Chef",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Chef",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "Set Operations",
+      "position": "Cook / Driver",
+      "guild": "Non-union",
+      "rate_source": "negotiated"
+    },
+    {
+      "department": "SPFX",
+      "position": "SPFX Foreman",
+      "guild": "IATSE",
+      "asa_tier": "Key"
+    },
+    {
+      "department": "SPFX",
+      "position": "SPFX Technician",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    },
+    {
+      "department": "Wardrobe",
+      "position": "Costume Buyer/Shopper",
+      "guild": "IATSE",
+      "asa_tier": "Third"
+    }
+  ]
+}
