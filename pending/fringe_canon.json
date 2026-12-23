@@ -1,6 +1,6 @@
 {
  "schema": "fringe_canon/1",
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-18",
  "rule": "A fringe step runs until a new contract replaces it. Missing figures are procurement, never a value.",
  "rows": [
   {
@@ -2938,6 +2938,78 @@
      "label": "Rate status: GAP"
     }
    ],
+   "confirmed": false
+  },
+  {
+   "global": "PHMPTOTWC",
+   "canon": "LA",
+   "section": "IATSE WEST COAST - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "MPI ALL-IN HOURLY ($15M Contributor) - Health Basic Rate + Dental + Vision + Pension + Retired Employees Fund",
+   "scope": "West Coast Studio Locals under the 2024 IATSE Basic Agreement (incl. Local 700 West Coast, LA area IA locals)",
+   "type": "INPUT",
+   "value": 10.4175,
+   "next": null,
+   "steps": [
+    {
+     "from": "2024-08-04",
+     "to": "2025-08-02",
+     "value": 9.5175,
+     "basis": "published",
+     "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf (sha256 18b85611...c537) + 2024 IATSE Basic Agreement.pdf (sha256 d5627c55...1296) / Art. XII(b)(1)(ii) 7.103"
+    },
+    {
+     "from": "2025-08-03",
+     "to": "2026-08-01",
+     "value": 9.9675,
+     "basis": "published",
+     "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf (sha256 18b85611...c537) + 2024 IATSE Basic Agreement.pdf (sha256 d5627c55...1296) / Art. XII(b)(1)(iii) 7.553"
+    },
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 10.4175,
+     "basis": "published",
+     "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf (sha256 18b85611...c537) + 2024 IATSE Basic Agreement.pdf (sha256 d5627c55...1296) / Art. XII(b)(1)(iv) 8.003"
+    }
+   ],
+   "note": "Read from source 12/18/26. 2024 IATSE Basic Agreement: Health Basic Rate ($15M) Art. XII(b)(1) 7.103 / 7.553 / 8.003; Dental 0.187 Art. XII(j); Vision 0.05 Art. XII(k); Pension 1.8065 Art. XIII(b); Retired Employees Fund ($15M) 0.30 Art. XIV(a)(1) + dental 0.051 Art. XIV(j) + vision 0.02 Art. XIV(k). Same totals as the NY rows PHMPTOT, on West Coast dates. Excludes IAP (Art. XIIIA, 6%) and CSATF (row CSATFWC). Ties CK L1612 9.5175 (2024-25) and HK MPI EC/161 10.42 (2026-27).",
+   "unions": "IATSE West Coast Studio Locals",
+   "confirmed": false
+  },
+  {
+   "global": "CSATFWC",
+   "canon": "LA",
+   "section": "IATSE WEST COAST - BENEFIT PLAN CONTRIBUTIONS",
+   "item": "Contract Services Administration Trust Fund (CSATF), per hour",
+   "scope": "Employees subject to the Retired Employees Fund under the 2024 IATSE Basic Agreement (West Coast Studio Locals); lab and Local 871 coordinator rates differ, see note",
+   "type": "INPUT",
+   "value": 0.66,
+   "next": null,
+   "steps": [
+    {
+     "from": "2024-08-01",
+     "to": "2024-08-03",
+     "value": 0.6,
+     "basis": "published",
+     "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf (sha256 18b85611...c537) + 2024 IATSE Basic Agreement.pdf (sha256 d5627c55...1296) / Art. XXV(a)"
+    },
+    {
+     "from": "2024-08-04",
+     "to": "2026-08-01",
+     "value": 0.63,
+     "basis": "published",
+     "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf (sha256 18b85611...c537) + 2024 IATSE Basic Agreement.pdf (sha256 d5627c55...1296) / Art. XXV(a)"
+    },
+    {
+     "from": "2026-08-02",
+     "to": "2027-07-31",
+     "value": 0.66,
+     "basis": "published",
+     "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf (sha256 18b85611...c537) + 2024 IATSE Basic Agreement.pdf (sha256 d5627c55...1296) / Art. XXV(a)"
+    }
+   ],
+   "note": "Read from source 12/18/26. Paid per hour on the same weekly and daily formula as the Retired Employees Fund, on top of the MPI all-in (PHMPTOTWC). Exceptions in Art. XXV(a): laboratories 0.017 / 0.0179 / 0.0187; Local 871 POC, APOC and Art Dept Coordinators 0.092 / 0.0966 / 0.1012; Script Coordinators and Writers' Room Assistants per Art. XXV(a)(3). Where CSATF is not due under the Local 600 or 700 Amendment Agreement, IATSE Training Trust Fund 0.15/hr applies instead, up to 12 hrs/day (Art. XXVA). MPI 9.9675 + CSATF 0.63 = 10.5975 ties CK LAIA2 and HK MPI 700W (2025-26 period).",
+   "unions": "IATSE West Coast Studio Locals",
    "confirmed": false
   }
  ]
