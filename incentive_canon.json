@@ -387,8 +387,14 @@
       "min_spend": "$500K ($1M budget)",
       "annual_cap": "$4M total",
       "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Window closed 3/16/26. Iowa studios apply, not productions. $4M is the whole pilot."
+      "verified_on": "2026-12-23",
+      "notes": "30% of documented qualified expenditures, but closed: the only window ran 2/2 to 3/16/2026. $4M is the whole pilot, through 6/30/2027; program repealed 7/1/2027. An Iowa studio that is a Qualified Production Facility applies, not the production.",
+      "published_pct": 30,
+      "cannot_pay": true,
+      "source": [
+        "https://www.legis.iowa.gov/docs/publications/FTNO/1613563.pdf",
+        "https://opportunityiowa.gov/community/arts-culture/grants-programs/iowa-film-rebate-program"
+      ]
     },
     {
       "code": "KS",
@@ -561,8 +567,13 @@
       "min_spend": null,
       "annual_cap": null,
       "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "No active program (provisional)."
+      "verified_on": "2026-12-23",
+      "notes": "No program. No new or increased film funding agreements since 7/10/2015 (MCL 125.2029h; 2015 PA 117). HB 5991 and 5992 would restore a credit: introduced 5/19/2026, referred to House Government Operations, not law.",
+      "source": [
+        "2015 PA 117",
+        "https://ombudsman.legislature.mi.gov/documents/2015-2016/publicact/pdf/2015-PA-0117.pdf",
+        "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5991.htm"
+      ]
     },
     {
       "code": "MN",
