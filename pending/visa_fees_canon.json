@@ -1,0 +1,16 @@
+{
+  "canon": "visa_fees",
+  "approved": {"by": "Brian Bell", "at": "2026-12-23 10:00 ET"},
+  "countries": {
+    "US": {
+      "currency": "USD",
+      "fees": [
+        {"key": "i129_o", "label": "O petition filing fee (I-129, paper)", "amount": 1055, "per": "petition", "beneficiaries_max": {"O-1": 1, "O-2": 25}, "optional": false, "source": "USCIS G-1055, edition 11/30/26, https://www.uscis.gov/g-1055"},
+        {"key": "asylum_program", "label": "Asylum Program Fee", "amount": 600, "per": "petition", "optional": false, "source": "USCIS G-1055, edition 11/30/26, I-129 additional fees"},
+        {"key": "premium_o", "label": "Premium processing (I-907)", "amount": 2965, "per": "petition", "optional": true, "source": "USCIS G-1055, edition 11/30/26, I-907"},
+        {"key": "consular_o", "label": "Visa application fee at the consulate, O", "amount": 205, "per": "person", "optional": false, "source": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html", "read": "2026-12-23"}
+      ],
+      "notes": "Regular employer, paper filing. Lower tiers exist for small employers and nonprofits: producer choice, confirm with the immigration attorney. A country-specific visa issuance fee may also apply."
+    }
+  }
+}
