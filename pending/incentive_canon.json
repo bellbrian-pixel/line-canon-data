@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "_meta": {
     "canon": "US State Film Production Incentives",
     "verified_on": "2026-08-19",
@@ -41,11 +41,43 @@
       "headline_pct": 15,
       "max_pct": 30,
       "type": "Refundable credit",
-      "min_spend": "$250K or 10% of budget",
+      "min_spend": null,
       "annual_cap": "$125M",
-      "project_cap": "$25M",
+      "project_cap": null,
       "verified_on": "2026-08-19",
-      "notes": "Tiered 15% / 17.5% / 20% by spend. Only $25M available to practical-location shoots. Under constitutional challenge on appeal."
+      "notes": "Tiered 15% / 17.5% / 20% by spend. No minimum spend. $25M of the $125M annual cap is available to practical-location shoots. Within 9 months of pre-approval, one way to show work has started is AZ spend of the lesser of $250K or 10% of the AZ budget. Under constitutional challenge on appeal.",
+      "qualifying_test": {
+        "mode": "all",
+        "tests": [
+          {
+            "kind": "group",
+            "mode": "any",
+            "tests": [
+              {
+                "kind": "yes_no",
+                "key": "qpf",
+                "question": "Will the show shoot at a qualified production facility in Arizona (a soundstage of at least 10,000 sq ft)?"
+              },
+              {
+                "kind": "yes_no",
+                "key": "practical",
+                "question": "Will more than 50% of the show film at practical locations in Arizona, with prep, post and editing done there where a facility is available?"
+              }
+            ]
+          },
+          {
+            "kind": "yes_no",
+            "key": "btl_labor",
+            "question": "Will the below-the-line labor positions be kept in Arizona?"
+          }
+        ],
+        "dollar_minimum": null,
+        "source": [
+          "A.R.S. 41-1517(B), (I); 43-1165",
+          "https://www.azleg.gov/ars/41/01517.htm",
+          "https://www.azcommerce.com/film-media/incentive/"
+        ]
+      }
     },
     {
       "code": "AR",
@@ -486,7 +518,38 @@
       "annual_cap": "None",
       "project_cap": "None",
       "verified_on": "2026-08-19",
-      "notes": "Two separate credits: payroll (gate: $50K) and production expense (gate: 75% spend or days). No residency requirement."
+      "notes": "Two separate credits, each 25%. Payroll: MA production costs of $50K or more; pay of anyone at $1M or more excluded. Production expense: also needs more than 75% of total production expenses in MA OR at least 75% of principal photography days there. No residency requirement.",
+      "qualifying_test": {
+        "applies_to": "production expense credit",
+        "mode": "any",
+        "tests": [
+          {
+            "kind": "days_share",
+            "min_pct": 75,
+            "label": "principal photography days in Massachusetts",
+            "days_basis": "main unit only"
+          },
+          {
+            "kind": "budget_share",
+            "min_pct": 75,
+            "exclusive": true,
+            "label": "total production expenses in Massachusetts"
+          }
+        ],
+        "on_fail": {
+          "pct": 25,
+          "base": "Massachusetts payroll only",
+          "label": "Payroll credit only: 25% of Massachusetts payroll, leaving out anyone paid $1M or more. The production expense credit is lost."
+        },
+        "dollar_minimum": {
+          "amount": 50000,
+          "basis": "Massachusetts production costs"
+        },
+        "source": [
+          "M.G.L. c. 63 s. 38X(b), (c)",
+          "https://malegislature.gov/Laws/GeneralLaws/Chapter63/Section38X"
+        ]
+      }
     },
     {
       "code": "MI",
@@ -560,11 +623,53 @@
       "headline_pct": 20,
       "max_pct": 35,
       "type": "Refundable credit",
-      "min_spend": null,
+      "min_spend": "$500K total expenditures (feature)",
       "annual_cap": "$500K",
       "project_cap": null,
       "verified_on": "2026-08-19",
-      "notes": "$500K total annual pool. Statutory transfer floor at 85% of value. 40% NE production days + 40% BTL residents required."
+      "notes": "$500K total annual pool (FY2025-26). Statutory transfer floor at 85% of value. All required: 40% of production days in NE and at least 10 days (feature); 40% of below-the-line crew NE residents; 15% of cast NE residents; total wages $500K or less. Non-resident above-the-line pay does not qualify.",
+      "qualifying_test": {
+        "mode": "all",
+        "tests": [
+          {
+            "kind": "days_share",
+            "min_pct": 40,
+            "label": "production days in Nebraska",
+            "days_basis": "main unit only"
+          },
+          {
+            "kind": "days_min",
+            "min_days": 10,
+            "label": "production days in Nebraska (feature)"
+          },
+          {
+            "kind": "yes_no",
+            "key": "wage_cap",
+            "question": "Will total wages, loan-outs included, stay at $500K or less?"
+          },
+          {
+            "kind": "yes_no",
+            "key": "btl_residents",
+            "question": "Will at least 40% of the below-the-line crew be Nebraska residents?",
+            "note": "Former residents count, up to 15% of the crew."
+          },
+          {
+            "kind": "yes_no",
+            "key": "cast_residents",
+            "question": "Will at least 15% of the cast be Nebraska residents?",
+            "note": "Former residents count."
+          }
+        ],
+        "dollar_minimum": {
+          "amount": 500000,
+          "basis": "total expenditures (feature or TV movie; per episode for TV)"
+        },
+        "source": [
+          "Neb. Rev. Stat. 77-3129",
+          "https://nebraskalegislature.gov/laws/statutes.php?statute=77-3129",
+          "https://opportunity.nebraska.gov/ccna-guidelines-4-15-25"
+        ]
+      }
     },
     {
       "code": "NV",
@@ -1059,7 +1164,7 @@
       "annual_cap": "$100M",
       "project_cap": "20% of annual cap",
       "verified_on": "2026-08-19",
-      "notes": "No dollar minimum, it's a ratio test. 70% financing proof required. Quarterly windows. [UNRESOLVED]",
+      "notes": "No dollar minimum, it's a ratio test. 70% financing proof required. Quarterly windows. Above-the-line principal actor pay capped at $15M in total. [UNRESOLVED]",
       "qualifying_test": {
         "mode": "any",
         "tests": [
@@ -1069,6 +1174,17 @@
             "label": "total production expenses in Pennsylvania"
           }
         ],
+        "waiver": {
+          "discretionary": true,
+          "question": "Will Pennsylvania production expenses reach $30M, with at least two sets and 15 shoot days at a qualified facility and $5M spent there?",
+          "min_in_state_spend": 30000000,
+          "conditions": "National audience; qualified production facility; minimum stage filming met. The department must decide the benefit outweighs keeping the 60% rule.",
+          "source": [
+            "72 P.S. 8716-D(d)",
+            "https://dced.pa.gov/download/?wpdmdl=75381",
+            "https://dced.pa.gov/download/film-production-tax-credit-guidelines/?wpdmdl=75431"
+          ]
+        },
         "dollar_minimum": null,
         "source": [
           "https://dced.pa.gov/programs/film-tax-credit-program/"
