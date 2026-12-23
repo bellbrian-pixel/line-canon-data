@@ -3504,7 +3504,7 @@
       "type": "INPUT",
       "next": 2138.0,
       "next_effective": "11/29/26-12/04/27",
-      "steps": [{"from":"2025-11-30","to":"2026-11-28","value":2066.0,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"},{"from":"2026-11-29","to":"2027-12-04","value":2138.0,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"}],
+      "steps": [{"from":"2025-11-30","to":"2026-11-28","value":2066,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"},{"from":"2026-11-29","to":"2027-12-04","value":2138,"basis":"published","source":"cwa_parking_production_assistants_2024-2028.pdf (sha b753c42e) Art. 16 Sec. 2"}],
       "terms_agreement_id": "CWA_PPA_2024"
     },
     {
