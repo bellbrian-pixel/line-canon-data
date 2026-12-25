@@ -7913,7 +7913,14 @@
       "schedule_x_part_i": [
        {
         "area": "Los Angeles",
-        "rule": "30-mile studio zone"
+        "rule": "LA studio zone plus a ring 30 to 75 air miles from Beverly Blvd & La Cienega Blvd; military and naval establishments excluded",
+        "center": "Beverly Blvd & La Cienega Blvd",
+        "radius_air_miles": 75,
+        "inner": "LA studio zone (Sched. A 32.F / SAG_CBA_2014.geography.studio_zones)",
+        "excluded": [
+         "military establishments",
+         "naval establishments"
+        ]
        },
        {
         "area": "Sacramento",
@@ -7946,24 +7953,48 @@
       },
       "minimum_covered": {
        "features": 85,
-       "television": 25,
+       "television": 26,
+       "television_steps": [
+        {
+         "from": "2026-07-01",
+         "count": 26,
+         "note": "or the first Sunday after AMPTP receives ratification notice, if later"
+        },
+        {
+         "from": "2029-07-01",
+         "count": 27
+        }
+       ],
+       "features_also_apply_to": "High Budget SVOD programs 85 minutes or longer, budget $30M or more, made for a subscription platform with 20M or more domestic subscribers",
        "excluding": [
         "swimmers",
         "skaters",
         "dancers",
         "stand-ins"
+       ],
+       "applies_to": [
+        "schedule_x_part_i",
+        "schedule_x_part_ii"
        ]
       },
       "outside_zones": "no SAG background jurisdiction: non-union BG at the casting company's rate sheet"
      },
-     "citation": "Sched. X Part I sec. 1, 18; Part II sec. 1 (SAG-AFTRA Background Actors digest, 2023 TV/TH, 8/2024)",
-     "status": "READ_FROM_DIGEST",
+     "citation": "Sched. X Part I sec. 1(c)-(d) (2014 CBA pp. 655-657); Part II sec. 1.A-D (pp. 726-727); counts as amended by the 2026 Theatrical-Television MOA item 6.b",
+     "status": "READ_FROM_BYTES",
      "watch": {
-      "anchor": "Minimum number of covered background actors (excluding swimmers, skaters, dancers and",
-      "clause_hash": "sha256:e204d2486337158499687d374688928c47244b86149cfdd385d85072b1bb5cbe",
-      "last_checked": "2026-12-14"
+      "anchor": "The \"Los Angeles Background Actor Zone\" referred to",
+      "clause_hash": "sha256:77480c61787991434d55cc9e2f66696e45b5512be063a63727ab96f367556df2",
+      "last_checked": "2026-12-25",
+      "source_file": "2014 SAG-AFTRA Basic Agreement (814 pp., sha256 0bdcb8c8668cd45cb5517cea9a3b83662eac5687b7039aa92f4cbba4823543de, Brian 12/25)",
+      "also": [
+       {
+        "anchor": "Minimum Coverage Caps (Union Proposal No. 3.b.)",
+        "clause_hash": "sha256:26d676582cf8a4fa018b0b99da434204e9fd1cf596aa58879988e8ed89e708ea",
+        "source_file": "2026 Theatrical-Television MOA (145 pp., sha256 1351dc74d83f0ef4d413eb7ddab7e5f5b3a1ae35ea588eebb9dd301ee3502514, Brian 12/25)"
+       }
+      ]
      },
-     "notes": "Digest is a union summary (checker). Confirm against the CBA Schedule X text and 2026 MOA before live. 2023 MOA item 23 raised features 57 to 85 and TV 22 to 25 (OCR, confirmed)."
+     "notes": "Zones read from the CBA bytes (Sched. X Part I 1(d), Part II 1.A-B); the 2026 MOA changes no zone boundary. Counts from the 2026 MOA item 6.b: features 85 in Part I and Part II (stand-ins excluded), TV 25 to 26 (7/1/2026) and 27 (7/1/2029). Sacramento's agreed point is not named in the text: procurement. Brian Rule 15 OK 12/25 2:54 PM ET."
     },
     {
      "term_id": "SAG_CBA_2014.background.allowances",
@@ -33962,6 +33993,14 @@
    ],
    "branch": "canon-review-minors-2026-12-17",
    "note": "MS read from Lexis (Miss. Code 71-1-17 to -31: mills, canneries, workshops, factories only; no entertainment rule; SAG governs). TN 50-5-107(7) and 50-5-106(20) read and hashed from Lexis. All 51 minors agreements READ_FROM_BYTES."
+  },
+  {
+   "date": "2026-12-25",
+   "approved_by": "Brian (Rule 15, 12/25 2:54 PM ET: 'yes')",
+   "replaced_terms": [
+    "SAG_CBA_2014.background.zones"
+   ],
+   "note": "LA background zone (studio zone plus 30-75 air-mile ring from Beverly & La Cienega) and the six Sched. X Part I zones read from the 2014 CBA; covered counts from the 2026 MOA item 6.b (features 85, TV 26 then 27, HB SVOD footnote). READ_FROM_DIGEST to READ_FROM_BYTES."
   }
  ]
 }
