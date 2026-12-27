@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-19T23:13:06.808877Z",
+ "generated": "2026-12-27",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -11,7 +11,9 @@
   "figure_table",
   "minors_rules",
   "living_allowance (figure_table)",
-  "allowances (figure_table)"
+  "allowances (figure_table)",
+  "rate_step_effective",
+  "payroll_week"
  ],
  "agreements": [
   {
@@ -1289,6 +1291,94 @@
       "page": 20
      },
      "notes": "2024 MOA item 15: actual room and board, meal minimums 12.50/17.50/25 from the ratification Sunday (assumed 2024-10-06). OPEN: confirm the date; receipted reimbursement, so the minimums are a floor not a per diem."
+    },
+    {
+     "term_id": "TEAMSTERS817_LOC_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-09-29",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-09-28",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-10-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2027-10-03",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "2024 MOA item 6, Art. 17.a",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The minimum hourly wage rates for the term of the Agreement shall be as follows",
+      "clause_hash": "sha256:c5fef22ebe4cff17c57f866a93934added257a00e1cb174cde008b2c7cb10e3c",
+      "last_checked": "2026-12-27",
+      "source": "2024-28 Local 817 Locations Rates.pdf",
+      "page": 10,
+      "source_sha256": "878a346e1731d95db04ac97eb41a5d9d454065cf9bbde02ca901e309690c7eff"
+     },
+     "notes": "Anchor occurs 2 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "TEAMSTERS817_LOC_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Brian ruling 2026-12-27: Sunday to Saturday",
+     "status": "BRIAN_RULING",
+     "watch": {
+      "anchor": null,
+      "clause_hash": null,
+      "last_checked": "2026-12-27",
+      "note": "agreement defines no payroll week"
+     },
+     "notes": "No payroll week defined in the 2021 agreement (scan, read by OCR) or the 2024 MOA."
     }
    ]
   },
@@ -2722,6 +2812,92 @@
       "last_checked": "2026-12-17"
      },
      "notes": "Distant (overnight) locations follow the agreement's out-of-town terms already in canon."
+    },
+    {
+     "term_id": "LOCAL52_MAJORS_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-09-29",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-09-28",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-10-04",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Part A Sec. 1(a)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "SECTION 1. WAGE SCALES (a) During the term of this Agreement",
+      "clause_hash": "sha256:48898c26643a783a7e630e3685adad73265f056333102bc254ca29bfe239fb9a",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 52 Majors Agreement.pdf",
+      "page": 30,
+      "source_sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL52_MAJORS_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Part A Sec. 2",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "SECTION 2. PAYMENT OF WAGES The regular pay day",
+      "clause_hash": "sha256:b9e9836b1df19a69753aee1ff194e3e7ec92e479b7996d269946c6a2cc4ff12a",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 52 Majors Agreement.pdf",
+      "page": 40,
+      "source_sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738"
+     },
+     "notes": ""
     }
    ]
   },
@@ -3762,6 +3938,90 @@
       "last_checked": "2026-12-19"
      },
      "notes": "NJ report-to area clause hash (a)(5): d1b1bc4fbe69c5ef4614c7a9c5cad2d2699beddd8fade62d7b6cfd8f86046e5c (p.53). Matters for NJ locations outside that box: travel time counts."
+    },
+    {
+     "term_id": "LOCAL161_MAJORS_2025.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2025-03-09",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-03-08",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2027-03-07",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 10(a)(1)(A)(i)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Minimum Daily and Weekly Rates for Employees Working on Theatrical Motion Pictures Shooting in New York",
+      "clause_hash": "sha256:74e158cd5f900b3f68083f08a7a2bae72b5679e422d8ba10c823b7c022deacd2",
+      "last_checked": "2026-12-27",
+      "source": "2025 Local 161 Majors Agreement.pdf",
+      "page": 27,
+      "source_sha256": "93e83f3e49fad974b0d9c83447583c82cfdcddfd9ec3db439ac17c6c1019fba6"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL161_MAJORS_2025.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Brian ruling 2026-12-27: Sunday to Saturday",
+     "status": "BRIAN_RULING",
+     "watch": {
+      "anchor": null,
+      "clause_hash": null,
+      "last_checked": "2026-12-27",
+      "note": "agreement defines no payroll week"
+     },
+     "notes": "No payroll week defined. Art. 20(a): paid Friday for work \"through and including the prior Friday\". Art. 45: Friday after each production workweek."
     }
    ]
   },
@@ -4393,6 +4653,92 @@
       "last_checked": "2026-12-19"
      },
      "notes": "Mileage at the IRS rate, not $0.30 (differs from 52/798/600)."
+    },
+    {
+     "term_id": "LOCAL764_MAJORS_2025.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2025-03-02",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-03-01",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2027-02-28",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 12(b)(1)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(b) Wage Scales During the term of the Agreement",
+      "clause_hash": "sha256:e9aa3c34d38a6c2fec97653b49b8c5dc9557f308d3a72821fb4748c4afe503b9",
+      "last_checked": "2026-12-27",
+      "source": "2025 Local 764 Majors Agreement.pdf",
+      "page": 26,
+      "source_sha256": "f72e15d3b777842f0aca1b2a1806dab4f7f63614b79a31964adad7a4d0ab1e1c"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL764_MAJORS_2025.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Art. 12(a)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Employees shall be paid for all time worked not later than Friday",
+      "clause_hash": "sha256:b19369c006a1dcd68361036ab6d0c1660997085509efb3005efdb54997180edf",
+      "last_checked": "2026-12-27",
+      "source": "2025 Local 764 Majors Agreement.pdf",
+      "page": 26,
+      "source_sha256": "f72e15d3b777842f0aca1b2a1806dab4f7f63614b79a31964adad7a4d0ab1e1c"
+     },
+     "notes": ""
     }
    ]
   },
@@ -5350,6 +5696,92 @@
       "last_checked": "2026-12-19"
      },
      "notes": "Distant = lodged overnight, Art. 18(b)(1)."
+    },
+    {
+     "term_id": "LOCAL798_MAJORS_2025.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2025-03-02",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-03-01",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2027-02-28",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 11(a)(1)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Minimum daily rates for employees working on theatrical and television motion pictures shooting within the jurisdiction",
+      "clause_hash": "sha256:384a143736b2ee8922690849b6866a9ce3bee38bced23f264cf4994aa0d29102",
+      "last_checked": "2026-12-27",
+      "source": "2025 Local 798 Majors Agreement.pdf",
+      "page": 24,
+      "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL798_MAJORS_2025.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Art. 29",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "ARTICLE 29. PAYMENT OF WAGES Employees shall be paid",
+      "clause_hash": "sha256:e84f84826c4931d9c487e53d913118696cc6c69b7ac82a74ef43d0d5e54fdd2c",
+      "last_checked": "2026-12-27",
+      "source": "2025 Local 798 Majors Agreement.pdf",
+      "page": 53,
+      "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79"
+     },
+     "notes": ""
     }
    ]
   },
@@ -6145,6 +6577,92 @@
       "last_checked": "2026-12-17"
      },
      "notes": ""
+    },
+    {
+     "term_id": "USA829_MPPA_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-09-29",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-09-28",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-10-04",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 4.A",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "ARTICLE 4. WAGES During the term",
+      "clause_hash": "sha256:7745ada49da7d20badfd3dcbd7d47b6ea5648dd4217e3e1e98f72084eb2fb804",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local USA 829 Majors Agreement.pdf",
+      "page": 10,
+      "source_sha256": "259fa32d0680db4dfa51a528a0b04b7e102a135a2dbfa6094dc8882f10afc188"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "USA829_MPPA_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Art. 17.D",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "All employees will be paid on Friday of a given week for all work during the previous payroll week",
+      "clause_hash": "sha256:9a825ceaee78cf4867df74dec194361c79f4c906130d40e1a30e1fd8de02a67d",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local USA 829 Majors Agreement.pdf",
+      "page": 39,
+      "source_sha256": "259fa32d0680db4dfa51a528a0b04b7e102a135a2dbfa6094dc8882f10afc188"
+     },
+     "notes": ""
     }
    ]
   },
@@ -6860,6 +7378,59 @@
       }
      },
      "notes": "Extended-workday clock already in DGA_BA_2023.extended_workday.ny_zone; this term is the zone family entry two-base pricing reads."
+    },
+    {
+     "term_id": "DGA_BA_2023.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2026-07-01",
+        "weekday": "Wednesday"
+       },
+       {
+        "date": "2027-07-01",
+        "weekday": "Thursday"
+       },
+       {
+        "date": "2028-07-01",
+        "weekday": "Saturday"
+       },
+       {
+        "date": "2029-07-01",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "2026 DGA BA Wage Tables p.1; 2026 MOA item 2.a.1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "7/1/2025 - 7/1/2026 - 7/1/2027 - 7/1/2028 - 7/1/2029 -",
+      "clause_hash": "sha256:7493e3b7cee77f77b06070e0df0c1e6988fa2cde4b436d26b47f0308e5b3f3fe",
+      "last_checked": "2026-12-27",
+      "source": "Wage Scales - 2026-30 BA.pdf",
+      "page": 1,
+      "source_sha256": "639b9b9f926310bd89d8503eae0ace19e600f88ba41ce7869a262373dc2d2c45"
+     },
+     "notes": "Hash is on the AMPTP wage table. The MOA clause was read from the Drive text (3% effective July 1, 2027, 2028, 2029); the MOA PDF is over the connector limit, so no canon-method hash on it yet. Anchor occurs 13 times; hash is the first occurrence."
     }
    ]
   },
@@ -8211,6 +8782,106 @@
       "last_checked": "2026-12-14"
      },
      "notes": "Corroborated by 'SAG-AFTRA Changes+Dancer+ Singer Info 12.1.25.docx' (same folder): rehearsal paid at the applicable dancer rate; rehearsal rates eliminated. The 2026 Theatrical Wage Table and the AMPTP 2026-30 rate sheet carry no rehearsal row, consistent with this."
+    },
+    {
+     "term_id": "SAG_CBA_2014.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2026-07-01",
+        "weekday": "Wednesday"
+       },
+       {
+        "date": "2027-07-01",
+        "weekday": "Thursday"
+       },
+       {
+        "date": "2028-07-01",
+        "weekday": "Saturday"
+       },
+       {
+        "date": "2029-07-01",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "2026 MOA item 2.a; Gen. Prov. Sec. 36.C as amended by 2026 MOA item 1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Increase the minimum salary rates in the 2023 SAG-AFTRA Codified Basic",
+      "clause_hash": "sha256:a3b55c7f320abd4e0e4566a99f80c9aa9c8b78447f0a102c6ed6f06475e25858",
+      "last_checked": "2026-12-27",
+      "source": "2026 CBA and TVA MOA.pdf",
+      "page": 3,
+      "source_sha256": "ddd692cd9d75bb568120c244e2b34cd885e2eb934f2a1e3064858e220d8c2716",
+      "also_checked": {
+       "anchor": "provisions hereof relating to wage increases shall be effective on and after",
+       "clause_hash": "sha256:3fd8fb926cb75555d3dbb03316538c3ef8db0235013cb3c8e4fc9e87a890c8fe",
+       "page": 2
+      }
+     },
+     "notes": "Sec. 36.C ties the general wage increase to services rendered on and after the effective date, including under existing contracts."
+    },
+    {
+     "term_id": "SAG_CBA_2014.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Schedule B Sec. 8.A (weekly performers)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The studio payroll week shall be deemed to start",
+      "clause_hash": "sha256:bd287ee083a31a8d2319fcab3cd1dd7c37c7d645970fed624b689cf11fd0a933",
+      "last_checked": "2026-12-27",
+      "source": "2014 Codified Basic Agreement (CBA).pdf",
+      "page": 310,
+      "source_sha256": "f5ebacb3821fea36c4469b665d12692a0f0949e03e54d5e8486061728218ed3e",
+      "also_checked": {
+       "anchor": "For the purpose of paying the performer at the end of a payroll week",
+       "clause_hash": "sha256:ad19cadc0759a7e64106aafbb9adbebbbddc993f719907bf2994db823da35c47",
+       "page": 316
+      }
+     },
+     "notes": "Sch. B Sec. 12: the part of a workweek in a payroll week is paid at 1/5 of the weekly base rate per day. Anchor occurs 3 times; hash is the first occurrence."
     }
    ]
   },
@@ -8978,6 +9649,92 @@
       "last_checked": "2026-12-19"
      },
      "notes": ""
+    },
+    {
+     "term_id": "LOCAL600_ICG_2021.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "2024 IATSE Basic Agreement MOA item 2",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "minimum contract wage rates in the West Coast Studio Local Agreements",
+      "clause_hash": "sha256:92a8376b8dd638ec1d9ea49df77efc57369f1ccce7364c10445ca9a434c3c2ac",
+      "last_checked": "2026-12-27",
+      "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf",
+      "page": 2,
+      "source_sha256": "18b8561143ee1b95bb2760e0f5751b1e9cd3d68bee9eb990e7251c4d1d6fc537"
+     },
+     "notes": "Own row: this agreement does not inherit IATSE_WCSL_2024. The Local 600 MOA has no wage clause of its own."
+    },
+    {
+     "term_id": "LOCAL600_ICG_2021.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:b34dc90ae3532bf39ef484f904c73646476b2fafe345f1fe1f591cf396da64ba",
+      "last_checked": "2026-12-27",
+      "source": "2021 Local 600 (Camera) Agreement - Fully Executed.pdf",
+      "page": 40,
+      "source_sha256": "59c875a73a9077090c7095106af4938774dafdbfd737df1522a53eb1b4ad7d24"
+     },
+     "notes": ""
     }
    ]
   },
@@ -9633,6 +10390,90 @@
       "last_checked": "2026-12-19"
      },
      "notes": "Meal and per diem figures by period are in Art. 8; (e) clause hash 8d0355f4...881fc (p.20). Pricing should treat 817 inside 30 mi as local with meals, not as a travel-time zone."
+    },
+    {
+     "term_id": "TEAMSTERS817_DRV_2025.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2025-11-02",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-11-01",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2027-10-31",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 4(a)(1)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "4. RATES OF PAY During the term of this Agreement",
+      "clause_hash": "sha256:6b23ac19c5279efb7e9e864eb66de9e89c0d7521230a768e726301b40dc13b8a",
+      "last_checked": "2026-12-27",
+      "source": "2025 Local 817 (Drivers) Agreement.pdf",
+      "page": 8,
+      "source_sha256": "75809218a3d799b1503889f7d7b2efe1500a1c1958ef432f84916791a1256db1"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "TEAMSTERS817_DRV_2025.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Brian ruling 2026-12-27: Sunday to Saturday",
+     "status": "BRIAN_RULING",
+     "watch": {
+      "anchor": null,
+      "clause_hash": null,
+      "last_checked": "2026-12-27",
+      "note": "agreement defines no payroll week"
+     },
+     "notes": "No payroll week defined in the agreement."
     }
    ]
   },
@@ -10825,6 +11666,90 @@
       "last_checked": "2026-12-14"
      },
      "notes": "Found by Brian in the 2021-24 ASA (printed p. 52); same text in the 2024 ASA as Sideletter No. 3. Replaces the standalone PNG source."
+    },
+    {
+     "term_id": "IATSE_ASA_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 3(A)(3)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Effective August 2, 2026 – July 31, 2027 features television",
+      "clause_hash": "sha256:9aff466beb9b4fbda51d794b4ba5ce49d4b48f8cdc74216c1dc6e418960e1bd4",
+      "last_checked": "2026-12-27",
+      "source": "2024 Area Standards Agreement.pdf",
+      "page": 13,
+      "source_sha256": "ab80353b3ab82ded41b203c92e66c6b335cd48e7a4986b687648740ffeb70530"
+     },
+     "notes": "Hash is on the Washington, D.C. table. The AMPTP ASA wage schedule prints the same windows. Anchor occurs 2 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "IATSE_ASA_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Brian ruling 2026-12-27: Sunday to Saturday",
+     "status": "BRIAN_RULING",
+     "watch": {
+      "anchor": null,
+      "clause_hash": null,
+      "last_checked": "2026-12-27",
+      "note": "agreement defines no payroll week"
+     },
+     "notes": "No payroll week defined. Art. 9: Friday after each production workweek. Art. 3(C): workweek starts on the first day worked."
     }
    ]
   },
@@ -12974,6 +13899,55 @@
       "last_checked": "2026-12-17"
      },
      "notes": "Outside 40 miles of Beverly and La Cienega (and outside the named areas) is a location beyond both zones: nearby or distant per each local's terms. outer_radius_miles is derived (30 + 10)."
+    },
+    {
+     "term_id": "IATSE_WCSL_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "2024 IATSE Basic Agreement MOA item 2",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "minimum contract wage rates in the West Coast Studio Local Agreements",
+      "clause_hash": "sha256:92a8376b8dd638ec1d9ea49df77efc57369f1ccce7364c10445ca9a434c3c2ac",
+      "last_checked": "2026-12-27",
+      "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf",
+      "page": 2,
+      "source_sha256": "18b8561143ee1b95bb2760e0f5751b1e9cd3d68bee9eb990e7251c4d1d6fc537"
+     },
+     "notes": "Clause prints \"[August 4, 2024 / August 3, 2025 / August 2, 2026, or the first Sunday ...]\". The AMPTP wage schedules print 8/4/24, 8/3/25, 8/2/26, so the Sundays held. Locals that inherit IATSE_WCSL_2024 take this row. The 2024 Basic Agreement itself carries no wage-increase clause."
     }
    ]
   },
@@ -13630,6 +14604,92 @@
       "page": 168
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "TEAMSTERS399_DRV_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Para. 1(a)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "effective for the period commencing with August 2, 2026",
+      "clause_hash": "sha256:c6148cc2fdfa9b562826b03b5befc57ee5464b8e0c5984ad2b7dacbc99896553",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 399 (Drivers) Agreement.pdf",
+      "page": 115,
+      "source_sha256": "e468fe2e6e15ebe6102eebc798054fde4d9bf3a94ac203111d351ff9e8dfc009"
+     },
+     "notes": "Anchor occurs 6 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "TEAMSTERS399_DRV_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:3bceaa7c615bc4e82ce0a983007dbfe7917fed044943626e8441f26c0d16cf84",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 399 (Drivers) Agreement.pdf",
+      "page": 123,
+      "source_sha256": "e468fe2e6e15ebe6102eebc798054fde4d9bf3a94ac203111d351ff9e8dfc009"
+     },
+     "notes": ""
     }
    ]
   },
@@ -14545,6 +15605,92 @@
       "page": 79
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "LOCAL44_2021.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "2024 IATSE Basic Agreement MOA item 2; Local 44 MOA item 1 uses the same dates for Set Decorators and Construction Coordinators",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "minimum contract wage rates in the West Coast Studio Local Agreements",
+      "clause_hash": "sha256:92a8376b8dd638ec1d9ea49df77efc57369f1ccce7364c10445ca9a434c3c2ac",
+      "last_checked": "2026-12-27",
+      "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf",
+      "page": 2,
+      "source_sha256": "18b8561143ee1b95bb2760e0f5751b1e9cd3d68bee9eb990e7251c4d1d6fc537"
+     },
+     "notes": "Own row: this agreement does not inherit IATSE_WCSL_2024."
+    },
+    {
+     "term_id": "LOCAL44_2021.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:5a90b81c26e65be1c61f96bb4231497a969f98a6299bcbb336a5285b22243230",
+      "last_checked": "2026-12-27",
+      "source": "2021 Local 44 Agreement - Fully Executed.pdf",
+      "page": 42,
+      "source_sha256": "8ae41607f0b173d5b37ded965bd332a51a9c72d5cb1fcae2268b2dae026421f0"
+     },
+     "notes": ""
     }
    ]
   },
@@ -15140,6 +16286,43 @@
       "clause_hash": "sha256:a5168a523d0dcf7905040d6468e37d93b947a03c4e2a6a31e87d22edd9970b57",
       "last_checked": "2026-10-12",
       "source": "2024-2027 Local 80 (First Aid) Agreement..pdf"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL80_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:afcbc228bfdbcc831369ee04610eb2e7de9fcff0954f490fce37925fed6318c2",
+      "last_checked": "2026-12-27",
+      "source": "2024-2027 Local 80 (Grips and Crafts Service) Agreement.pdf",
+      "page": 28,
+      "source_sha256": "a28ef0806bc03a7b578d8a11e5db5b06c8b5f7d316f646d0b4bb206ff90a75a3"
      },
      "notes": ""
     }
@@ -17211,6 +18394,43 @@
       "hash_method": "paymaster_page"
      },
      "notes": "PAYMASTER bridge row (Brian 2026-10-12): base agreement not available; retire when the local agreement text is harvested. 7th day 2 x 1/5 is also contract text (BA MOA item 10)."
+    },
+    {
+     "term_id": "LOCAL705_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "2018 Local 705 Agreement Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:8ceace2fd954a3f352a17589bca03c4600bb49e12de4c3de3f8924d661ad8b2e",
+      "last_checked": "2026-12-27",
+      "source": "2018 Local 705 Agreement.pdf",
+      "page": 38,
+      "source_sha256": "924e264a5a216f2651281299b5631722623806320287c7a324bcbdf57432cba0"
+     },
+     "notes": "Read from the 2018 edition on Drive. The 2021 agreement is not in hand."
     }
    ],
    "missing_base": "2021 Local 705 Agreement",
@@ -20732,6 +21952,92 @@
       "page": 51
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "TEAMSTERS399_LM_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Para. 1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "1. MINIMUM WAGE RATES Studio Rates",
+      "clause_hash": "sha256:d3eff2625c22b873b1eedd3694d625a83781f27a3113de116717c5c045eabc1a",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 399 (Location Managers) Agreement.pdf",
+      "page": 45,
+      "source_sha256": "67c55e907698f38cebe0f8b59996094dcdae3cc11b6817801c78370b96a7023c"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "TEAMSTERS399_LM_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:14acf132a77d68f9a6395744759ca77fe35c6a7297052f5d09a991ca3875ff57",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 399 (Location Managers) Agreement.pdf",
+      "page": 47,
+      "source_sha256": "67c55e907698f38cebe0f8b59996094dcdae3cc11b6817801c78370b96a7023c"
+     },
+     "notes": ""
     }
    ]
   },
@@ -21161,6 +22467,92 @@
       "page": 18
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Art. 8 (pay day only)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
+    },
+    {
+     "term_id": "TEAMSTERS399_817_CASTING_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-10-13",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-09-28",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-10-04",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Art. 7(b) Associate Casting Directors",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "$2,210.00 per week effective October 13, 2024",
+      "clause_hash": "sha256:c341a0db12c7a4730508a083c8d4113bec67a63fe716573ecbdacf1ec80b9ebe",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 399-817 Casting Directors Agreement.pdf",
+      "page": 16,
+      "source_sha256": "7a5fb204c035c6af4e37db836ef9ed9ee4e2058c08001acb3014ab83a007dddf"
+     },
+     "notes": "Casting Assistants (Art. 7(c)) start 9/29/24, not 10/13/24. Later steps are the same dates."
+    },
+    {
+     "term_id": "TEAMSTERS399_817_CASTING_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Art. 8",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "8. PAYMENT ON A WEEKLY BASIS Payment for services",
+      "clause_hash": "sha256:c75f5cd1e1b99eef733d4028ae5b856c698e4bcb9df106860176a82953a5cad7",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 399-817 Casting Directors Agreement.pdf",
+      "page": 18,
+      "source_sha256": "7a5fb204c035c6af4e37db836ef9ed9ee4e2058c08001acb3014ab83a007dddf"
+     },
+     "notes": ""
     }
    ]
   },
@@ -22007,6 +23399,92 @@
       "page": 155
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL40_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Para. 1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "effective for the period commencing with August 2, 2026",
+      "clause_hash": "sha256:1a1a3a9d4508bb5636330e80ac20714063326f410e34cf76305ec9b3eaf4d694",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 40 Agreement.pdf",
+      "page": 110,
+      "source_sha256": "e3547243017c2687e16de5a7d2b376fe819ab2ddd2150717c62215f44c4cfd3d"
+     },
+     "notes": "Anchor occurs 6 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL40_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:f87c15430efef8ca969eeb63f25c655961e7d58904e7676cf65d3d60c79555f5",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 40 Agreement.pdf",
+      "page": 118,
+      "source_sha256": "e3547243017c2687e16de5a7d2b376fe819ab2ddd2150717c62215f44c4cfd3d"
+     },
+     "notes": ""
     }
    ]
   },
@@ -22853,6 +24331,92 @@
       "page": 128
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL78_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Para. 1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "effective for the period commencing with August 2, 2026",
+      "clause_hash": "sha256:5f893d928301aebee944b21f5c5d65f5e3b37877b9fbf374010a33caa645c02e",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 78 Agreement.pdf",
+      "page": 95,
+      "source_sha256": "f43cec41d223687e7284d464f95a6d841598d8a2e2086deba27355b66455170b"
+     },
+     "notes": "Anchor occurs 8 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL78_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:a97b40135d9626e56e6d0a067eff45a4a25a473ee65585d1d8358249625ed7f0",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 78 Agreement.pdf",
+      "page": 98,
+      "source_sha256": "f43cec41d223687e7284d464f95a6d841598d8a2e2086deba27355b66455170b"
+     },
+     "notes": ""
     }
    ]
   },
@@ -23700,6 +25264,92 @@
       "page": 132
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL724_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Para. 1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "effective for the period commencing with August 2, 2026",
+      "clause_hash": "sha256:36382f640b950db8f212a7de334300f2bde32b2d0d7ffb07bd95464cac3e2d40",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 724 Agreement.pdf",
+      "page": 96,
+      "source_sha256": "e95cbe201c2958d85bdaa0262e7a91f4728417b8189f9ac6f9d35fd86bf0b238"
+     },
+     "notes": "Anchor occurs 6 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL724_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:a1c5334af606647ac971c1dcdc09dfcd377737365bddc947b0651e8b28146089",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 724 Agreement.pdf",
+      "page": 101,
+      "source_sha256": "e95cbe201c2958d85bdaa0262e7a91f4728417b8189f9ac6f9d35fd86bf0b238"
+     },
+     "notes": ""
     }
    ]
   },
@@ -24546,6 +26196,92 @@
       "page": 132
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL755_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-08-04",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-08-03",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-08-02",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Para. 1",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "effective for the period commencing with August 2, 2026",
+      "clause_hash": "sha256:4b58391b8e9b31be74bcbe325481d6371e271d3568de269271c8defc010c33aa",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 755 Agreement.pdf",
+      "page": 99,
+      "source_sha256": "9104967bb2f2da6235a61fb7f0ca37dcfd1da07eaa87b39ea8e19cab510fb690"
+     },
+     "notes": "Anchor occurs 6 times; hash is the first occurrence."
+    },
+    {
+     "term_id": "BASICCRAFTS_LOCAL755_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:0c58646acd4497607453c0b7c0c331a7d4e13077fe5dc65782baaad2c46bafe3",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 755 Agreement.pdf",
+      "page": 102,
+      "source_sha256": "9104967bb2f2da6235a61fb7f0ca37dcfd1da07eaa87b39ea8e19cab510fb690"
+     },
+     "notes": ""
     }
    ]
   },
@@ -25134,6 +26870,43 @@
       "clause_hash": "sha256:a2645a121965c295d24d26f3a1ddc7d8f75aa4fd4eb2b9044c40581bf959cf9e",
       "last_checked": "2026-10-12",
       "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL728_2021.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:abf7373b58b1fcf1fe60a29a70bb41ba11cade87bf197dec73b45afbe169c18c",
+      "last_checked": "2026-12-27",
+      "source": "2021 Local 728 Agreement.pdf",
+      "page": 31,
+      "source_sha256": "56ed5fbe2afe617766e79f63d5bbd9c4c3a4998ad742dea270023998ed6a3224"
      },
      "notes": ""
     }
@@ -25759,6 +27532,43 @@
       "page": 60
      },
      "notes": "Paid in addition to the studio rate on distant location days."
+    },
+    {
+     "term_id": "LOCAL800_IMA_2018.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:d8443ff413b9d86c2620c513beceb106041216f62ce5ff854eef59890016414a",
+      "last_checked": "2026-12-27",
+      "source": "2018_Local_800_Illustrators_Agreement.pdf",
+      "page": 27,
+      "source_sha256": "af75c5cfc914e5262832a5660367643651615b7331a81c1be5d93468353c2662"
+     },
+     "notes": ""
     }
    ],
    "inherits": [
@@ -26342,6 +28152,43 @@
       "page": 56
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
+    },
+    {
+     "term_id": "LOCAL800_SDMM_2018.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:18dfb946ebe2732ba3592f4e6c16b1e73bdcdbcb17fd07582269c7076ac65074",
+      "last_checked": "2026-12-27",
+      "source": "2018_Local_800_Set_Designers_Agreement.pdf",
+      "page": 27,
+      "source_sha256": "4ddde9d6168bfebafa38c7c047aa5f81ac11055207efe3658403293a84af700e"
+     },
+     "notes": ""
     }
    ],
    "inherits": [
@@ -26838,6 +28685,43 @@
       "page": 56
      },
      "notes": "Contract furnishes meals and lodging at the Producer's expense and names no figure (Para 37(a)-(b)). WATCH row: no price. OPEN for Brian: the per diem to budget where the contract is silent."
+    },
+    {
+     "term_id": "LOCAL800_STG_2018.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:16f088252d598348005960290f037e911af81dfacb469524ebadc6d49980bf89",
+      "last_checked": "2026-12-27",
+      "source": "2018_Local_800_Scenic_Artists_Agreement.pdf",
+      "page": 27,
+      "source_sha256": "e6ee7ac691861abca4663b7dc2ac284e75f1559e57a7d5501827c2376a3d8a90"
+     },
+     "notes": ""
     }
    ],
    "inherits": [
@@ -27187,6 +29071,43 @@
       "page": 42
      },
      "notes": "Paid in addition to the studio rate on distant location days; departure and return days count (31(d))."
+    },
+    {
+     "term_id": "LOCAL800_AD_2018.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:ed376db5235a69a1d9c0eb71bdc846925cffaef3e77750266560c6684528d0cc",
+      "last_checked": "2026-12-27",
+      "source": "2018_Local_800_Art_Directors_Agreement.pdf",
+      "page": 24,
+      "source_sha256": "494499fe8c83f77e06a75e667f841b5ad49b160300de91e1cc01f75c2f5c8055"
+     },
+     "notes": ""
     }
    ],
    "inherits": [
@@ -27630,6 +29551,43 @@
       "clause_hash": "sha256:a2645a121965c295d24d26f3a1ddc7d8f75aa4fd4eb2b9044c40581bf959cf9e",
       "last_checked": "2026-10-12",
       "source": "MOA - 2024 IATSE Basic Agreement - Fully Executed.pdf"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL600_WC_2021.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Para. 3",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The full payroll week shall be from midnight Saturday",
+      "clause_hash": "sha256:b34dc90ae3532bf39ef484f904c73646476b2fafe345f1fe1f591cf396da64ba",
+      "last_checked": "2026-12-27",
+      "source": "2021 Local 600 (Camera) Agreement - Fully Executed.pdf",
+      "page": 40,
+      "source_sha256": "59c875a73a9077090c7095106af4938774dafdbfd737df1522a53eb1b4ad7d24"
      },
      "notes": ""
     }
@@ -28374,6 +30332,92 @@
       "last_checked": "2026-12-09"
      },
      "notes": "Provided meals may be deducted from per diem at the stated rates (33(e)(2))."
+    },
+    {
+     "term_id": "LOCAL52_PARTB_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2024-09-29",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2025-09-28",
+        "weekday": "Sunday"
+       },
+       {
+        "date": "2026-10-04",
+        "weekday": "Sunday"
+       }
+      ]
+     },
+     "citation": "Part B Sec. 26",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "SECTION 26. WAGE SCALES",
+      "clause_hash": "sha256:bd1b2848a5bd783fbcfb196f46d611dd4dc52f02bb521f451499621a3b11bf10",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 52 Majors Agreement.pdf",
+      "page": 71,
+      "source_sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL52_PARTB_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Part B Sec. 39",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "SECTION 39. PAYMENT OF WAGES The regular pay day",
+      "clause_hash": "sha256:cd36c48ba8cc111489c68f44b02c7fbe5f38fe6e286a70eb7638ee37434c77bf",
+      "last_checked": "2026-12-27",
+      "source": "2024 Local 52 Majors Agreement.pdf",
+      "page": 89,
+      "source_sha256": "df0f2aad88507cba7617d2ff7da017b28aee78a962f6a2185c5daf00b021b738"
+     },
+     "notes": ""
     }
    ]
   },
@@ -28509,6 +30553,88 @@
       "last_checked": "2026-12-14"
      },
      "notes": ""
+    },
+    {
+     "term_id": "TEAMSTERS728_ATL_UNIVERSAL_2024.rate_step_effective",
+     "topic": "rate_step_effective",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "rate_step_effective",
+      "basis": "calendar_date",
+      "steps": [
+       {
+        "date": "2025-08-01",
+        "weekday": "Friday"
+       },
+       {
+        "date": "2026-08-01",
+        "weekday": "Saturday"
+       }
+      ]
+     },
+     "citation": "Driver Agreement Art. 5(a), Appendix A; Location Agreement Art. 4(a), Appendix A",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "RATES FOR FEATURE PRODUCTIONS 2024-2027",
+      "clause_hash": "sha256:ab9e5b88bb11980545dbfc634d42e3803eb3f712bca01481a4b2529aa2982823",
+      "last_checked": "2026-12-27",
+      "source": "FE 2025-2027 L728 Term Driver Agreement -Universal.pdf",
+      "page": 19,
+      "source_sha256": "4133272e081ffed99bc9648fbe4c91450940b4aa5cac405b4ff8be832493907c"
+     },
+     "notes": "Not Sundays. Location Agreement Appendix A (6cc31c4b p.16) prints the same dates. Rates are code-held in teamsters728.js."
+    },
+    {
+     "term_id": "TEAMSTERS728_ATL_UNIVERSAL_2024.payroll_week",
+     "topic": "payroll_week",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "payroll_week",
+      "starts": "Sunday",
+      "ends": "Saturday",
+      "boundary": "midnight Saturday"
+     },
+     "citation": "Driver Agreement Art. 6(c); Location Agreement Art. 5(c)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "c. Payroll Week: The payroll week will be",
+      "clause_hash": "sha256:766b7c6276bf35cdfe4ec688f306adb263cdee183e708de686d664dab8d1af5f",
+      "last_checked": "2026-12-27",
+      "source": "FE 2025-2027 L728 Term Driver Agreement -Universal.pdf",
+      "page": 6,
+      "source_sha256": "4133272e081ffed99bc9648fbe4c91450940b4aa5cac405b4ff8be832493907c"
+     },
+     "notes": "Clause says the payroll week \"may be different than the workweek\"."
     }
    ]
   },
@@ -34032,6 +36158,63 @@
     "SAG_CBA_2014.background.zones"
    ],
    "note": "Sched. X Part II read from the CBA bytes: based-in-NY test (50 air mi), full terms 300 mi for NY-based shows; for shows not based in NY full terms within 75 mi and minimum scales only in the 75-300 ring, no transport, count capped by available registered BG; Philadelphia zones not defined. DC inside the 300 mi zone."
+  },
+  {
+   "date": "2026-12-27",
+   "approved_by": "Brian (Rule 15, 12/27 9:07 AM ET: 'yes')",
+   "added_terms": [
+    "IATSE_WCSL_2024.rate_step_effective",
+    "LOCAL44_2021.rate_step_effective",
+    "LOCAL600_ICG_2021.rate_step_effective",
+    "LOCAL52_MAJORS_2024.rate_step_effective",
+    "LOCAL52_PARTB_2024.rate_step_effective",
+    "LOCAL161_MAJORS_2025.rate_step_effective",
+    "LOCAL764_MAJORS_2025.rate_step_effective",
+    "LOCAL798_MAJORS_2025.rate_step_effective",
+    "USA829_MPPA_2024.rate_step_effective",
+    "TEAMSTERS817_DRV_2025.rate_step_effective",
+    "TEAMSTERS817_LOC_2024.rate_step_effective",
+    "TEAMSTERS399_DRV_2024.rate_step_effective",
+    "TEAMSTERS399_LM_2024.rate_step_effective",
+    "TEAMSTERS399_817_CASTING_2024.rate_step_effective",
+    "IATSE_ASA_2024.rate_step_effective",
+    "BASICCRAFTS_LOCAL40_2024.rate_step_effective",
+    "BASICCRAFTS_LOCAL78_2024.rate_step_effective",
+    "BASICCRAFTS_LOCAL724_2024.rate_step_effective",
+    "BASICCRAFTS_LOCAL755_2024.rate_step_effective",
+    "TEAMSTERS728_ATL_UNIVERSAL_2024.rate_step_effective",
+    "SAG_CBA_2014.rate_step_effective",
+    "DGA_BA_2023.rate_step_effective",
+    "LOCAL52_MAJORS_2024.payroll_week",
+    "LOCAL52_PARTB_2024.payroll_week",
+    "LOCAL764_MAJORS_2025.payroll_week",
+    "LOCAL798_MAJORS_2025.payroll_week",
+    "USA829_MPPA_2024.payroll_week",
+    "TEAMSTERS399_DRV_2024.payroll_week",
+    "TEAMSTERS399_LM_2024.payroll_week",
+    "TEAMSTERS399_817_CASTING_2024.payroll_week",
+    "LOCAL600_ICG_2021.payroll_week",
+    "LOCAL600_WC_2021.payroll_week",
+    "LOCAL728_2021.payroll_week",
+    "LOCAL44_2021.payroll_week",
+    "LOCAL80_2024.payroll_week",
+    "LOCAL800_AD_2018.payroll_week",
+    "LOCAL800_IMA_2018.payroll_week",
+    "LOCAL800_SDMM_2018.payroll_week",
+    "LOCAL800_STG_2018.payroll_week",
+    "LOCAL705_2024.payroll_week",
+    "BASICCRAFTS_LOCAL40_2024.payroll_week",
+    "BASICCRAFTS_LOCAL78_2024.payroll_week",
+    "BASICCRAFTS_LOCAL724_2024.payroll_week",
+    "BASICCRAFTS_LOCAL755_2024.payroll_week",
+    "TEAMSTERS728_ATL_UNIVERSAL_2024.payroll_week",
+    "SAG_CBA_2014.payroll_week",
+    "LOCAL161_MAJORS_2025.payroll_week",
+    "TEAMSTERS817_DRV_2025.payroll_week",
+    "TEAMSTERS817_LOC_2024.payroll_week",
+    "IATSE_ASA_2024.payroll_week"
+   ],
+   "note": "Rate steps take effect on the date the clause names; no agreement read defers to a payroll week. Payroll week Sunday to Saturday; 161, 817 Drivers, 817 Locations and ASA by ruling."
   }
  ]
 }
