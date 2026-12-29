@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-29",
   "_meta": {
     "canon": "US State Film Production Incentives",
     "verified_on": "2026-08-19",
@@ -273,14 +273,59 @@
       "code": "DC",
       "state": "Dist. of Columbia",
       "has_program": true,
-      "headline_pct": 30,
-      "max_pct": 35,
+      "headline_pct": null,
+      "published_pct": null,
+      "max_pct": 25,
       "type": "Rebate",
+      "credit_basis": "awarded_total",
       "min_spend": "$250K",
-      "annual_cap": "Annual (set)",
+      "annual_cap": "Set each year by appropriation",
       "project_cap": null,
-      "verified_on": "2026-08-19",
-      "notes": "Unverified — not checked against a primary source."
+      "components": [
+        {
+          "key": "spend_taxed",
+          "label": "Spend taxed by DC",
+          "pct": 25
+        },
+        {
+          "key": "spend_untaxed",
+          "label": "Spend not taxed by DC",
+          "pct": 10
+        },
+        {
+          "key": "labor_resident",
+          "label": "DC resident labor",
+          "pct": 20
+        },
+        {
+          "key": "labor_nonresident",
+          "label": "Non-resident labor",
+          "pct": 10
+        },
+        {
+          "key": "job_training",
+          "label": "Job training",
+          "pct": 50
+        }
+      ],
+      "atl_aggregate_cap": "$500K",
+      "applies_from": "2026-10-01",
+      "prior": [
+        {
+          "until": "2026-09-30",
+          "spend_taxed": 35,
+          "spend_untaxed": 21,
+          "labor_resident": 30,
+          "labor_nonresident": 10,
+          "basis": "maximums"
+        }
+      ],
+      "verified_on": "2026-12-28",
+      "notes": "DC awards a set dollar amount per project. The credit is the award, and $0 until there is one (Brian ruling 12/29/2026). The four rates by category only estimate what to ask for, subject to money in the fund. The film office's page and EP still show the pre-10/1/2026 rates.",
+      "source": [
+        "https://code.dccouncil.gov/us/dc/council/code/sections/2-1204.11",
+        "D.C. Law 26-189 sec. 2262 and sec. 9001"
+      ]
     },
     {
       "code": "FL",
