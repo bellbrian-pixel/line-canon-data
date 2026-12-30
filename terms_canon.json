@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -35936,6 +35936,399 @@
      "notes": "Read 2026-12-21 from the Title 27 PDF (pdfjs_text, anchors use '27 - 6 - 110' spacing). The general hours bind performers: 8 hours in 12 is stricter than SAG for older minors; the school-hours ban means shooting on school days needs the child not enrolled or classes not in session. DOL index wording ('minors of any age may perform') is not in the statute."
     }
    ]
+  },
+  {
+   "agreement_id": "AFM_THEATRICAL_2024",
+   "name": "AFM Basic Theatrical Motion Picture Agreement of 2024",
+   "family": "AFM",
+   "term": {
+    "from": "2024-05-01",
+    "to": "2027-04-30"
+   },
+   "geography": {
+    "kind": "national",
+    "text": "United States; Canadian holidays and pension fund where work is in Canada",
+    "citation": "Scope; General Conditions Par. 2, 3"
+   },
+   "source": {
+    "file": "2024 Theatrical Agreement.pdf",
+    "drive_path": "AFM",
+    "pages": 222,
+    "sha256": "efe9990348a4ac72e8bcaef7a1870b33a22d69c27be9d684fc9c6a0f77a0bed5"
+   },
+   "terms": [
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.ot_ladder",
+     "topic": "ot_ladder",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "ladder",
+      "increment_hours": 0.25,
+      "steps": [
+       {
+        "after_hours": 8,
+        "basis": "worked",
+        "factor": 1.5
+       }
+      ]
+     },
+     "citation": "Par. 26(b)-(c)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Overtime after eight (8) work hours, time- and-one-half",
+      "clause_hash": "sha256:c394238cadce0e9bade4632e5934e45840ae7fc201f191ca9d81681bf1b336ed",
+      "last_checked": "2026-12-30"
+     },
+     "notes": "Work hours are consecutive; a one hour meal comes out in nine hours. The published quarter-hour dollars are in the rate canon (AFMSOT15)."
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.premium_day",
+     "topic": "premium_day",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "figure_table",
+      "unit": "multiplier_all_hours",
+      "rows": [
+       {
+        "day_class": "6th",
+        "factor": 1.5
+       },
+       {
+        "day_class": "7th",
+        "factor": 1.5
+       }
+      ]
+     },
+     "citation": "General Conditions Par. 2",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Saturdays and Sundays, as such, shall be treated as regular workdays",
+      "clause_hash": "sha256:75ca25abd9eb3be0ee70154b130d8272441ba4182150bf1a34f468ba5bc8b86b",
+      "last_checked": "2026-12-30"
+     },
+     "notes": "Saturday and Sunday as such are regular days. The sixth day on distant location is in the weekly guarantee."
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.holidays",
+     "topic": "holidays",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "holiday_list",
+      "days": [
+       "New Year's Day",
+       "Memorial Day",
+       "Independence Day",
+       "Labor Day",
+       "Thanksgiving Day",
+       "Christmas Day"
+      ],
+      "worked": "2x",
+      "observance": "same dates as the U.S. federal public holidays"
+     },
+     "citation": "General Conditions Par. 2",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Double time scale shall prevail for work on the following legal holidays",
+      "clause_hash": "sha256:8375249e36a2d561ba6a8fa292d96633f42b7bb78b560269bd133e9480e46b56",
+      "last_checked": "2026-12-30"
+     }
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.leader",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "multiplier",
+      "factor": 2.0,
+      "applies_to": "one leader per engagement",
+      "when": "two or more sideline musicians"
+     },
+     "citation": "Par. 30",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "When two (2) or more Sideline Musicians are employed on an engagement",
+      "clause_hash": "sha256:4d5dbf8559ac709cd328554e4e27dc51f659c7805d0355185d50992415a92207",
+      "last_checked": "2026-12-30"
+     },
+     "notes": "One leader per band by default (Brian 2026-12-30)."
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.night_premium",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "text",
+      "text": "Midnight to 1:00 a.m.: 10% additional. 1:00 a.m. to 6:00 a.m.: 20% additional. Not for programs photographed before a live audience."
+     },
+     "citation": "Par. 26(e)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Night premium. Hours worked between midnight and 1:00 a.m.",
+      "clause_hash": "sha256:3692d154c26344ab37035a187e62fa42e19f2b221d060c3b5e70c07935b04605",
+      "last_checked": "2026-12-30"
+     }
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.recording",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "text",
+      "text": "If they record on set, recording scale is paid on top of the full 8 hour sideline call, three hour session minimum. Playing without recording does not trigger it."
+     },
+     "citation": "Par. 32",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "Except for “leak throughs,” if sideline musicians record",
+      "clause_hash": "sha256:7880fa739b404a5b49470d7aec478e6768378f267bd8e593de374a23f07e0170",
+      "last_checked": "2026-12-30"
+     }
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.doubling",
+     "topic": "rates",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "text",
+      "text": "25% for the first double, 10% for each added double, if photographed playing the instruments."
+     },
+     "citation": "Par. 33",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "When a sideline musician is required to double as defined in this Agreement",
+      "clause_hash": "sha256:3a529a858e275b528e3719332d332b83eafb7940c12fa769ddaf9e2cf290216f",
+      "last_checked": "2026-12-30"
+     }
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.travel",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "text",
+      "text": "Travel between 6:00 a.m. and 6:00 p.m. counts as work time, up to 8 hours a day, at the travel rate (AFMSTRVL). Producer pays transportation, meals and lodging on top of the daily schedule."
+     },
+     "citation": "Par. 31",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "When working on location at a distance, making commuting to and",
+      "clause_hash": "sha256:6344c964444c7e2bb3b8c531bae55443c700f82188eae4fc71ac9d0a1bb69bd1",
+      "last_checked": "2026-12-30"
+     }
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.meal_period",
+     "topic": "meal_period",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "text",
+      "text": "Half an hour to one hour, first by the 6th hour, then every 6 hours. Penalty: one hour at 1/8 of the daily rate for each half hour of delay."
+     },
+     "citation": "Par. 27",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "The first meal period shall be called not later than six (6) hours from time of the employee’s first call",
+      "clause_hash": "sha256:f083c56708f5d4764d4eba984f5eacd439d464b039b48ac0378b90a381a49b6f",
+      "last_checked": "2026-12-30"
+     }
+    },
+    {
+     "term_id": "AFM_THEATRICAL_2024.sideline.orchestra_manager",
+     "topic": "classification",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "*"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "position": [
+       "sideline musician"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "text",
+      "text": "Ten or more sideline musicians, leader included: an orchestra manager is employed too, at the sideline minimum, or double when that person also plays."
+     },
+     "citation": "Par. 37",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "If ten (10) or more sideline musicians, including leader, are employed",
+      "clause_hash": "sha256:add1ad6bead16d3cb6801b822f7ff79e3f12c954e92e61099d0bad071d057028",
+      "last_checked": "2026-12-30"
+     }
+    }
+   ]
   }
  ],
  "hash_method": "sha256 of UTF-8 text: poppler pdftotext -layout output, all whitespace runs collapsed to one space, starting at the first occurrence of the anchor (matched after the same collapse), 800 characters",
@@ -36215,6 +36608,23 @@
     "IATSE_ASA_2024.payroll_week"
    ],
    "note": "Rate steps take effect on the date the clause names; no agreement read defers to a payroll week. Payroll week Sunday to Saturday; 161, 817 Drivers, 817 Locations and ASA by ruling."
+  },
+  {
+   "date": "2026-12-30",
+   "approved_by": "Brian (Rule 15, 12/30 4:15 PM ET: 'Yes to both')",
+   "added_terms": [
+    "AFM_THEATRICAL_2024.sideline.ot_ladder",
+    "AFM_THEATRICAL_2024.sideline.premium_day",
+    "AFM_THEATRICAL_2024.sideline.holidays",
+    "AFM_THEATRICAL_2024.sideline.leader",
+    "AFM_THEATRICAL_2024.sideline.night_premium",
+    "AFM_THEATRICAL_2024.sideline.recording",
+    "AFM_THEATRICAL_2024.sideline.doubling",
+    "AFM_THEATRICAL_2024.sideline.travel",
+    "AFM_THEATRICAL_2024.sideline.meal_period",
+    "AFM_THEATRICAL_2024.sideline.orchestra_manager"
+   ],
+   "note": "New agreement: AFM sideline musicians. Pension held out: the 10% approved is superseded by the 11.99% / 13.19% in Exhibit D."
   }
  ]
 }

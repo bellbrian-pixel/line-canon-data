@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28",
-  "last_changed_at": "2026-12-11",
+  "generated_at": "2026-12-30",
+  "last_changed_at": "2026-12-30",
   "sources_modified_at": {
     "DGA": "2026-11-06T14:40:12Z",
     "SAG": "2026-12-09T02:28:25Z",
@@ -8,9 +8,10 @@
     "ASA": "2026-10-04T20:57:47Z",
     "NY": "2026-12-11T01:54:15Z",
     "USA829": "2026-10-14T01:46:31Z",
-    "CWA": "2026-12-23T12:38:51Z",
+    "CWA": "2026-10-14T02:13:15Z",
     "ICG600": "2026-10-04T18:20:41Z",
-    "T399": "2026-10-14T16:57:14Z"
+    "T399": "2026-10-14T16:57:14Z",
+    "AFM": "2026-12-30T00:00:00Z"
   },
   "_meta": {
     "reference": "Rate canon — MMB globals by guild/union. Machine-readable extract of the drive canons.",
@@ -23,7 +24,8 @@
       "USA 829": "USA829_ratecanon_v1",
       "CWA": "CWA_ratecanon_v1",
       "ICG 600": "ICG_Local600_ratecanon_v1_1",
-      "399 Drivers": "T399_Drivers_ratecanon_v1"
+      "399 Drivers": "T399_Drivers_ratecanon_v1",
+      "AFM": "2024 Theatrical Agreement (read from the file)"
     },
     "note": "value = current published minimum; next = first projected step. Guild scale for the app's 'Scale' fee basis; engine uses the same globals for budget output."
   },
@@ -4631,6 +4633,186 @@
       "steps": [{"from":"2026-08-02","to":"2027-07-31","value":44.05,"basis":"published","source":"T399_Drivers_ratecanon_v1.xlsx / Value 08/02/26-07/31/27 (current)"}],
       "terms_agreement_id": "TEAMSTERS399_DRV_2024",
       "local": "399 Drivers"
+    },
+    {
+      "global": "AFMSD8",
+      "guild": "AFM",
+      "description": "Sideline musician, minimum pay for 8 hours. On camera, not recording.",
+      "group": "Sideline musicians",
+      "class": "Daily, 8 hours",
+      "value": 287.33,
+      "value_effective": "05/03/26-04/30/27",
+      "type": "INPUT",
+      "next": null,
+      "next_effective": "",
+      "steps": [
+        {
+          "from": "2024-04-28",
+          "to": "2025-05-03",
+          "value": 266.93,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(a)"
+        },
+        {
+          "from": "2025-05-04",
+          "to": "2026-05-02",
+          "value": 277.61,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(a)"
+        },
+        {
+          "from": "2026-05-03",
+          "to": "2027-04-30",
+          "value": 287.33,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(a)"
+        }
+      ],
+      "terms_agreement_id": "AFM_THEATRICAL_2024"
+    },
+    {
+      "global": "AFMSOT15",
+      "guild": "AFM",
+      "description": "Sideline musician overtime after 8 work hours, time and a half, per 15 minutes or fraction.",
+      "group": "Sideline musicians",
+      "class": "Overtime, per 15 minutes",
+      "value": 13.47,
+      "value_effective": "05/03/26-04/30/27",
+      "type": "INPUT",
+      "next": null,
+      "next_effective": "",
+      "steps": [
+        {
+          "from": "2024-04-28",
+          "to": "2025-05-03",
+          "value": 12.51,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(b)"
+        },
+        {
+          "from": "2025-05-04",
+          "to": "2026-05-02",
+          "value": 13.02,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(b)"
+        },
+        {
+          "from": "2026-05-03",
+          "to": "2027-04-30",
+          "value": 13.47,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(b)"
+        }
+      ],
+      "terms_agreement_id": "AFM_THEATRICAL_2024"
+    },
+    {
+      "global": "AFMSOLO8",
+      "guild": "AFM",
+      "description": "One person only, photographed playing a musical instrument alone, 8 hours.",
+      "group": "Sideline musicians",
+      "class": "Daily, 8 hours",
+      "value": 338.59,
+      "value_effective": "05/03/26-04/30/27",
+      "type": "INPUT",
+      "next": null,
+      "next_effective": "",
+      "steps": [
+        {
+          "from": "2024-04-28",
+          "to": "2025-05-03",
+          "value": 314.56,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(d)"
+        },
+        {
+          "from": "2025-05-04",
+          "to": "2026-05-02",
+          "value": 327.14,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(d)"
+        },
+        {
+          "from": "2026-05-03",
+          "to": "2027-04-30",
+          "value": 338.59,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 26(d)"
+        }
+      ],
+      "terms_agreement_id": "AFM_THEATRICAL_2024"
+    },
+    {
+      "global": "AFMSBIT",
+      "guild": "AFM",
+      "description": "Sideline musician, silent bit, day. Or the prevailing Los Angeles rate for such work, whichever is greater.",
+      "group": "Sideline musicians",
+      "class": "Daily minimum",
+      "value": 460.95,
+      "value_effective": "05/03/26-04/30/27",
+      "type": "INPUT",
+      "next": null,
+      "next_effective": "",
+      "steps": [
+        {
+          "from": "2024-04-28",
+          "to": "2025-05-03",
+          "value": 428.23,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 35"
+        },
+        {
+          "from": "2025-05-04",
+          "to": "2026-05-02",
+          "value": 445.36,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 35"
+        },
+        {
+          "from": "2026-05-03",
+          "to": "2027-04-30",
+          "value": 460.95,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 35"
+        }
+      ],
+      "terms_agreement_id": "AFM_THEATRICAL_2024"
+    },
+    {
+      "global": "AFMSTRVL",
+      "guild": "AFM",
+      "description": "Sideline musician travel time on distant location, per hour. Leader double.",
+      "group": "Sideline musicians",
+      "class": "Hourly",
+      "value": 34.32,
+      "value_effective": "05/03/26-04/30/27",
+      "type": "INPUT",
+      "next": null,
+      "next_effective": "",
+      "steps": [
+        {
+          "from": "2024-04-28",
+          "to": "2025-05-03",
+          "value": 31.88,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 31"
+        },
+        {
+          "from": "2025-05-04",
+          "to": "2026-05-02",
+          "value": 33.16,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 31"
+        },
+        {
+          "from": "2026-05-03",
+          "to": "2027-04-30",
+          "value": 34.32,
+          "basis": "published",
+          "source": "2024 Theatrical Agreement.pdf / Par. 31"
+        }
+      ],
+      "terms_agreement_id": "AFM_THEATRICAL_2024"
     }
   ]
 }

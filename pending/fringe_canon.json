@@ -1,6 +1,6 @@
 {
  "schema": "fringe_canon/1",
- "generated_at": "2026-12-18",
+ "generated_at": "2026-12-30",
  "rule": "A fringe step runs until a new contract replaces it. Missing figures are procurement, never a value.",
  "rows": [
   {
@@ -3011,6 +3011,48 @@
    "note": "Read from source 12/18/26. Paid per hour on the same weekly and daily formula as the Retired Employees Fund, on top of the MPI all-in (PHMPTOTWC). Exceptions in Art. XXV(a): laboratories 0.017 / 0.0179 / 0.0187; Local 871 POC, APOC and Art Dept Coordinators 0.092 / 0.0966 / 0.1012; Script Coordinators and Writers' Room Assistants per Art. XXV(a)(3). Where CSATF is not due under the Local 600 or 700 Amendment Agreement, IATSE Training Trust Fund 0.15/hr applies instead, up to 12 hrs/day (Art. XXVA). MPI 9.9675 + CSATF 0.63 = 10.5975 ties CK LAIA2 and HK MPI 700W (2025-26 period).",
    "unions": "IATSE West Coast Studio Locals",
    "confirmed": false
+  },
+  {
+   "global": "AFMHEALTH",
+   "canon": "AFM",
+   "section": "PENSION, HEALTH AND VACATION (Theatrical Agreement 2024, General Conditions)",
+   "item": "Health contribution, per hour",
+   "scope": "Musicians under the theatrical agreement, employer share",
+   "type": "INPUT",
+   "value": 4.045,
+   "next": 4.045,
+   "steps": [
+    {
+     "from": "2024-05-01",
+     "to": null,
+     "value": 4.045,
+     "basis": "published",
+     "source": "2024 Theatrical Agreement.pdf / General Conditions Par. 4(b)-(c)"
+    }
+   ],
+   "note": "Dollars per hour worked or guaranteed, straight time and overtime. Los Angeles County: to the Flex Plan. Elsewhere: to the local's health plan at its normal contribution, never more than this; if the musician is in no AFM health plan, paid to the musician.",
+   "confirmed": true
+  },
+  {
+   "global": "AFMVAC",
+   "canon": "AFM",
+   "section": "PENSION, HEALTH AND VACATION (Theatrical Agreement 2024, General Conditions)",
+   "item": "Vacation pay",
+   "scope": "Musicians under the theatrical agreement",
+   "type": "INPUT",
+   "value": 0.04,
+   "next": 0.04,
+   "steps": [
+    {
+     "from": "2024-05-01",
+     "to": null,
+     "value": 0.04,
+     "basis": "published",
+     "source": "2024 Theatrical Agreement.pdf / General Conditions Par. 8(a)"
+    }
+   ],
+   "note": "4% of straight time earnings only, not overtime. Its own fringe line, not inside the rate (Brian 2026-12-30). At most ten days a year.",
+   "confirmed": true
   }
  ]
 }
