@@ -1,6 +1,6 @@
 {
  "schema": "fringe_canon/1",
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "rule": "A fringe step runs until a new contract replaces it. Missing figures are procurement, never a value.",
  "rows": [
   {
@@ -3052,6 +3052,48 @@
     }
    ],
    "note": "4% of straight time earnings only, not overtime. Its own fringe line, not inside the rate (Brian 2026-12-30). At most ten days a year.",
+   "confirmed": true
+  },
+  {
+   "global": "AFMPEN",
+   "canon": "AFM",
+   "section": "PENSION, HEALTH AND VACATION (Theatrical Agreement 2024, General Conditions)",
+   "item": "Pension contribution",
+   "scope": "Musicians under the theatrical agreement, employer share",
+   "type": "INPUT",
+   "value": 0.1199,
+   "next": 0.1199,
+   "steps": [
+    {
+     "from": "2024-05-01",
+     "to": null,
+     "value": 0.1199,
+     "basis": "published",
+     "source": "2024 Theatrical Agreement.pdf / Exhibit D, Supplemental Agreement 5/1/2024 (General Conditions Par. 3, footnote 18)"
+    }
+   ],
+   "note": "11.99% of all wages earned, computed at scale. The body of Par. 3 prints 10%, the pre-June 2010 rate; Exhibit D amends it under the Fund's rehabilitation plan (Brian 2026-12-31).",
+   "confirmed": true
+  },
+  {
+   "global": "AFMPENLOW",
+   "canon": "AFM",
+   "section": "PENSION, HEALTH AND VACATION (Theatrical Agreement 2024, General Conditions)",
+   "item": "Pension contribution, low budget",
+   "scope": "Paragraphs 62 (Low Budget Films), 63 ($15,000,000 or less) and 64 ($2,000,000 or less), employer share",
+   "type": "INPUT",
+   "value": 0.1319,
+   "next": 0.1319,
+   "steps": [
+    {
+     "from": "2024-05-01",
+     "to": null,
+     "value": 0.1319,
+     "basis": "published",
+     "source": "2024 Theatrical Agreement.pdf / Exhibit D, Supplemental Agreement 5/1/2024 (General Conditions Par. 3, footnote 18)"
+    }
+   ],
+   "note": "13.19% of all wages earned, computed at scale. The body of Par. 3 prints 11%; Exhibit D amends it (Brian 2026-12-31).",
    "confirmed": true
   }
  ]
