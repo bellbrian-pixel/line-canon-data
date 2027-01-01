@@ -1,10 +1,10 @@
-# Minors watcher, 2026-12-23
+# Minors watcher, 2027-01-01
 
 **Targets: 51. Changed: 0. Blind: 1.** A blind target reports nothing, which looks like good news.
 
-## BLOCKED 403
+## ANCHOR NOT FOUND (likely amended, renumbered or repealed)
 
-- TN TN_TDLWD_MINORS_ENTERTAINER: HTTP 403 https://publications.tnsosfiles.com/acts/103/pub/pc0168.pdf
+- OR OR_BOLI_MINORS_ENTERTAINMENT: Anchor not on the page (redesign, renumbering, or repeal). Re-read in the browser. https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3846
 
 ## CHECK IN THE BROWSER (script-rendered page or unstable bytes)
 
@@ -15,11 +15,8 @@
 - MS MS_MDES_MINORS_NO_ENTERTAINMENT_RULE: Host refuses scripts; check the anchor in the built-in browser. https://advance.lexis.com/
 - OK OK_ODOL_MINORS_PERFORMERS: Host refuses scripts; check the anchor in the built-in browser. https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=77429
 - SD SD_DLR_MINORS_PERFORMER_EXEMPT: Page text is loaded by script; check the anchor in the built-in browser. https://sdlegislature.gov/Statutes/60-12
+- TN TN_TDLWD_MINORS_ENTERTAINER: Host refuses scripts; re-read in the browser. https://publications.tnsosfiles.com/acts/103/pub/pc0168.pdf
 - TX TX_TWC_CHILD_ACTORS: Host refuses scripts; re-read in the browser. https://www.twc.texas.gov/sites/default/files/ogc/docs/rules-chapter-817-child-labor-twc.pdf
 - WA WA_LNI_THEATRICAL_MINORS: Page text is loaded by script; check the anchor in the built-in browser. https://app.leg.wa.gov/RCW/default.aspx?cite=49.12.124
-
-## BASELINE STORED
-
-- IN IN_DOL_MINORS_ACTORS: First fingerprint stored. https://iga.in.gov/ic/2026/Title_22.html
 
 Nothing here changed a canon value.
