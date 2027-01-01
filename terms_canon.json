@@ -1,6 +1,6 @@
 {
  "schema": "terms_canon/1",
- "generated": "2026-12-30",
+ "generated": "2027-01-01",
  "rule": "Every contract gets three canons - labor (rates), fringe, terms. A weekly fetch compares each source file sha256 and each term clause_hash; a change in any of the three is flagged.",
  "value_kinds_added": [
   "schedule_header (vet doc sec.4)",
@@ -4022,6 +4022,105 @@
       "note": "agreement defines no payroll week"
      },
      "notes": "No payroll week defined. Art. 20(a): paid Friday for work \"through and including the prior Friday\". Art. 45: Friday after each production workweek."
+    },
+    {
+     "term_id": "LOCAL161_MAJORS_2025.travel.travel_only.ny_nj_ct",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "travel"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null,
+      "states": [
+       "NY",
+       "NJ",
+       "CT"
+      ]
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "travel_day_pay": {
+       "min_hours": 4,
+       "max_hours": 8,
+       "basis": "straight",
+       "measure": "greater of 4 or actual"
+      },
+      "pension_hours_rule": {
+       "kind": "actual",
+       "min": 4,
+       "max": 8,
+       "effective_from": "2025-03-09"
+      }
+     },
+     "citation": "Art. 25(a)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "ARTICLE 25. TRAVEL/TRANSPORTATION (a) For any day of the week (including holidays) on which the employee travels only",
+      "clause_hash": "sha256:36a3603cb8519990437c119803ec5dac190d6d0e8275d5c95049186c15cebe3c",
+      "last_checked": "2027-01-01"
+     },
+     "notes": "Pension on actual hours for work in NY, NJ and CT only."
+    },
+    {
+     "term_id": "LOCAL161_MAJORS_2025.travel.travel_only",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "travel"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "travel_day_pay": {
+       "min_hours": 4,
+       "max_hours": 8,
+       "basis": "straight",
+       "measure": "greater of 4 or actual"
+      },
+      "pension_hours_rule": {
+       "kind": "day_fraction",
+       "effective_from": "2025-03-09",
+       "text": "P&H on travel: half a day of contributions if actual travel is 6 hrs or less, a full day if more (Art. 25(a), 44(g)). An hourly contribution is on actual hours, 4 to 8.",
+       "steps": [
+        {
+         "max_travel_hours": 6,
+         "fraction": 0.5
+        },
+        {
+         "fraction": 1.0
+        }
+       ]
+      }
+     },
+     "citation": "Art. 25(a); Art. 44(g)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(g) \"Travel Only\" Day: For any day of the week (including holidays) on which an employee travels only",
+      "clause_hash": "sha256:3c51fa24d9f86e8077b6936e8487c3588a30e9f533db5b48e0acbc265202efe0",
+      "last_checked": "2027-01-01"
+     },
+     "notes": "Everywhere outside NY, NJ and CT."
     }
    ]
   },
@@ -4737,6 +4836,47 @@
       "source": "2025 Local 764 Majors Agreement.pdf",
       "page": 26,
       "source_sha256": "f72e15d3b777842f0aca1b2a1806dab4f7f63614b79a31964adad7a4d0ab1e1c"
+     },
+     "notes": ""
+    },
+    {
+     "term_id": "LOCAL764_MAJORS_2025.travel.travel_only",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "travel"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "travel_day_pay": {
+       "min_hours": 4,
+       "max_hours": 8,
+       "basis": "straight",
+       "measure": "greater of 4 or actual"
+      },
+      "pension_hours_rule": {
+       "kind": "flat",
+       "hours": 8
+      }
+     },
+     "citation": "Art. 8(b)(2)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(2) For any day of the week (including holidays) on which an employee travels only",
+      "clause_hash": "sha256:d86c4e4a084cc27094858c20b19f8e1a4037c0e032d8f31d77babe52004ad8c7",
+      "last_checked": "2027-01-01"
      },
      "notes": ""
     }
@@ -5782,6 +5922,57 @@
       "source_sha256": "fa331522d159f4af41f6f96d60f2628521868a3a7472e24db0a58d08fa9ead79"
      },
      "notes": ""
+    },
+    {
+     "term_id": "LOCAL798_MAJORS_2025.travel.travel_only",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "travel"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "travel_day_pay": {
+       "min_hours": 4,
+       "max_hours": 8,
+       "basis": "straight",
+       "measure": "greater of 4 or actual"
+      },
+      "pension_hours_rule": {
+       "kind": "day_fraction",
+       "effective_from": "2025-03-09",
+       "text": "P&H on travel: half a day of contributions if actual travel is 6 hrs or less, a full day if more (Art. 19(a), 44(g)). An hourly contribution is on actual hours, 4 to 8.",
+       "steps": [
+        {
+         "max_travel_hours": 6,
+         "fraction": 0.5
+        },
+        {
+         "fraction": 1.0
+        }
+       ]
+      }
+     },
+     "citation": "Art. 19(a); Art. 44(g)",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "ARTICLE 19. TRAVEL TIME (a) For any day of the week (including holidays) on which an employee travels only",
+      "clause_hash": "sha256:5f695aff0191db595eab0d604a053dc0c2f4c65763c3330b6d9646e2a8d7f4f2",
+      "last_checked": "2027-01-01"
+     },
+     "notes": "Part IV Art. 44(g) says the same for the Southeastern States."
     }
    ]
   },
@@ -9735,6 +9926,49 @@
       "source_sha256": "59c875a73a9077090c7095106af4938774dafdbfd737df1522a53eb1b4ad7d24"
      },
      "notes": ""
+    },
+    {
+     "term_id": "LOCAL600_ICG_2021.travel.travel_only",
+     "topic": "travel",
+     "mode": "HARVEST",
+     "applies": {
+      "work_relation": [
+       "*"
+      ],
+      "day_class": [
+       "travel"
+      ],
+      "production_type": [
+       "theatrical"
+      ],
+      "commencing_on_or_after": null,
+      "report_mode": null,
+      "production_mode": null
+     },
+     "effective": [],
+     "value": {
+      "kind": "travel_rule",
+      "travel_day_pay": {
+       "min_hours": 4,
+       "max_hours": 8,
+       "basis": "straight",
+       "measure": "greater of 4 or actual"
+      },
+      "pension_hours_rule": {
+       "kind": "actual",
+       "min": 4,
+       "max": 8,
+       "effective_from": "2024-08-04"
+      }
+     },
+     "citation": "Para. 39(a); P&H per 2024 IATSE BA MOA item 12.a.i",
+     "status": "READ_FROM_BYTES",
+     "watch": {
+      "anchor": "(a) For any day of the week (including holidays) on which an employee travels only",
+      "clause_hash": "sha256:b1ca8e03803451bdd8d26c19b40de6192ef33718740834f6825750c3a2a44834",
+      "last_checked": "2027-01-01"
+     },
+     "notes": "Same clause as the West Coast row. The Eastern Region amendment does not change it."
     }
    ]
   },
@@ -36625,6 +36859,17 @@
     "AFM_THEATRICAL_2024.sideline.orchestra_manager"
    ],
    "note": "New agreement: AFM sideline musicians. Pension held out: the 10% approved is superseded by the 11.99% / 13.19% in Exhibit D."
+  },
+  {
+   "date": "2027-01-01",
+   "approved_by": "Brian (Rule 15, 1/1/2027 2:38 PM ET: 'Yes')",
+   "added_terms": [
+    "LOCAL161_MAJORS_2025.travel.travel_only.ny_nj_ct",
+    "LOCAL161_MAJORS_2025.travel.travel_only",
+    "LOCAL764_MAJORS_2025.travel.travel_only",
+    "LOCAL798_MAJORS_2025.travel.travel_only",
+    "LOCAL600_ICG_2021.travel.travel_only"
+   ]
   }
  ]
 }
